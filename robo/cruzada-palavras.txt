@@ -1,0 +1,353 @@
+# Banco da palavra cruzada: PALAVRA | dica      (sem acento, sem cedilha, de 3 a 9 letras)
+# Depois de mexer: python robo/cruzadas.py   (refaz dados/cruzadas.json)
+
+# cozinha
+BOLO | Doce de aniversário, com velinhas em cima
+PUDIM | Doce de leite condensado com calda de caramelo
+CAFE | Bebida preta que se passa no coador
+CHA | Bebida de camomila, boa para a noite
+ACUCAR | Adoça o café
+SAL | Tempero branco que vem do mar
+ALHO | Tempero de dentes que espanta vampiro
+CEBOLA | Faz chorar quem corta
+FEIJAO | Faz par com o arroz
+ARROZ | Faz par com o feijão
+FAROFA | Acompanha o churrasco, feita de mandioca
+QUEIJO | Faz par com a goiabada
+GOIABADA | No Romeu e Julieta, ela é a Julieta
+CANJICA | Doce de milho branco das festas juninas
+PAMONHA | Feita de milho e embrulhada na palha
+PIPOCA | Milho que pula na panela
+FUBA | Farinha de milho do bolo da vovó
+OVO | A galinha bota
+OMELETE | Prato de ovos batidos na frigideira
+SOPA | Prato quente de colher, bom no frio
+PASTEL | Frito da feira, bom com caldo de cana
+COXINHA | Salgado de frango em forma de gota
+BRIGADEIRO | Docinho de chocolate das festas
+COCADA | Doce de coco vendido pela baiana
+ACARAJE | Bolinho frito da Bahia, no dendê
+VATAPA | Creme baiano com camarão e dendê
+MOQUECA | Peixe cozido na panela de barro
+PAO | Vem quentinho da padaria
+MANTEIGA | Passa no pão
+GELEIA | Doce de fruta para passar na torrada
+MEL | Doce feito pelas abelhas
+LEITE | Vem da vaca
+NATA | Forma por cima do leite fervido
+PANELA | Vai ao fogão para cozinhar
+COLHER | Talher da sopa
+GARFO | Talher que faz par com a faca
+FACA | Talher que corta
+PRATO | Louça onde se serve a comida
+BULE | Serve o café, tem asa e não voa
+FORNO | Onde se assa o bolo
+FOGAO | Tem quatro ou seis bocas e não fala
+RECEITA | Ensina a fazer o prato
+CALDO | Líquido do feijão
+AZEITE | Óleo que vem da oliva
+CANELA | Pó que se joga no arroz-doce
+CRAVO | Tempero cheiroso, ou flor
+MILHO | Vem na espiga
+GEMA | Parte amarela do ovo
+CLARA | Parte branca do ovo
+TORTA | Pode ser de limão ou de frango
+
+# frutas e horta
+BANANA | Fruta que vem em cacho e o macaco adora
+MANGA | Fruta, ou parte da camisa
+UVA | Fruta do vinho
+CAJU | Fruta com a castanha do lado de fora
+ABACAXI | Tem coroa, mas não é rei
+LIMAO | Fruta azeda da limonada
+LARANJA | Fruta e cor
+MACA | Fruta da Branca de Neve
+MELANCIA | Verde por fora, vermelha por dentro
+MAMAO | Fruta cor de laranja, cheia de sementinhas pretas
+JACA | A maior fruta do pomar
+GOIABA | Fruta da goiabada
+PERA | Fruta mais larga embaixo
+FIGO | Fruta que vira doce em calda
+AMORA | Fruta pequena e roxa que mancha a mão
+CEREJA | Vai no alto do bolo
+COCO | Tem água dentro e cresce no coqueiro
+ALFACE | Folha verde da salada
+COUVE | Vai na feijoada, cortada fininha
+TOMATE | Vermelho, base do molho
+CENOURA | O coelho adora
+BATATA | Vira purê
+ABOBORA | Virou carruagem da Cinderela
+SALSA | Faz par com a cebolinha
+HORTA | Onde se planta verdura
+POMAR | Onde se plantam frutas
+
+# jardim
+ROSA | Flor com espinhos, ou cor
+FLOR | Abre na primavera
+VIOLETA | Florzinha de vaso, roxa e delicada
+ORQUIDEA | Flor elegante que gosta de tronco de árvore
+MARGARIDA | Flor do bem-me-quer
+GIRASSOL | Flor amarela que acompanha o sol
+LIRIO | Flor branca e perfumada
+CACTO | Planta do deserto, cheia de espinhos
+SAMAMBAIA | Planta de folhas compridas, boa para pendurar
+JARDIM | Lugar das flores
+VASO | Onde se põe a planta dentro de casa
+TERRA | Onde se planta a semente
+SEMENTE | Vai para a terra e vira planta
+RAIZ | Parte da planta que fica embaixo da terra
+FOLHA | Verde, cai no outono
+GALHO | Braço da árvore
+ADUBO | Comida das plantas
+REGADOR | Usado para molhar as plantas
+GRAMA | Tapete verde do jardim
+IPE | Árvore de flores amarelas, símbolo do Brasil
+HORTELA | Folha refrescante do chá
+ALECRIM | Erva cheirosa: "...dourado, que nasceu no campo"
+ARRUDA | Galhinho contra mau-olhado
+PALMEIRA | "Minha terra tem...s, onde canta o sabiá"
+
+# bichos
+GATO | Animal que mia
+CACHORRO | O melhor amigo do homem
+VACA | Dá leite e faz muuu
+CAVALO | Bicho que galopa
+GALINHA | Bota ovo e cisca no terreiro
+GALO | Canta de madrugada
+PATO | Nada na lagoa e faz quá-quá
+PINTINHO | Filhote da galinha
+PORCO | Bicho que gosta de lama
+OVELHA | Dela vem a lã
+BODE | Marido da cabra
+COELHO | Bicho da Páscoa
+SAPO | Pula e não lava o pé
+COBRA | Bicho comprido que se arrasta
+ONCA | Felina pintada do Pantanal
+MACACO | Pula de galho em galho
+ELEFANTE | Animal de tromba
+LEAO | O rei da selva
+GIRAFA | Animal de pescoço comprido
+ZEBRA | Animal de listras pretas e brancas
+URSO | Dorme o inverno inteiro
+LOBO | Vilão da Chapeuzinho Vermelho
+BALEIA | O maior animal do mar
+PEIXE | Vive na água e tem escamas
+SABIA | Passarinho cantor da palmeira
+ARARA | Ave grande e colorida
+TUCANO | Ave de bico enorme
+PAPAGAIO | Ave que imita a gente
+CORUJA | Ave da noite, símbolo da sabedoria
+BEIJAFLOR | Passarinho que para no ar (sem o tracinho)
+POMBA | Ave da paz
+ABELHA | Faz o mel
+FORMIGA | Trabalhava enquanto a cigarra cantava
+CIGARRA | Inseto que canta no verão
+JOANINHA | Bichinho vermelho de bolinhas pretas
+BORBOLETA | Já foi lagarta
+GRILO | Canta à noite, no mato
+TATU | Tem casca dura e faz buraco
+JACARE | Bicho grande e verde da lagoa
+TARTARUGA | Anda devagar e leva a casa nas costas
+
+# casa e costura
+CASA | Lar, doce lar
+SOFA | Assento comprido da sala
+CAMA | Móvel de dormir
+MESA | Móvel da refeição
+CADEIRA | Serve para sentar e tem quatro pernas
+JANELA | Por ela se vê a rua
+PORTA | Abre com a chave
+CHAVE | Abre a fechadura
+TAPETE | Fica no chão da sala
+CORTINA | Cobre a janela
+ESPELHO | Mostra a nossa cara
+RELOGIO | Marca as horas
+ABAJUR | Luz do lado da cama
+VASSOURA | Varre o chão e leva a bruxa
+BALDE | Leva água na faxina
+SABAO | Lava a roupa
+TOALHA | Quanto mais enxuga, mais molhada fica
+LENCOL | Cobre o colchão
+COBERTOR | Esquenta na cama
+REDE | Boa para balançar e tirar um cochilo
+AGULHA | Fina, de costura ou de tricô
+LINHA | Passa no buraco da agulha
+NOVELO | Bola de lã
+TRICO | Trabalho de lã com duas agulhas
+CROCHE | Trabalho de linha com uma agulha de gancho
+BOTAO | Fecha a camisa
+DEDAL | Protege o dedo de quem costura
+TESOURA | Corta o pano e o papel
+RENDA | Tecido fino e furadinho
+CACHECOL | Esquenta o pescoço
+GORRO | Esquenta a cabeça
+MEIA | Vai no pé, dentro do sapato
+LUVA | Veste a mão
+VESTIDO | Roupa de uma peça só
+SAIA | Roupa que roda na dança
+BLUSA | Roupa da parte de cima
+CASACO | Roupa para o frio
+CHINELO | Calçado de ficar em casa
+SAPATO | Calçado que a Cinderela perdeu
+CHAPEU | Protege a cabeça do sol
+BOLSA | A mulher leva no ombro
+ANEL | Vai no dedo
+COLAR | Enfeite do pescoço
+BRINCO | Enfeite da orelha
+OCULOS | Ajudam a enxergar
+PENTE | Tem dentes e arruma o cabelo
+BATOM | Pinta os lábios
+
+# família, dias e festas
+MAE | Tem o seu dia em maio
+PAI | Tem o seu dia em agosto
+AVO | Mãe da mãe
+NETO | Filho do filho
+TIA | Irmã da mãe
+IRMAO | Filho dos mesmos pais
+PRIMO | Filho do tio
+FILHA | Menina que nasceu da mãe
+AMIGO | Com ele a gente sempre conta
+VIZINHA | Mora ao lado
+NOIVA | Entra na igreja de branco
+FESTA | Tem bolo, música e convidados
+NATAL | Festa de 25 de dezembro
+PASCOA | Festa dos ovos de chocolate
+CARNAVAL | Festa de fantasia, em fevereiro ou março
+FOGUEIRA | Arde na noite de São João
+BALAO | "Cai, cai, ..., aqui na minha mão"
+SANFONA | Instrumento do forró, que abre e fecha
+DOMINGO | Dia do almoço em família
+SABADO | Dia antes do domingo
+SEXTA | Último dia da semana de trabalho
+JANEIRO | Primeiro mês do ano
+MAIO | Mês das noivas e das mães
+JUNHO | Mês de São João
+DEZEMBRO | Último mês do ano
+VERAO | Estação do calor
+INVERNO | Estação do frio
+OUTONO | Estação em que as folhas caem
+HOJE | Entre ontem e amanhã
+MISSA | Celebração do padre
+SINO | Toca no alto da igreja
+IGREJA | Lugar do casamento religioso
+SANTO | Antônio é o casamenteiro
+ANJO | Tem asas e protege
+PRESENTE | Vem embrulhado e com laço
+
+# música, novela e cinema
+SAMBA | Ritmo do carnaval carioca
+VALSA | Dança dos quinze anos e do casamento
+BOLERO | Dança romântica, dois pra lá, dois pra cá
+FORRO | Dança do Nordeste, com sanfona
+FREVO | Dança de Pernambuco, com sombrinha
+TANGO | Dança da Argentina
+VIOLA | Instrumento caipira de dez cordas
+VIOLAO | Instrumento de seis cordas
+PIANO | Instrumento de teclas pretas e brancas
+FLAUTA | Instrumento de sopro, fininho
+PANDEIRO | Instrumento redondo do samba
+MUSICA | Entra pelo ouvido e mexe com a gente
+DISCO | Tocava na vitrola
+VITROLA | Tocava os discos antigos
+RADIO | Transmitia as novelas antes da televisão
+NOVELA | Passa em capítulos na televisão
+ATRIZ | Fernanda Montenegro é uma
+CANTOR | Roberto Carlos é um
+CINEMA | Tela grande, com pipoca
+FILME | Passa no cinema
+TEATRO | Tem palco, cortina e plateia
+PALCO | Onde o artista se apresenta
+CIRCO | Tem palhaço, lona e picadeiro
+PALHACO | Tem nariz vermelho e faz rir
+ELIS | Cantora Regina, de "Águas de Março"
+DELON | Alain, o galã francês
+SOFIA | Loren, a estrela italiana (à moda brasileira)
+JULIO | Iglesias, o cantor de "Hey!"
+ROBERTO | Carlos, o Rei
+TOM | Jobim, da "Garota de Ipanema"
+HEBE | Camargo, a do sofá e do selinho
+FADA | Tem varinha de condão
+BEIJO | Final feliz do filme de amor
+
+# lugares e natureza
+SOL | Brilha de dia
+LUA | Brilha à noite e muda de fase
+ESTRELA | Brilha no céu à noite
+CEU | Fica azul quando o dia está bonito
+NUVEM | Parece algodão no céu
+CHUVA | Cai em pé e corre deitada
+VENTO | Balança as folhas e ninguém vê
+MAR | Tem ondas e água salgada
+ONDA | Quebra na praia
+PRAIA | Lugar de areia, sol e mar
+AREIA | Vira castelo na praia
+RIO | Corre para o mar
+LAGOA | Água parada, onde vivem os patos
+ILHA | Terra cercada de água por todos os lados
+SERRA | Montanhas, ou ferramenta de cortar madeira
+FAZENDA | Lugar do gado e da plantação
+PRACA | Tem banco, árvore e às vezes coreto
+RUA | Onde passam os carros
+PONTE | Passa por cima do rio
+TREM | Anda nos trilhos
+NAVIO | Barco enorme dos cruzeiros
+AVIAO | Voa e leva passageiros
+CARRO | Tem quatro rodas e volante
+FUSCA | O carro mais querido do Brasil
+BONDE | Andava nos trilhos, no meio da rua
+BICICLETA | Tem duas rodas e pedal
+MALA | Vai cheia na viagem
+MAPA | Mostra os caminhos
+BAHIA | Estado do acarajé e do Pelourinho
+RECIFE | Capital de Pernambuco
+NATUREZA | Rios, matas e bichos
+BRASIL | Nosso país
+ITALIA | País da pizza e do macarrão
+FRANCA | País da Torre Eiffel
+ROMA | Cidade do Coliseu
+PARIS | Cidade da Torre Eiffel
+
+# lembranças e dia a dia
+ORELHAO | Telefone de rua que usava ficha
+FICHA | Era preciso para ligar do orelhão
+CARTA | Vinha pelo correio, com selo
+SELO | Colado no envelope
+CORREIO | Leva as cartas
+JORNAL | Traz as notícias do dia
+REVISTA | Tem fotos, receitas e fofocas
+LIVRO | Tem páginas e capítulos
+LAPIS | Escreve e pode ser apagado
+CANETA | Escreve e não se apaga
+ESCOLA | Lugar das crianças de manhã
+BONECA | Brinquedo que ganha roupinha
+PIAO | Brinquedo que roda com cordão
+PIPA | Voa com linha e rabiola
+CIRANDA | Brincadeira de roda
+RISADA | O que uma boa piada provoca
+PIADA | Conta-se para fazer rir
+SONO | Vem de noite e fecha os olhos
+SONHO | Vem dormindo, ou recheado na padaria
+AMOR | O contrário do ódio
+SAUDADE | Aperta o peito quando alguém está longe
+ALEGRIA | O contrário da tristeza
+PAZ | O contrário da guerra
+VIDA | "A ... é bela", filme italiano
+SORTE | O trevo de quatro folhas traz
+ABRACO | Aperto carinhoso com os dois braços
+SORRISO | Mostra os dentes de alegria
+CARINHO | Afago, ternura
+PROSA | Conversa boa, sem pressa
+ONTEM | O dia que passou
+CEDO | O contrário de tarde
+NOITE | O contrário do dia
+AZUL | Cor do céu
+VERDE | Cor da folha
+AMARELO | Cor do ipê e do girassol
+ROXO | Cor da uva
+OURO | Metal da aliança
+PRATA | Metal das bodas de 25 anos
+DEZ | Nota de quem acertou tudo
+OITO | Vem depois do sete
+SETE | Os anões da Branca de Neve
+MIL | Dez vezes cem

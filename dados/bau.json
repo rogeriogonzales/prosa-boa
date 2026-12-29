@@ -13,6 +13,12 @@
  },
  {
   "secao": "musica",
+  "video": "40VgMqNCXWw",
+  "titulo": "Julio Iglesias: \"Un Canto a Galicia\", na televisão",
+  "fonte": "Julio Iglesias"
+ },
+ {
+  "secao": "musica",
   "video": "Fxac2CJDo8A",
   "titulo": "Tonico e Tinoco: \"Tristeza do Jeca\"",
   "fonte": "TV Cultura"
@@ -28,6 +34,12 @@
   "video": "YPO1iaetL2I",
   "titulo": "Maria Bethânia no palco: \"Reconvexo\"",
   "fonte": "Biscoito Fino"
+ },
+ {
+  "secao": "musica",
+  "video": "xkxcYXfS8Tk",
+  "titulo": "Julio Iglesias: \"Me Olvidé de Vivir\"",
+  "fonte": "Julio Iglesias"
  },
  {
   "secao": "musica",
@@ -49,6 +61,12 @@
  },
  {
   "secao": "musica",
+  "video": "__bO_WXELG0",
+  "titulo": "Julio Iglesias: \"Ni te tengo, ni te olvido\"",
+  "fonte": "Julio Iglesias"
+ },
+ {
+  "secao": "musica",
   "video": "UvTnTXKl69Q",
   "titulo": "Nat King Cole: \"Unforgettable\"",
   "fonte": "Nat King Cole"
@@ -61,21 +79,15 @@
  },
  {
   "secao": "musica",
-  "video": "__bO_WXELG0",
-  "titulo": "Julio Iglesias: \"Ni te tengo, ni te olvido\"",
-  "fonte": "Julio Iglesias"
- },
- {
-  "secao": "musica",
-  "video": "5mfEJa7ydCQ",
-  "titulo": "Julio Iglesias: \"Hey!\", no show sob as estrelas",
-  "fonte": "Julio Iglesias"
- },
- {
-  "secao": "musica",
   "video": "OO7FhthH12A",
   "titulo": "Nelson Gonçalves: \"A Volta do Boêmio\"",
   "fonte": "Nelson Gonçalves"
+ },
+ {
+  "secao": "musica",
+  "video": "T1wk0fZ0iUk",
+  "titulo": "Julio Iglesias: \"Pelo Amor de Uma Mulher\"",
+  "fonte": "Julio Iglesias"
  },
  {
   "secao": "musica",
@@ -97,6 +109,12 @@
  },
  {
   "secao": "musica",
+  "video": "2OXVnsPC0gg",
+  "titulo": "Julio Iglesias: \"My Love\", com Stevie Wonder",
+  "fonte": "Julio Iglesias"
+ },
+ {
+  "secao": "musica",
   "video": "tOOh0RK0JP4",
   "titulo": "Agnaldo Timóteo: \"Os Verdes Campos da Minha Terra\"",
   "fonte": "Agnaldo Timóteo"
@@ -112,6 +130,12 @@
   "video": "xFrGuyw1V8s",
   "titulo": "ABBA: \"Dancing Queen\"",
   "fonte": "ABBA"
+ },
+ {
+  "secao": "musica",
+  "video": "5mfEJa7ydCQ",
+  "titulo": "Julio Iglesias: \"Hey!\", no show sob as estrelas",
+  "fonte": "Julio Iglesias"
  },
  {
   "secao": "musica",
@@ -133,6 +157,12 @@
  },
  {
   "secao": "musica",
+  "video": "Vj9XBaCSG6A",
+  "titulo": "Julio Iglesias: \"De Niña a Mujer\", na televisão",
+  "fonte": "Julio Iglesias"
+ },
+ {
+  "secao": "musica",
   "video": "5prqzbWsnLE",
   "titulo": "André Rieu: \"Non ti scordar di me\"",
   "fonte": "André Rieu"
@@ -148,6 +178,12 @@
   "video": "1zD0MmA8wPU",
   "titulo": "André Rieu: \"Happy Days Are Here Again\"",
   "fonte": "André Rieu"
+ },
+ {
+  "secao": "musica",
+  "video": "BayF79ylUCQ",
+  "titulo": "Julio Iglesias: \"All of You\", com Diana Ross",
+  "fonte": "Julio Iglesias"
  },
  {
   "secao": "musica",
@@ -169,6 +205,12 @@
  },
  {
   "secao": "musica",
+  "video": "T0-268I3ZFw",
+  "titulo": "Julio Iglesias: \"Caminito\", o tango",
+  "fonte": "Julio Iglesias"
+ },
+ {
+  "secao": "musica",
   "video": "-mWxGkx4ZLc",
   "titulo": "Alceu Valença com a Orquestra Ouro Preto",
   "fonte": "Orquestra Ouro Preto"
@@ -184,6 +226,12 @@
   "video": "apStiFPyU-Q",
   "titulo": "Inezita Barroso e o regional: \"Viola, Minha Viola\"",
   "fonte": "Viola, Minha Viola"
+ },
+ {
+  "secao": "musica",
+  "video": "rVq0ONrSH-Q",
+  "titulo": "Julio Iglesias e Willie Nelson: \"To All the Girls I've Loved Before\"",
+  "fonte": "Willie Nelson"
  },
  {
   "secao": "musica",
@@ -205,6 +253,12 @@
  },
  {
   "secao": "musica",
+  "video": "olgxUekxEAA",
+  "titulo": "Julio Iglesias: \"Guantanamera\", na televisão",
+  "fonte": "Julio Iglesias"
+ },
+ {
+  "secao": "musica",
   "video": "ZRfJmM2H9A0",
   "titulo": "Rolando Boldrin conta e encanta: \"Máquina de Escrever\"",
   "fonte": "Sr. Brasil"
@@ -220,6 +274,12 @@
   "video": "9bbHvXvu9Ww",
   "titulo": "Recordar é viver: Elis Regina",
   "fonte": "TV Brasil"
+ },
+ {
+  "secao": "musica",
+  "video": "iUhKcAkHfeE",
+  "titulo": "Julio Iglesias: \"La Vida Sigue Igual\"",
+  "fonte": "Julio Iglesias"
  },
  {
   "secao": "musica",
@@ -337,12 +397,6 @@
  },
  {
   "secao": "estrelas",
-  "video": "g1aVxmYLTEI",
-  "titulo": "Como recriaram o palco do Chacrinha",
-  "fonte": "TV Globo"
- },
- {
-  "secao": "estrelas",
   "video": "zyfOCgjsJug",
   "titulo": "Cenas marcantes do cinema de Hector Babenco",
   "fonte": "Itaú Cultural"
@@ -444,22 +498,244 @@
   "fonte": "Receitas de Pai"
  },
  {
-  "secao": "casa",
+  "secao": "jardim",
+  "video": "tPx0q1OsGOQ",
+  "titulo": "Violeta no vaso: como fazer florir",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "jardim",
   "video": "z_vPvK6nDu8",
   "titulo": "5 dicas para as orquídeas ficarem bonitas",
   "fonte": "Minhas Plantas"
  },
  {
-  "secao": "casa",
+  "secao": "jardim",
+  "video": "MsftOaLsV0A",
+  "titulo": "Como começar uma horta em casa ou apartamento",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "jardim",
+  "video": "n_uefN_dmGo",
+  "titulo": "3 truques para a samambaia ficar linda",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "jardim",
+  "video": "2PcScFKR7j4",
+  "titulo": "Como ter gerânios bonitos em casa",
+  "fonte": "Vida no Jardim"
+ },
+ {
+  "secao": "jardim",
+  "video": "BiXWOovW_vM",
+  "titulo": "As 15 flores mais fáceis de cuidar",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "jardim",
   "video": "DQHN7b--hQM",
   "titulo": "Uma orquídea fácil de cuidar",
   "fonte": "Vida no Jardim"
  },
  {
-  "secao": "casa",
+  "secao": "jardim",
+  "video": "YnZIK3pBQps",
+  "titulo": "Adubo caseiro para todas as plantas",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "jardim",
+  "video": "uPbSgumNr7s",
+  "titulo": "O segredo das plantas bonitas dentro de casa",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "jardim",
+  "video": "hbyaD9WirhY",
+  "titulo": "Alface no vaso, da muda à colheita",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "jardim",
+  "video": "_PjLAaEpX8s",
+  "titulo": "15 flores pendentes para ter em casa",
+  "fonte": "Vida no Jardim"
+ },
+ {
+  "secao": "jardim",
+  "video": "wThKzDDZtXo",
+  "titulo": "Como tirar muda de orquídea",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "jardim",
+  "video": "YKPRVobYqVw",
+  "titulo": "Alecrim: dicas para cultivar",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "jardim",
   "video": "7ap56ThkvTI",
   "titulo": "Conheça a orquídea-bambu",
   "fonte": "Vida no Jardim"
+ },
+ {
+  "secao": "jardim",
+  "video": "shnLoDAiOL4",
+  "titulo": "5 receitas caseiras contra pragas",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "jardim",
+  "video": "3YIkl5Mw0ew",
+  "titulo": "Antúrio: plantar e fazer florir",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "jardim",
+  "video": "osyuhdGw_6Y",
+  "titulo": "Samambaia velha: trocar de vaso e fazer muda",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "jardim",
+  "video": "Y3ON7uM2LKo",
+  "titulo": "10 plantas de sombra",
+  "fonte": "Vida no Jardim"
+ },
+ {
+  "secao": "jardim",
+  "video": "i0suwh_YPlU",
+  "titulo": "Rosa-do-deserto: tudo o que precisa saber",
+  "fonte": "Minhas Plantas"
+ },
+ {
+  "secao": "trico",
+  "video": "7hzTvlME5Wg",
+  "titulo": "Aula 1: o material para começar",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "q7bSg6BRGF0",
+  "titulo": "Aula 2: montar os pontos na agulha",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "E5FA9-ZZyTg",
+  "titulo": "Aula 3: ponto tricô, ponto meia e cordão",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "GT0VKnvOj94",
+  "titulo": "Aula 4: como arrematar",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "frMoreZGbHc",
+  "titulo": "Aula 5: a amostra",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "h4Mwz0atK9A",
+  "titulo": "Aula 6: o ponto perdido",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "-47hovUWkiU",
+  "titulo": "Aula 7: um cachecol fácil",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "R-Ieuw6mmvc",
+  "titulo": "Aula 8: laçadas",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "fStWU4mF8Ag",
+  "titulo": "Aula 9: conheça as agulhas",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "IqeHK6rRqMw",
+  "titulo": "Aula 10: a barra 1 por 1",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "VYDK5yEY72w",
+  "titulo": "Aula 11: costurar uma barra",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "4llDsvXvHF4",
+  "titulo": "Aula 12: emendar os fios",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "xYOMvXa1OdA",
+  "titulo": "Aula 13: a emenda russa",
+  "fonte": "Day Vaz"
+ },
+ {
+  "secao": "trico",
+  "video": "6bd-czEcHQk",
+  "titulo": "Para fazer: cachecol bonito e fácil",
+  "fonte": "Tricô e Tal por Rosiene"
+ },
+ {
+  "secao": "trico",
+  "video": "63S9hlY9kHk",
+  "titulo": "Para fazer: gorro com um novelo só",
+  "fonte": "Ateliê Nat Petry"
+ },
+ {
+  "secao": "trico",
+  "video": "AhyoTuY08Nw",
+  "titulo": "Para fazer: pantufa para iniciantes",
+  "fonte": "Tricô e Tal por Rosiene"
+ },
+ {
+  "secao": "trico",
+  "video": "jw14qz9OfhQ",
+  "titulo": "Para fazer: sapatinho de bebê",
+  "fonte": "Tricô e Tal por Rosiene"
+ },
+ {
+  "secao": "trico",
+  "video": "EI5IdgJxVcA",
+  "titulo": "Para fazer: touca de bebê",
+  "fonte": "Tricô e Tal por Rosiene"
+ },
+ {
+  "secao": "trico",
+  "video": "--XcfZeW5OU",
+  "titulo": "Para fazer: gola muito fácil",
+  "fonte": "Tricô e Tal por Rosiene"
+ },
+ {
+  "secao": "trico",
+  "video": "0GXT7bZSURE",
+  "titulo": "Para fazer: pompom",
+  "fonte": "Tricô e Tal por Rosiene"
+ },
+ {
+  "secao": "trico",
+  "video": "TwoM6MGRpYw",
+  "titulo": "Para fazer: manta em zigue-zague",
+  "fonte": "Tricô e Tal por Rosiene"
  },
  {
   "secao": "sabia",
@@ -532,5 +808,47 @@
   "video": "JcxgYVU1gvI",
   "titulo": "O Natal Luz de Gramado",
   "fonte": "g1"
+ },
+ {
+  "secao": "tunel",
+  "video": "Bw1WBruxjDE",
+  "titulo": "A abertura de \"O Rei do Gado\"",
+  "fonte": "TV Globo"
+ },
+ {
+  "secao": "tunel",
+  "video": "g1aVxmYLTEI",
+  "titulo": "Como recriaram o palco do Chacrinha",
+  "fonte": "TV Globo"
+ },
+ {
+  "secao": "tunel",
+  "video": "tugZDzr48f0",
+  "titulo": "Por trás das câmeras do \"Castelo Rá-Tim-Bum\"",
+  "fonte": "TV Cultura"
+ },
+ {
+  "secao": "tunel",
+  "video": "_vp8EoxVVHQ",
+  "titulo": "Um dia de trabalho como em 1995, sem internet",
+  "fonte": "Folha de S.Paulo"
+ },
+ {
+  "secao": "tunel",
+  "video": "3hfRKqvCjBo",
+  "titulo": "\"Metrópolis\", o programa que nasceu em 1988",
+  "fonte": "TV Cultura"
+ },
+ {
+  "secao": "tunel",
+  "video": "3QJLvu1k0BA",
+  "titulo": "Os videogames dos anos 80",
+  "fonte": "Rebobina 80"
+ },
+ {
+  "secao": "tunel",
+  "video": "Dr_fUteQ13M",
+  "titulo": "Como eram feitos os efeitos do \"Castelo\"",
+  "fonte": "Castelo Rá-Tim-Bum"
  }
 ]

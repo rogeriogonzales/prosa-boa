@@ -144,6 +144,10 @@ def le_piadas():
     return [dict(zip(("comeco", "fim"), (re.sub(r"\s*//\s*", "\n", p.strip()) for p in l.split("|")))) for l in le_lista("piadas.txt")]
 
 
+def le_lembrancas():
+    return [dict(zip(("ano", "titulo", "texto"), (p.strip() for p in l.split("|")))) for l in le_lista("lembrancas.txt")]
+
+
 def toca_aqui(v):
     """a consulta oficial do YouTube diz se o vídeo existe e aceita tocar fora do site"""
     try:
@@ -249,13 +253,17 @@ def monta(dia, agora, conta):
         ("noticias", noticias),
         ("estrelas", [astro, do_bau("estrelas")]),
         ("saude", [tira("saude") if par else do_bau("saude")] if par else [do_bau("saude")]),
-        ("casa", [tira("casa") or do_bau("casa"), None if par else tira("quintal")]),
+        ("casa", [tira("casa") or do_bau("casa")]),
+        ("jardim", [tira("jardim") or do_bau("jardim")]),
         ("sabia", [tira("sabia", "link"), (tira("sabia", "video") if par else None) or do_bau("sabia")]),
     ]
     if par and not secoes[3][1][0]:
         secoes[3] = ("saude", [do_bau("saude")])
     if len(noticias) < 2:  # dia fraco: completa com o baú
         secoes[1] = ("noticias", noticias + [do_bau("sabia", 5)])
+    with cf.ThreadPoolExecutor(6) as ex:  # o curso de tricô aparece inteiro: aula fora do ar sai da lista
+        aulas = [b["video"] for b in bau if b["secao"] == "trico"]
+        fora_do_ar.update(v for v, toca in zip(aulas, ex.map(toca_aqui, aulas)) if toca is False)
     campos = ("tipo", "titulo", "fonte", "link", "video", "foto", "credito", "astro")
     fecha = lambda x: {k: x[k] for k in campos if x.get(k)}
     boato = tira("vivo")
@@ -266,6 +274,7 @@ def monta(dia, agora, conta):
         "vivo": {**da_vez(prosa["vivo"], dia), **({"boato": fecha(boato)} if boato else {})},
         "pergunta": da_vez(prosa["perguntas"], dia),
         "piada": da_vez(le_piadas(), dia),
+        "tunel": {**da_vez(le_lembrancas(), dia), **({} if par else {"video": fecha(filme)} if (filme := do_bau("tunel")) else {})},
     }
     edicao["secoes"] = [s for s in edicao["secoes"] if s["itens"]]
     for s in edicao["secoes"]:
@@ -295,7 +304,7 @@ def confere(e):
     """a edição só vai ao ar se estiver inteira"""
     ids = [s["id"] for s in e["secoes"]]
     itens = [x for s in e["secoes"] for x in s["itens"]]
-    falhas = [f"faltou {s}" for s in ("musica", "noticias", "estrelas", "saude", "casa", "sabia") if s not in ids]
+    falhas = [f"faltou {s}" for s in ("musica", "noticias", "estrelas", "saude", "casa", "jardim", "sabia") if s not in ids]
     if len(itens) < 7:
         falhas.append(f"só {len(itens)} itens")
     if any(not x["link"].startswith("https://") or not x["titulo"] for x in itens):
@@ -341,6 +350,7 @@ def main():
     grava("bau.json", [{k: b[k] for k in ("secao", "video", "titulo", "fonte")} for b in bau])
     grava("fotos.json", prosa["fotos"])
     grava("piadas.json", le_piadas())
+    grava("lembrancas.json", le_lembrancas())
     dias = sorted((p for p in DADOS.glob("20??-??-??.json")), reverse=True)
     for p in dias[GUARDA_DIAS:]:
         p.unlink()

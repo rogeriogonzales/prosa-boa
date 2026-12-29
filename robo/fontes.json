@@ -93,14 +93,14 @@
   },
   {
    "nome": "Minhas Plantas",
-   "secao": "quintal",
+   "secao": "jardim",
    "canal": "UC-8Uff7i2h5qtIvjXJDJqYA",
    "peso": 1,
    "dias": 60
   },
   {
    "nome": "Vida no Jardim",
-   "secao": "quintal",
+   "secao": "jardim",
    "canal": "UCsfqn3NfEJ3xu52_wpIgDRA",
    "peso": 1,
    "dias": 40
@@ -186,6 +186,7 @@
   "Agência Brasil"
  ],
  "preferidos": [
+  "Julio Iglesias",
   "Kevin Costner",
   "Sophia Loren",
   "Roberto Carlos",

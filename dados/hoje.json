@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-29",
- "feito": "2026-12-29T10:51+00:00",
+ "feito": "2026-12-29T11:15+00:00",
  "bomdia": {
   "frase": "Que hoje apareça um motivo bobo para dar risada.",
   "tarde": "Hora de um café e de uma boa conversa.",
@@ -25,6 +25,13 @@
    "itens": [
     {
      "tipo": "link",
+     "titulo": "Lentilha: 7 curiosidades e 1 receita para o réveillon",
+     "fonte": "CicloVivo",
+     "link": "https://ciclovivo.com.br/vida-sustentavel/alimentacao/lentilha-7-curiosidades-e-1-receita-para-o-reveillon/",
+     "foto": "https://ciclovivo.com.br/wp-content/uploads/2019/12/lentilha-1024x768.jpg"
+    },
+    {
+     "tipo": "link",
      "titulo": "Calorão: arara pega mangueira sozinha para tomar banho e diverte a internet",
      "fonte": "Só Notícia Boa",
      "link": "https://www.sonoticiaboa.com.br/2026/12/26/arara-aladim-banho-mangueira-calor",
@@ -32,17 +39,10 @@
     },
     {
      "tipo": "link",
-     "titulo": "Auroville, a cidade que tem o silêncio como patrimônio cultural",
-     "fonte": "CicloVivo",
-     "link": "https://ciclovivo.com.br/vida-sustentavel/bem-estar/auroville-a-cidade-que-tem-o-silencio-como-patrimonio-cultural/",
-     "foto": "https://ciclovivo.com.br/wp-content/uploads/2025/04/pexels-kichu98-19063168-1024x683.jpg"
-    },
-    {
-     "tipo": "link",
-     "titulo": "Programa exibe documentário especial sobre como as aves inspiraram o maestro Tom Jobim",
+     "titulo": "Mar do Rio de Janeiro esconde 'Amazônia Rosa' a 4 km da praia de Ipanema",
      "fonte": "Terra da Gente",
-     "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/25/programa-exibe-documentario-especial-sobre-como-as-aves-inspiraram-o-maestro-tom-jobim.ghtml",
-     "foto": "https://s2-g1.glbimg.com/OXqTts9d9waqvZQAQj9aHGi6SKw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/D/p7e6OPRgSTSMtapv5otQ/sem-nome-1200-x-800-px-9-.png"
+     "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/29/mar-do-rio-de-janeiro-esconde-amazonia-rosa-a-4-km-da-praia-de-ipanema.ghtml",
+     "foto": "https://s2-g1.glbimg.com/nvQEww44e5aXtYiIE3pDJF1gDi0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/k/lXAOxpQyaijOzc7wSCVQ/rodolitos-1.jpeg"
     }
    ]
   },
@@ -91,7 +91,12 @@
      "link": "https://youtu.be/o16MQyi27RM",
      "video": "o16MQyi27RM",
      "foto": "https://i.ytimg.com/vi/o16MQyi27RM/hqdefault.jpg"
-    },
+    }
+   ]
+  },
+  {
+   "id": "jardim",
+   "itens": [
     {
      "tipo": "video",
      "titulo": "Um brinde ao novo ano! Plantas e flores para decorar e celebrar",
@@ -131,5 +136,18 @@
  "piada": {
   "comeco": "O neto pergunta:\n— Vó, qual é a senha do computador?\n— É \"incorreta\".\n— Que senha esquisita! Por quê?",
   "fim": "— Porque, quando eu esqueço, ele mesmo me lembra: \"sua senha está incorreta\"."
+ },
+ "tunel": {
+  "ano": "Anos 80",
+  "titulo": "De onde vem \"caiu a ficha\"",
+  "texto": "O orelhão funcionava com ficha. Quando a pessoa do outro lado atendia, a ficha caía lá dentro do aparelho. Daí a expressão para quando a gente finalmente entende uma coisa. O cartão telefônico só chegou em 1992.",
+  "video": {
+   "tipo": "video",
+   "titulo": "Como recriaram o palco do Chacrinha",
+   "fonte": "TV Globo",
+   "link": "https://youtu.be/g1aVxmYLTEI",
+   "video": "g1aVxmYLTEI",
+   "foto": "https://i.ytimg.com/vi/g1aVxmYLTEI/hqdefault.jpg"
+  }
  }
 }

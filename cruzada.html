@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Palavra cruzada | Prosa Boa</title>
+<meta name="theme-color" content="#0f3d5e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="cruzada.css">
+</head>
+<body>
+<header class="topo">
+  <a href="./" class="volta">Voltar</a>
+  <h1>Palavra cruzada</h1>
+  <p id="conta" role="status"></p>
+</header>
+<main id="mesa"><div id="quadro" role="group" aria-label="Tabuleiro"></div></main>
+<section id="fala">
+  <button id="antes" type="button" class="seta" aria-label="Dica anterior">‹</button>
+  <p id="dica" aria-live="polite">Buscando a palavra cruzada…</p>
+  <button id="depois" type="button" class="seta" aria-label="Próxima dica">›</button>
+</section>
+<div id="teclas" role="group" aria-label="Letras"></div>
+<div id="fim" class="fecho" role="dialog" aria-modal="true" aria-labelledby="fim-titulo" hidden>
+  <div class="fim">
+    <h2 id="fim-titulo">Muito bem! Acertou tudo.</h2>
+    <p id="fim-conta"></p>
+    <button id="outra" type="button" class="botao">Quero outra</button>
+    <a id="conte" class="botao claro" target="_blank" rel="noopener noreferrer">Contar no WhatsApp</a>
+    <a class="botao claro" href="./">Voltar para a Prosa Boa</a>
+  </div>
+</div>
+<script src="cruzada.js"></script>
+</body>
+</html>

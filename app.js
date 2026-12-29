@@ -11,15 +11,22 @@ const TRACO = {
   sabia: "M9 18h6M10 21h4M12 3a6 6 0 0 0-3.500 10.900c.6.500.9 1.200 1 2.100h5c.1-.9.400-1.600 1-2.100A6 6 0 0 0 12 3z",
   vivo: "M2 12s3.600-6.500 10-6.500S22 12 22 12s-3.600 6.500-10 6.500S2 12 2 12zM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0z",
   piada: "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0zM8 14c1 2 2.400 3 4 3s3-1 4-3zM9 9v.500M15 9v.500",
+  jogos: "M4 4h7v7H4zM13 13h7v7h-7zM13 4h7v7h-7zM4 13h7v7H4z",
+  jardim: "M12 21v-9M12 12c0-4 3-7 8-7 0 5-3 8-8 8M12 15c0-3-3-6-8-6 0 4 3 7 8 7",
+  trico: "M18 11a7 7 0 1 1-14 0 7 7 0 0 1 14 0zM5 8c4 0 8 3 10 8M8 5c4 1 8 4 9.500 8M4.500 13c3 0 5 2 6 4.800M16 16c1 3 3 4 5 4",
+  tunel: "M3 6h18v12H3zM10 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM18 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM8 18l1-3h6l1 3",
   seguir: "M16 19v-1.500A3.500 3.500 0 0 0 12.500 14h-6A3.500 3.500 0 0 0 3 17.500V19M12.500 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM19 8v6M22 11h-6"
 };
 const NOMES = {
   musica: "Toca aquela", noticias: "Notícia boa", estrelas: "Nossos astros", saude: "De bem com a saúde",
-  casa: "Casa e cozinha", piada: "Hora da piada", sabia: "Você sabia?", vivo: "De olho vivo", seguir: "Para acompanhar"
+  casa: "Casa e cozinha", piada: "Hora da piada", jogos: "Jogos", jardim: "Jardim e plantas", trico: "Aula de tricô", tunel: "Anos 80 e 90", sabia: "Você sabia?", vivo: "De olho vivo", seguir: "Para acompanhar"
 };
+const ORDEM = ["musica", "noticias", "piada", "jogos", "estrelas", "saude", "casa", "jardim", "trico", "sabia", "tunel", "vivo", "seguir"];
+const PACIENCIA = "https://rogeriogonzales.github.io/paciencia/";
 const SEGUIR = [
   ["Dr. Drauzio Varella", { Instagram: "https://www.instagram.com/sitedrauziovarella/", YouTube: "https://www.youtube.com/channel/UC9zqTTVeClpqMQ5CLuJdWtw" }],
   ["Roberto Carlos", { Instagram: "https://www.instagram.com/robertocarlosoficial/", YouTube: "https://www.youtube.com/channel/UCa61SNyOCMWaL2PPEM-Qz6w" }],
+  ["Julio Iglesias", { YouTube: "https://www.youtube.com/channel/UCRdbdzGS_oGvT1CttIUzPFA" }],
   ["André Rieu", { Instagram: "https://www.instagram.com/andrerieu/", Facebook: "https://www.facebook.com/andrerieu" }],
   ["Panelinha, de Rita Lobo", { Instagram: "https://www.instagram.com/panelinha_ritalobo/", Facebook: "https://www.facebook.com/Panelinha" }],
   ["Só Notícia Boa", { Instagram: "https://www.instagram.com/sonoticiaboaoficial/", Facebook: "https://www.facebook.com/Sonoticiaboa.com.br" }],
@@ -27,7 +34,7 @@ const SEGUIR = [
 ];
 const guarda = { le(k) { try { return localStorage.getItem(k); } catch { return null; } }, poe(k, v) { try { localStorage.setItem(k, v); } catch { /* sem memória: segue sem guardar */ } } };
 const seguro = (u) => typeof u === "string" && u.startsWith("https://");
-let bau = [], fotos = [], piadas = [], hoje = "";
+let bau = [], fotos = [], piadas = [], lembrancas = [], hoje = "";
 
 /* letra */
 function letra(n) {
@@ -136,6 +143,49 @@ function piada(p) {
   return secao("piada", lista.length ? [c, outra] : [c]);
 }
 
+/* anos 80 e 90 */
+function tunel(t) {
+  const lugar = cria("div"), lista = lembrancas.filter((x) => x.titulo !== t.titulo).sort(() => Math.random() - .5);
+  let n = 0;
+  const conta = (x) => {
+    const c = cria("article", "cartao"), corpo = cria("div", "corpo");
+    corpo.append(cria("p", "marca", x.ano), cria("h3", "", x.titulo), cria("p", "", x.texto), elo("Mandar no WhatsApp", zap(`${x.titulo}\n${x.texto}\n\nVi no Prosa Boa: ${ENDERECO}`), true));
+    c.append(corpo); lugar.replaceChildren(c);
+  };
+  conta(t);
+  const partes = [lugar];
+  if (lista.length) partes.push(botao("Quero outra lembrança", () => { conta(lista[n++ % lista.length]); lugar.scrollIntoView({ block: "center" }); }, true));
+  if (t.video) { const v = cartao(t.video, "tunel"); v.classList.add("depois"); partes.push(v); }
+  return secao("tunel", partes);
+}
+/* curso na ordem: a página lembra em que aula a pessoa parou */
+function trico() {
+  const aulas = bau.filter((b) => b.secao === "trico"), lugar = cria("div");
+  let i = Math.max(0, aulas.findIndex((a) => a.video === guarda.le("aula")));
+  const mostra = (rola) => {
+    const a = aulas[i], c = cartao({ ...a, tipo: "video", link: "https://youtu.be/" + a.video, foto: `https://i.ytimg.com/vi/${a.video}/hqdefault.jpg` }, "trico");
+    const anda = (d) => () => { i += d; guarda.poe("aula", aulas[i].video); mostra(true); };
+    lugar.replaceChildren(c);
+    if (i < aulas.length - 1) lugar.append(botao("Já fiz. Próxima aula", anda(1)));
+    if (i > 0) lugar.append(botao("Aula anterior", anda(-1), true));
+    if (rola) lugar.scrollIntoView({ block: "start" });
+  };
+  mostra(); return secao("trico", [lugar]);
+}
+function jogos() {
+  const c = cria("article", "cartao"), corpo = cria("div", "corpo"), cruza = cria("a", "botao", "Palavra cruzada");
+  cruza.href = "cruzada.html";
+  corpo.append(cruza, elo("Paciência", PACIENCIA), elo("FreeCell", PACIENCIA), cria("p", "", "Paciência e FreeCell ficam no mesmo jogo: escolha qual na primeira tela."));
+  c.append(corpo); return secao("jogos", [c]);
+}
+function menu(ids) {
+  const d = cria("nav", "menu"), g = cria("div", "assuntos"); g.hidden = true; d.setAttribute("aria-label", "Assuntos");
+  const b = botao("Escolher um assunto", () => { g.hidden = !g.hidden; b.setAttribute("aria-expanded", String(!g.hidden)); }, true);
+  b.setAttribute("aria-expanded", "false");
+  g.append(...ids.map((id) => botao(NOMES[id], () => document.querySelector("section." + id).scrollIntoView({ block: "start" }), true)));
+  d.append(b, g); return d;
+}
+
 /* cartão de bom-dia que vira imagem para o WhatsApp */
 function bomdia(e) {
   const f = fotos.find((x) => x.arq === e.bomdia.foto) || fotos[0], d = cria("div", "bomdia"), corpo = cria("div", "corpo");
@@ -213,12 +263,14 @@ async function abre(dia) {
   const tela = $("#tela");
   try {
     const [e, dias] = await Promise.all([pega(dia ? dia + ".json" : "hoje.json"), pega("dias.json").catch(() => [])]);
-    if (!bau.length) [bau, fotos, piadas] = await Promise.all(["bau.json", "fotos.json", "piadas.json"].map((n) => pega(n).catch(() => [])));
+    if (!bau.length) [bau, fotos, piadas, lembrancas] = await Promise.all(["bau.json", "fotos.json", "piadas.json", "lembrancas.json"].map((n) => pega(n).catch(() => [])));
     if (!dia) hoje = e.dia;
-    const partes = [bomdia(e)];
-    for (const s of e.secoes) if (NOMES[s.id]) { const itens = s.itens.filter((x) => seguro(x.link)); if (itens.length) partes.push(s.id === "musica" ? musica(itens) : secao(s.id, itens.map((x) => cartao(x, s.id)))); }
-    if (e.piada) partes.splice(1 + partes.findIndex((s) => s.classList.contains("noticias")), 0, piada(e.piada));
-    partes.push(vivo(e.vivo), seguir(), fim(e, dias));
+    const tem = { jogos: jogos(), vivo: vivo(e.vivo), seguir: seguir() };
+    for (const s of e.secoes) if (NOMES[s.id]) { const itens = s.itens.filter((x) => seguro(x.link)); if (itens.length) tem[s.id] = s.id === "musica" ? musica(itens) : secao(s.id, itens.map((x) => cartao(x, s.id))); }
+    if (e.piada) tem.piada = piada(e.piada);
+    if (e.tunel) tem.tunel = tunel(e.tunel);
+    if (bau.some((b) => b.secao === "trico")) tem.trico = trico();
+    const ids = ORDEM.filter((id) => tem[id]), partes = [bomdia(e), menu(ids), ...ids.map((id) => tem[id]), fim(e, dias)];
     $("#data").textContent = maiuscula(porExtenso(e.dia));
     tela.replaceChildren(...partes); if (dia) scrollTo(0, 0);
   } catch (x) {

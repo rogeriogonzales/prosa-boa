@@ -14,7 +14,7 @@ main{max-width:680px;margin:0 auto;padding:18px 14px calc(40px + env(safe-area-i
 .espera{padding:60px 10px;text-align:center;font-size:1.2rem}
 section{--cor:var(--azul);margin:0 0 34px}
 section.musica{--cor:#7a1f4d}section.noticias{--cor:#0b5a3c}section.estrelas{--cor:#5b2a86}
-section.saude{--cor:#0b5563}section.casa{--cor:#8a3410}section.piada{--cor:#5c4300}section.sabia{--cor:#1f4aa0}section.vivo{--cor:#7a1a1a}
+section.saude{--cor:#0b5563}section.casa{--cor:#8a3410}section.jogos{--cor:#0f4c5c}section.jardim{--cor:#17501a}section.trico{--cor:#6b1f6b}section.tunel{--cor:#7a2038}section.piada{--cor:#5c4300}section.sabia{--cor:#1f4aa0}section.vivo{--cor:#7a1a1a}
 .nome{display:flex;align-items:center;gap:12px;color:var(--cor);font-size:1.45rem;line-height:1.15;font-weight:800;margin:0 4px 12px}
 .nome svg{width:1.7em;height:1.7em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .cartao{background:var(--papel);border-radius:20px;overflow:hidden;margin:0 0 16px;border-top:8px solid var(--cor)}
@@ -43,6 +43,9 @@ div.seguir .linha{background:#fff;border-radius:18px;padding:16px;display:grid;g
 div.seguir h3{font-size:1.15rem}
 .fim{text-align:center;background:#fff;border-radius:20px;padding:26px 18px;display:grid;gap:14px;border-top:8px solid var(--sol);margin-bottom:34px}
 .fim h2{font-size:1.6rem;line-height:1.2}
+.menu{margin:0 0 34px}.assuntos{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:10px;margin-top:12px}.assuntos .botao{font-size:1rem;padding:10px 8px}
+.cartao+.botao{margin-bottom:12px}.cartao.depois{margin-top:16px}
+section,.menu{scroll-margin-top:12px}
 .dias{display:grid;gap:12px}
 .sala{position:fixed;inset:0;z-index:20;background:#0a1a26;color:#fff;overflow:auto;padding:calc(12px + env(safe-area-inset-top)) 14px 30px;display:grid;gap:16px;align-content:start}
 .sala .quadro{width:100%;max-width:960px;margin:0 auto;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
