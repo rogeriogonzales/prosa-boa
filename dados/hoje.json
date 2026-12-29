@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-29",
- "feito": "2026-12-29T11:15+00:00",
+ "feito": "2026-12-29T18:50+00:00",
  "bomdia": {
   "frase": "Que hoje apareça um motivo bobo para dar risada.",
   "tarde": "Hora de um café e de uma boa conversa.",
@@ -25,17 +25,17 @@
    "itens": [
     {
      "tipo": "link",
+     "titulo": "Cachorrinho Heleno, devolvido 3 vezes, é adotado e já passou o Natal com a nova família",
+     "fonte": "Só Notícia Boa",
+     "link": "https://www.sonoticiaboa.com.br/2026/12/29/cachorrinho-heleno-adotado-devolvido-tres-vezes-ganha-familia",
+     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-29T092253.895.jpg"
+    },
+    {
+     "tipo": "link",
      "titulo": "Lentilha: 7 curiosidades e 1 receita para o réveillon",
      "fonte": "CicloVivo",
      "link": "https://ciclovivo.com.br/vida-sustentavel/alimentacao/lentilha-7-curiosidades-e-1-receita-para-o-reveillon/",
      "foto": "https://ciclovivo.com.br/wp-content/uploads/2019/12/lentilha-1024x768.jpg"
-    },
-    {
-     "tipo": "link",
-     "titulo": "Calorão: arara pega mangueira sozinha para tomar banho e diverte a internet",
-     "fonte": "Só Notícia Boa",
-     "link": "https://www.sonoticiaboa.com.br/2026/12/26/arara-aladim-banho-mangueira-calor",
-     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/capa-arara-aladim.jpg"
     },
     {
      "tipo": "link",
@@ -51,12 +51,12 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "Roberto Carlos homenageia Erasmo Carlos e canta 'Amigo'",
-     "fonte": "Gshow",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDNyeXFXSEpSMWMzamdSX2RHX3NtMldUbUdPNENJSWtiUC1JOXZIdC1sdEQ5ckF0UTJMcWZjVERtNG93Tk9ydzBOM2hkaGpOaHIzSGZ6SHdYdm5WbUI0WVRVNE5NbVZPSkQ1R1FId3puNU54bXVBOU9RbW5MOHJtaUhYMlN4MkpzNFBqXzlRT0NtMl8xMVpod2JMcVZ1VXdkRUVlX0gyV2wwNkx6VEtPd0FaZWtJOUJP0gHHAUFVX3lxTFB3XzdERHdfLUkweVRLX3JMN2xuT3Y4eWxWRmNGT0NXV3d0aDNaTW5qMlJTZ2ZMMW0zSENFZEVSVUtmcGVHWVFHdmtlTm52b05SVVNwbXlLb0FmSXJCaE9yc1Q5UWlwMnVSWVdVeDFKTkxjcVJxWHRiakpwNl9pS1JnUmVuTDRXNzlvS1daVUthWGJDd094QUlHdUplMkF3cTVYVzYtZWhrLVZzMklEZUxWSElial9uV2JCdGxybWMyQzBrUGpuOFE?oc=5",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg/330px-Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "titulo": "Carta de Fernanda Montenegro a Roberto Marinho revela curiosidade sobre vinheta da Globo",
+     "fonte": "CARAS Brasil",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTkJtdnczYkhwc3Y5YUl5VXdjbk9aRVdFTVp2U2F3Y3I5d1B1M00yT3VlM244YkZDMWViRnVnbGkwTFR5T1RPdE01MjNpRzcwWU92XzRfMktJNHAySFdFc3p0MzVXZ3d5ekxSbk5xY20yREdFZFVlbDE0YWp6c1M5MWtaM0NTY3EwUXhuWmRkcGdQRWJvWUtoVGtxS1drdTNVYXpVOXRVU1JSTy0yUGtZMHExbUw5aFV0b0lmQXNwbFpHb1ZySWc?oc=5",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Fernanda_Montenegro_em_2023.png/330px-Fernanda_Montenegro_em_2023.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "credito": "Foto: Wikimedia Commons",
-     "astro": "Roberto Carlos"
+     "astro": "Fernanda Montenegro"
     },
     {
      "tipo": "video",

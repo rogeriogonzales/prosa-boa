@@ -53,7 +53,7 @@ function pinta() {
     const [x, y] = k.split(",").map(Number); b.setAttribute("aria-label", `Linha ${y + 1}, coluna ${x + 1}, ${letra(k) || "vazia"}`);
   }
   const t = document.createElement("small");
-  t.textContent = `${p.h ? "Deitada" : "Em pé"}, ${p.p.length} letras` + (certa(p) ? ". Acertou!" : cheia(p) ? ". Quase! Veja a letra riscada." : "");
+  t.textContent = certa(p) ? "Acertou!" : cheia(p) ? "Quase! Troque a letra riscada." : `${p.h ? "Deitada" : "Em pé"}, ${p.p.length} letras`;
   $("#dica").replaceChildren(p.d, t);
   $("#conta").textContent = `${prontas} de ${palavras.length}`;
   casas.get(aqui).scrollIntoView({ block: "nearest" });
@@ -95,12 +95,12 @@ function acabou() {
   setTimeout(() => { $("#fim").hidden = false; $("#outra").focus(); }, 900);
 }
 $("#outra").onclick = () => { delete D.letras[n]; const q = proximaLivre(n); guarda(); comeca(q); };
+$("#ajuda").onclick = ajuda;
 $("#antes").onclick = () => palavras.length && escolhe(atual - 1);
 $("#depois").onclick = () => palavras.length && escolhe(atual + 1);
 for (const [i, f] of ["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"].entries()) {
   const l = document.createElement("div");
   const tecla = (t, faz, larga) => { const b = document.createElement("button"); b.type = "button"; b.textContent = t; b.onclick = faz; if (larga) b.className = "larga"; return b; };
-  if (i === 2) l.append(tecla("Ajuda", ajuda, true));
   l.append(...[...f].map((c) => tecla(c, () => escreve(c))));
   if (i === 2) l.append(tecla("Apagar", apaga, true));
   $("#teclas").append(l);

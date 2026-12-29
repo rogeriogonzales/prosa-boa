@@ -2,8 +2,8 @@
 # Depois de mexer: python robo/cruzadas.py   (refaz dados/cruzadas.json)
 
 # cozinha
-BOLO | Doce de aniversário, com velinhas em cima
-PUDIM | Doce de leite condensado com calda de caramelo
+BOLO | Leva velinhas no aniversário
+PUDIM | Doce com calda de caramelo
 CAFE | Bebida preta que se passa no coador
 CHA | Bebida de camomila, boa para a noite
 ACUCAR | Adoça o café
@@ -12,7 +12,7 @@ ALHO | Tempero de dentes que espanta vampiro
 CEBOLA | Faz chorar quem corta
 FEIJAO | Faz par com o arroz
 ARROZ | Faz par com o feijão
-FAROFA | Acompanha o churrasco, feita de mandioca
+FAROFA | Vai com o churrasco, de mandioca
 QUEIJO | Faz par com a goiabada
 GOIABADA | No Romeu e Julieta, ela é a Julieta
 CANJICA | Doce de milho branco das festas juninas
@@ -63,7 +63,7 @@ LIMAO | Fruta azeda da limonada
 LARANJA | Fruta e cor
 MACA | Fruta da Branca de Neve
 MELANCIA | Verde por fora, vermelha por dentro
-MAMAO | Fruta cor de laranja, cheia de sementinhas pretas
+MAMAO | Fruta com sementinhas pretas
 JACA | A maior fruta do pomar
 GOIABA | Fruta da goiabada
 PERA | Fruta mais larga embaixo
@@ -85,27 +85,27 @@ POMAR | Onde se plantam frutas
 ROSA | Flor com espinhos, ou cor
 FLOR | Abre na primavera
 VIOLETA | Florzinha de vaso, roxa e delicada
-ORQUIDEA | Flor elegante que gosta de tronco de árvore
+ORQUIDEA | Flor que gosta de tronco de árvore
 MARGARIDA | Flor do bem-me-quer
 GIRASSOL | Flor amarela que acompanha o sol
 LIRIO | Flor branca e perfumada
 CACTO | Planta do deserto, cheia de espinhos
-SAMAMBAIA | Planta de folhas compridas, boa para pendurar
+SAMAMBAIA | Planta de pendurar, folhas compridas
 JARDIM | Lugar das flores
 VASO | Onde se põe a planta dentro de casa
 TERRA | Onde se planta a semente
 SEMENTE | Vai para a terra e vira planta
-RAIZ | Parte da planta que fica embaixo da terra
+RAIZ | Fica embaixo da terra, na planta
 FOLHA | Verde, cai no outono
 GALHO | Braço da árvore
 ADUBO | Comida das plantas
 REGADOR | Usado para molhar as plantas
 GRAMA | Tapete verde do jardim
-IPE | Árvore de flores amarelas, símbolo do Brasil
+IPE | Árvore de flores amarelas
 HORTELA | Folha refrescante do chá
-ALECRIM | Erva cheirosa: "...dourado, que nasceu no campo"
+ALECRIM | Erva da cantiga: "...dourado"
 ARRUDA | Galhinho contra mau-olhado
-PALMEIRA | "Minha terra tem...s, onde canta o sabiá"
+PALMEIRA | "Minha terra tem...s", diz o poema
 
 # bichos
 GATO | Animal que mia
@@ -137,7 +137,7 @@ ARARA | Ave grande e colorida
 TUCANO | Ave de bico enorme
 PAPAGAIO | Ave que imita a gente
 CORUJA | Ave da noite, símbolo da sabedoria
-BEIJAFLOR | Passarinho que para no ar (sem o tracinho)
+BEIJAFLOR | Passarinho que para no ar
 POMBA | Ave da paz
 ABELHA | Faz o mel
 FORMIGA | Trabalhava enquanto a cigarra cantava
@@ -174,7 +174,7 @@ AGULHA | Fina, de costura ou de tricô
 LINHA | Passa no buraco da agulha
 NOVELO | Bola de lã
 TRICO | Trabalho de lã com duas agulhas
-CROCHE | Trabalho de linha com uma agulha de gancho
+CROCHE | Trabalho de linha com gancho
 BOTAO | Fecha a camisa
 DEDAL | Protege o dedo de quem costura
 TESOURA | Corta o pano e o papel
@@ -213,7 +213,7 @@ NOIVA | Entra na igreja de branco
 FESTA | Tem bolo, música e convidados
 NATAL | Festa de 25 de dezembro
 PASCOA | Festa dos ovos de chocolate
-CARNAVAL | Festa de fantasia, em fevereiro ou março
+CARNAVAL | Festa de fantasia e samba
 FOGUEIRA | Arde na noite de São João
 BALAO | "Cai, cai, ..., aqui na minha mão"
 SANFONA | Instrumento do forró, que abre e fecha
@@ -238,7 +238,7 @@ PRESENTE | Vem embrulhado e com laço
 # música, novela e cinema
 SAMBA | Ritmo do carnaval carioca
 VALSA | Dança dos quinze anos e do casamento
-BOLERO | Dança romântica, dois pra lá, dois pra cá
+BOLERO | Dança: dois pra lá, dois pra cá
 FORRO | Dança do Nordeste, com sanfona
 FREVO | Dança de Pernambuco, com sombrinha
 TANGO | Dança da Argentina
@@ -250,7 +250,7 @@ PANDEIRO | Instrumento redondo do samba
 MUSICA | Entra pelo ouvido e mexe com a gente
 DISCO | Tocava na vitrola
 VITROLA | Tocava os discos antigos
-RADIO | Transmitia as novelas antes da televisão
+RADIO | Tocava novela antes da televisão
 NOVELA | Passa em capítulos na televisão
 ATRIZ | Fernanda Montenegro é uma
 CANTOR | Roberto Carlos é um
@@ -262,7 +262,7 @@ CIRCO | Tem palhaço, lona e picadeiro
 PALHACO | Tem nariz vermelho e faz rir
 ELIS | Cantora Regina, de "Águas de Março"
 DELON | Alain, o galã francês
-SOFIA | Loren, a estrela italiana (à moda brasileira)
+SOFIA | Loren, a estrela italiana
 JULIO | Iglesias, o cantor de "Hey!"
 ROBERTO | Carlos, o Rei
 TOM | Jobim, da "Garota de Ipanema"
@@ -284,8 +284,8 @@ PRAIA | Lugar de areia, sol e mar
 AREIA | Vira castelo na praia
 RIO | Corre para o mar
 LAGOA | Água parada, onde vivem os patos
-ILHA | Terra cercada de água por todos os lados
-SERRA | Montanhas, ou ferramenta de cortar madeira
+ILHA | Terra com água por todos os lados
+SERRA | Montanhas, ou corta madeira
 FAZENDA | Lugar do gado e da plantação
 PRACA | Tem banco, árvore e às vezes coreto
 RUA | Onde passam os carros
@@ -329,7 +329,7 @@ PIADA | Conta-se para fazer rir
 SONO | Vem de noite e fecha os olhos
 SONHO | Vem dormindo, ou recheado na padaria
 AMOR | O contrário do ódio
-SAUDADE | Aperta o peito quando alguém está longe
+SAUDADE | Aperta quando alguém está longe
 ALEGRIA | O contrário da tristeza
 PAZ | O contrário da guerra
 VIDA | "A ... é bela", filme italiano

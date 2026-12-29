@@ -33,8 +33,8 @@ def cabe(g, p, x, y, h):
     for i, c in enumerate(p):
         k = (x + dx * i, y + dy * i)
         if k in g:
-            if g[k] != c:
-                return -1
+            if g[k] != c or (i and (k[0] - dx, k[1] - dy) in g):
+                return -1  # duas casas seguidas já ocupadas: cobriria outra palavra (ALHO em GALHO)
             n += 1
         elif (k[0] + dy, k[1] + dx) in g or (k[0] - dy, k[1] - dx) in g:
             return -1  # encostaria em outra palavra
