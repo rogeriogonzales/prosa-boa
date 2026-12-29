@@ -140,6 +140,10 @@ def le_bau():
     return bau
 
 
+def le_piadas():
+    return [dict(zip(("comeco", "fim"), (re.sub(r"\s*//\s*", "\n", p.strip()) for p in l.split("|")))) for l in le_lista("piadas.txt")]
+
+
 def toca_aqui(v):
     """a consulta oficial do YouTube diz se o vídeo existe e aceita tocar fora do site"""
     try:
@@ -261,6 +265,7 @@ def monta(dia, agora, conta):
         "secoes": [{"id": i, "itens": [fecha(x) for x in l if x]} for i, l in secoes],
         "vivo": {**da_vez(prosa["vivo"], dia), **({"boato": fecha(boato)} if boato else {})},
         "pergunta": da_vez(prosa["perguntas"], dia),
+        "piada": da_vez(le_piadas(), dia),
     }
     edicao["secoes"] = [s for s in edicao["secoes"] if s["itens"]]
     for s in edicao["secoes"]:
@@ -335,6 +340,7 @@ def main():
     grava("usados.json", usados)
     grava("bau.json", [{k: b[k] for k in ("secao", "video", "titulo", "fonte")} for b in bau])
     grava("fotos.json", prosa["fotos"])
+    grava("piadas.json", le_piadas())
     dias = sorted((p for p in DADOS.glob("20??-??-??.json")), reverse=True)
     for p in dias[GUARDA_DIAS:]:
         p.unlink()

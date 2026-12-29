@@ -1,10 +1,10 @@
 {
- "dia": "2026-12-28",
- "feito": "2026-12-29T00:53+00:00",
+ "dia": "2026-12-29",
+ "feito": "2026-12-29T10:50+00:00",
  "bomdia": {
-  "frase": "Café passado, janela aberta e um dia inteirinho pela frente.",
-  "tarde": "Passei só para saber como foi o seu dia.",
-  "foto": "ipe.jpg"
+  "frase": "Que hoje apareça um motivo bobo para dar risada.",
+  "tarde": "Hora de um café e de uma boa conversa.",
+  "foto": "cafe.jpg"
  },
  "secoes": [
   {
@@ -12,11 +12,11 @@
    "itens": [
     {
      "tipo": "video",
-     "titulo": "Roberto Carlos canta \"Detalhes\" ao vivo",
-     "fonte": "Roberto Carlos",
-     "link": "https://youtu.be/54xxnkXqltw",
-     "video": "54xxnkXqltw",
-     "foto": "https://i.ytimg.com/vi/54xxnkXqltw/hqdefault.jpg"
+     "titulo": "\"Tocando em Frente\", com Almir Sater na viola",
+     "fonte": "TV Cultura",
+     "link": "https://youtu.be/SWtjTkixv5M",
+     "video": "SWtjTkixv5M",
+     "foto": "https://i.ytimg.com/vi/SWtjTkixv5M/hqdefault.jpg"
     }
    ]
   },
@@ -25,24 +25,24 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "16 cachorros que vivem nas ruas lotam pet shop para tomar água nesse calorão e são acolhidos",
+     "titulo": "Calorão: arara pega mangueira sozinha para tomar banho e diverte a internet",
      "fonte": "Só Notícia Boa",
-     "link": "https://www.sonoticiaboa.com.br/2026/12/27/cachorros-lotam-petshop-agua-fortaleza-calorao",
-     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/cachorros-agua-petshop.jpg"
+     "link": "https://www.sonoticiaboa.com.br/2026/12/26/arara-aladim-banho-mangueira-calor",
+     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/capa-arara-aladim.jpg"
     },
     {
      "tipo": "link",
-     "titulo": "Mochilas solares ajudam crianças a lerem à noite",
+     "titulo": "Auroville, a cidade que tem o silêncio como patrimônio cultural",
      "fonte": "CicloVivo",
-     "link": "https://ciclovivo.com.br/inovacao/inspiracao/mochilas-solares-ajudam-criancas-a-lerem-a-noite/",
-     "foto": "https://ciclovivo.com.br/wp-content/uploads/2025/01/1-1-1024x684.jpg"
+     "link": "https://ciclovivo.com.br/vida-sustentavel/bem-estar/auroville-a-cidade-que-tem-o-silencio-como-patrimonio-cultural/",
+     "foto": "https://ciclovivo.com.br/wp-content/uploads/2025/04/pexels-kichu98-19063168-1024x683.jpg"
     },
     {
      "tipo": "link",
-     "titulo": "Programação leva público ao Museu da Imagem e do Som no Rio",
-     "fonte": "Agência Brasil",
-     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
-     "foto": "https://imagens.ebc.com.br/-YZxEtipPsJWHvLJ7oZe3aZGt4g=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/0g0a9306.jpg?itok=6M9qbW1u"
+     "titulo": "Programa exibe documentário especial sobre como as aves inspiraram o maestro Tom Jobim",
+     "fonte": "Terra da Gente",
+     "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/25/programa-exibe-documentario-especial-sobre-como-as-aves-inspiraram-o-maestro-tom-jobim.ghtml",
+     "foto": "https://s2-g1.glbimg.com/OXqTts9d9waqvZQAQj9aHGi6SKw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/D/p7e6OPRgSTSMtapv5otQ/sem-nome-1200-x-800-px-9-.png"
     }
    ]
   },
@@ -51,18 +51,20 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "Zeca Pagodinho, Alcione e Jorge Aragão celebram a música brasileira em Salvador",
-     "fonte": "G1",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONmJ6WDVlalNlY2xHYWdmcjFOS1dwckF0MmV1Qm54OU95ZFg0bEdQTWJ3SWRFY1BFLVJ6QzRMTEdqcGpSeW1XaVY3b09vSmNRbmc1SEdNMk5pNS1BaVdCeUx4R3dGRzI2T0hDV3U4SjdEajVKTV9CSUFRd3p6Y2lnMm9SY0pmX045bC1zc3lFZ3c2M1FNN05PbmUxU1h3RC0xdzBEcjNMbzNpZi16TUw5RGE2RmZ0dFlxd1REUGY5ZGtKWUk0bTJkdjZua1ludjZSa0U4OUxkNkxnYmVOZWoxRkZRU1E2UdIB9AFBVV95cUxOSWpVNGpYM1dlM2dNUHlNWWlUV1BYcTZkR1QzbHdmeFJYYkFoVFFWZ0lXUTdUVFBBWUxtOWZmVjR3VHhkMGRsZ1BrUUcwckJCMkZEQTdpSkF4MllrS3JHSG14bHBWN1V1UVlzcHNLZHBFV2xXSEdsbWxfMmdiZ3BMUXBTaFdXRWZWd3l0NUhHNFNfYzliZEE2cHNwdHR4d2dXZnY3eXZyOHBCdjViallEWWlxZ3Y2SkEyNndJX25nSmtYRFNRUVJQNmtlYldEcXdVZ0xVQ1FRa1FFU29UV0VNSlFrd2xrVWVkMWFtWnVsNGRIUUNa?oc=5",
-     "astro": "Alcione"
+     "titulo": "Roberto Carlos homenageia Erasmo Carlos e canta 'Amigo'",
+     "fonte": "Gshow",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDNyeXFXSEpSMWMzamdSX2RHX3NtMldUbUdPNENJSWtiUC1JOXZIdC1sdEQ5ckF0UTJMcWZjVERtNG93Tk9ydzBOM2hkaGpOaHIzSGZ6SHdYdm5WbUI0WVRVNE5NbVZPSkQ1R1FId3puNU54bXVBOU9RbW5MOHJtaUhYMlN4MkpzNFBqXzlRT0NtMl8xMVpod2JMcVZ1VXdkRUVlX0gyV2wwNkx6VEtPd0FaZWtJOUJP0gHHAUFVX3lxTFB3XzdERHdfLUkweVRLX3JMN2xuT3Y4eWxWRmNGT0NXV3d0aDNaTW5qMlJTZ2ZMMW0zSENFZEVSVUtmcGVHWVFHdmtlTm52b05SVVNwbXlLb0FmSXJCaE9yc1Q5UWlwMnVSWVdVeDFKTkxjcVJxWHRiakpwNl9pS1JnUmVuTDRXNzlvS1daVUthWGJDd094QUlHdUplMkF3cTVYVzYtZWhrLVZzMklEZUxWSElial9uV2JCdGxybWMyQzBrUGpuOFE?oc=5",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg/330px-Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Foto: Wikimedia Commons",
+     "astro": "Roberto Carlos"
     },
     {
      "tipo": "video",
-     "titulo": "O dia em que Alain Delon foi homenageado em Cannes",
-     "fonte": "AFP Português",
-     "link": "https://youtu.be/sByJmI8rPiE",
-     "video": "sByJmI8rPiE",
-     "foto": "https://i.ytimg.com/vi/sByJmI8rPiE/hqdefault.jpg"
+     "titulo": "Alain Delon recebe a Palma de Ouro e se emociona (em francês)",
+     "fonte": "Festival de Cannes",
+     "link": "https://youtu.be/d6OhiapX_Y4",
+     "video": "d6OhiapX_Y4",
+     "foto": "https://i.ytimg.com/vi/d6OhiapX_Y4/hqdefault.jpg"
     }
    ]
   },
@@ -70,10 +72,12 @@
    "id": "saude",
    "itens": [
     {
-     "tipo": "link",
-     "titulo": "O que fazer para ajudar alguém com pressão alta?",
-     "fonte": "Portal Drauzio Varella",
-     "link": "https://drauziovarella.uol.com.br/doencas-cronicas/hipertensao/o-que-fazer-para-ajudar-alguem-com-pressao-alta/"
+     "tipo": "video",
+     "titulo": "Dr. Drauzio: é esquecimento ou desatenção?",
+     "fonte": "Drauzio Varella",
+     "link": "https://youtu.be/8PprL6KW51Y",
+     "video": "8PprL6KW51Y",
+     "foto": "https://i.ytimg.com/vi/8PprL6KW51Y/hqdefault.jpg"
     }
    ]
   },
@@ -82,11 +86,19 @@
    "itens": [
     {
      "tipo": "video",
-     "titulo": "Salada de feijão-fradinho pro Ano Novo: alimentos da sorte",
-     "fonte": "Panelinha",
-     "link": "https://youtu.be/6GUUm4xCFfk",
-     "video": "6GUUm4xCFfk",
-     "foto": "https://i.ytimg.com/vi/6GUUm4xCFfk/hqdefault.jpg"
+     "titulo": "Desperdício zero no Natal: use as sobras da ceia e faça essa receita com creme de milho",
+     "fonte": "TudoGostoso",
+     "link": "https://youtu.be/o16MQyi27RM",
+     "video": "o16MQyi27RM",
+     "foto": "https://i.ytimg.com/vi/o16MQyi27RM/hqdefault.jpg"
+    },
+    {
+     "tipo": "video",
+     "titulo": "Um brinde ao novo ano! Plantas e flores para decorar e celebrar",
+     "fonte": "Vida no Jardim",
+     "link": "https://youtu.be/rr64ptHxY_k",
+     "video": "rr64ptHxY_k",
+     "foto": "https://i.ytimg.com/vi/rr64ptHxY_k/hqdefault.jpg"
     }
    ]
   },
@@ -95,32 +107,29 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "Brasileiro descobre nova espécie de dinossauro de 125 milhões de anos",
-     "fonte": "Aventuras na História",
-     "link": "https://aventurasnahistoria.com.br/noticias/historia-hoje/brasileiro-descobre-nova-especie-de-dinossauro-de-125-milhoes-de-anos.phtml",
-     "foto": "https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/dinossauro-Paludohadros-proudlovii-406x228.jpg"
+     "titulo": "Niterói celebra dez anos de festival com shows gratuitos na Praia de Piratininga",
+     "fonte": "Viagem e Turismo",
+     "link": "https://viagemeturismo.abril.com.br/brasil/niteroi-celebra-dez-anos-de-festival-com-shows-gratuitos-na-praia-de-piratininga/",
+     "foto": "https://viagemeturismo.abril.com.br/wp-content/uploads/2026/12/960px-Praia_em_Piratininga_Niteroi_Rio_de_Janeiro_Brasil.jpg"
     },
     {
      "tipo": "video",
-     "titulo": "Os segredos do joão-de-barro",
+     "titulo": "Ararinhas-azuis: ver de perto a ave que quase sumiu",
      "fonte": "Planeta Aves",
-     "link": "https://youtu.be/8E0hG1iE1t4",
-     "video": "8E0hG1iE1t4",
-     "foto": "https://i.ytimg.com/vi/8E0hG1iE1t4/hqdefault.jpg"
+     "link": "https://youtu.be/irMKQSWoZRI",
+     "video": "irMKQSWoZRI",
+     "foto": "https://i.ytimg.com/vi/irMKQSWoZRI/hqdefault.jpg"
     }
    ]
   }
  ],
  "vivo": {
-  "titulo": "Ligaram dizendo que são do banco?",
-  "texto": "Desligue sem dó. Espere uns minutos e ligue você, se puder de outro telefone, para o número que está atrás do seu cartão. Banco de verdade não pede senha nem manda transferir dinheiro para \"proteger\" a conta.",
-  "boato": {
-   "tipo": "link",
-   "titulo": "É falso: promoção da Sadia de 10 mil kits com produtos de Natal; trata-se de golpe",
-   "fonte": "g1 Fato ou Fake",
-   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/17/e-fake-promocao-da-sadia-de-10-mil-kits-com-produtos-de-natal-trata-se-de-golpe.ghtml",
-   "foto": "https://s2-g1.glbimg.com/9tDQWOAdBJicrS48c5LYUhqtt84=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/R/FpbcMdRzGBHTAkfZFrxA/sadia.jpg"
-  }
+  "titulo": "Voz conhecida também se imita",
+  "texto": "Hoje o computador copia o rosto e a voz de gente famosa, até de médico, para vender remédio. Se o vídeo promete cura ou pede pressa, desconfie. Procure o canal oficial da pessoa."
  },
- "pergunta": "Quem era o seu galã preferido?"
+ "pergunta": "Qual música você sabe cantar inteira?",
+ "piada": {
+  "comeco": "O neto pergunta:\n— Vó, qual é a senha do computador?\n— É \"incorreta\".\n— Que senha esquisita! Por quê?",
+  "fim": "— Porque, quando eu esqueço, ele mesmo me lembra: \"sua senha está incorreta\"."
+ }
 }
