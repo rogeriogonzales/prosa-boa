@@ -1,0 +1,276 @@
+{
+ "frases": [
+  "Café passado, janela aberta e um dia inteirinho pela frente.",
+  "Que hoje apareça um motivo bobo para dar risada.",
+  "Tem gente que ilumina a casa só de chegar.",
+  "Um dia de cada vez, e este começou bonito.",
+  "Que o seu dia tenha cheiro de bolo no forno.",
+  "Amizade boa é aquela que continua a conversa de onde parou.",
+  "Hoje é um ótimo dia para ligar para quem faz falta.",
+  "Põe aquela música e deixa a casa dançar.",
+  "Passei só para deixar um abraço apertado.",
+  "Que não falte assunto, nem café, nem companhia.",
+  "A vida fica mais leve quando a gente divide a mesa.",
+  "Hoje pode ser um dia simples. Os melhores são.",
+  "Que as boas notícias achem o caminho da sua casa.",
+  "Capricha no sorriso, que ele combina com você.",
+  "Bateu saudade? Liga. É sempre boa hora.",
+  "Regue as plantas, regue as amizades. O resto floresce.",
+  "Que hoje você se surpreenda com uma gentileza.",
+  "Dia bonito é o que a gente enfeita com calma.",
+  "Você faz parte das minhas melhores lembranças.",
+  "Um passo, uma flor, uma prosa. E lá vai o dia.",
+  "Que a pressa espere lá fora enquanto o café esfria.",
+  "Quem tem história para contar nunca está sem companhia.",
+  "Use hoje a xícara bonita. Guardar para quê?",
+  "Que a sua semana tenha gosto de domingo.",
+  "Riso solto, coração tranquilo e o resto se ajeita.",
+  "Um abraço bem apertado para começar o dia.",
+  "Que você encontre hoje uma música que não ouvia há anos.",
+  "Gente querida é o melhor lugar do mundo.",
+  "Guarde um tempinho só para você.",
+  "O sol já fez a parte dele. Agora é com a gente!",
+  "Que o dia seja leve como roupa no varal."
+ ],
+ "perguntas": [
+  "Quem era o seu galã preferido?",
+  "Qual música você sabe cantar inteira?",
+  "Qual foi a viagem mais bonita da sua vida?",
+  "Que novela parava a sua casa?",
+  "Que comida tem gosto de infância?",
+  "Qual era o baile mais animado da cidade?",
+  "Que filme você viu mais de uma vez no cinema?",
+  "Quem fazia o melhor café da família?",
+  "Qual foi o seu primeiro emprego?",
+  "Que cheiro lembra a casa da sua avó?",
+  "Que lugar você ainda quer conhecer?",
+  "Quem foi a sua melhor amiga de escola?",
+  "Que flor não pode faltar no seu jardim?",
+  "Qual receita você nunca contou para ninguém?",
+  "Que música tocou no seu casamento?",
+  "Que artista você gostaria de ter conhecido?",
+  "Qual era a brincadeira preferida na rua?"
+ ],
+ "vivo": [
+  {
+   "titulo": "Ligaram dizendo que são do banco?",
+   "texto": "Desligue sem dó. Espere uns minutos e ligue você, se puder de outro telefone, para o número que está atrás do seu cartão. Banco de verdade não pede senha nem manda transferir dinheiro para \"proteger\" a conta."
+  },
+  {
+   "titulo": "Voz conhecida também se imita",
+   "texto": "Hoje o computador copia o rosto e a voz de gente famosa, até de médico, para vender remédio. Se o vídeo promete cura ou pede pressa, desconfie. Procure o canal oficial da pessoa."
+  },
+  {
+   "titulo": "\"Oi, troquei de número\"",
+   "texto": "Alguém da família pedindo dinheiro de um número novo? Ligue para o número antigo ou faça uma pergunta que só a pessoa sabe responder. Quem é da casa não se ofende."
+  },
+  {
+   "titulo": "Pressa é o truque preferido",
+   "texto": "\"Só hoje\", \"últimas horas\", \"faça agora\". Golpista não quer que você pense. Se é bom de verdade, continua bom amanhã."
+  },
+  {
+   "titulo": "O código que chega por mensagem é seu",
+   "texto": "Aquele número de seis dígitos é a chave do seu WhatsApp. Ninguém precisa dele: nem banco, nem loja, nem suporte. Pediu o código, é golpe."
+  },
+  {
+   "titulo": "Antes de passar adiante, três perguntas",
+   "texto": "Quem publicou? Quando foi? Saiu em mais algum lugar conhecido? Se faltar uma resposta, guarde. Mensagem parada não engana ninguém."
+  },
+  {
+   "titulo": "Notícia velha com roupa nova",
+   "texto": "Foto e vídeo antigos voltam como se fossem de hoje. Procure a data. Se não tem data, já é um bom motivo para desconfiar."
+  },
+  {
+   "titulo": "O artista \"morreu\" de novo?",
+   "texto": "Famoso morre muitas vezes na internet e continua almoçando em casa. Se fosse verdade, estaria em todos os jornais. Procure antes de se entristecer."
+  },
+  {
+   "titulo": "Remédio que \"os médicos escondem\"",
+   "texto": "Remédio bom ninguém consegue esconder. Quando um tratamento funciona, ele vai para a farmácia e para o posto de saúde, não para uma corrente. Na dúvida, pergunte ao seu médico."
+  },
+  {
+   "titulo": "Prêmio de sorteio que você não fez",
+   "texto": "Ganhou sem participar? Então quem ganha é o outro. Não clique, não preencha e não pague \"taxa de entrega\"."
+  },
+  {
+   "titulo": "Pix errado na sua conta?",
+   "texto": "Se alguém pedir de volta, não faça um Pix novo. Abra o aplicativo do banco, ache o Pix recebido e use a opção de devolver. Assim o dinheiro volta para quem mandou de verdade."
+  },
+  {
+   "titulo": "O entregador pediu para tirar uma foto?",
+   "texto": "Desconfie de brinde que precisa do seu rosto ou documento. Essa foto pode servir para abrir conta e pedir empréstimo no seu nome. Agradeça e recuse."
+  },
+  {
+   "titulo": "Aposentadoria com \"dinheiro esquecido\"",
+   "texto": "O INSS não manda link por WhatsApp para liberar valor. Para conferir, use o aplicativo Meu INSS ou ligue para o 135."
+  },
+  {
+   "titulo": "Mensagem com duas setinhas",
+   "texto": "Quando o WhatsApp mostra duas setinhas em cima da mensagem, ela já passou por muita gente e ninguém sabe quem começou. Leia como quem ouve fofoca de fila: com um pé atrás."
+  },
+  {
+   "titulo": "Parcela que você não pediu",
+   "texto": "Olhe o extrato do benefício de vez em quando. Achou desconto ou empréstimo estranho? Ligue 135 e conte para alguém da família. Isso acontece com muita gente e tem conserto."
+  },
+  {
+   "titulo": "A foto pode ser de mentira",
+   "texto": "O computador desenha gente que nunca existiu e cenas que nunca aconteceram. Mesmo a foto perfeita pode ser falsa. Procure quem publicou primeiro. Sem nome e sem data? Só admire, não passe adiante."
+  },
+  {
+   "titulo": "Seu truque contra golpe",
+   "texto": "Combine uma palavra secreta com a família. Se alguém ligar em apuros pedindo dinheiro, peça a palavra. Não sabe? Desligue."
+  }
+ ],
+ "fotos": [
+  {
+   "arq": "ipe.jpg",
+   "alt": "Ipê-amarelo florido ao lado de uma estradinha",
+   "autor": "Tiago Firmino Boaven…",
+   "licenca": "CC BY 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ip%C3%AA_amarelo_florido,_%C3%A0s_margens_da_Lagoa_do_IFMG_campus_Bambu%C3%AD._-_panoramio.jpg"
+  },
+  {
+   "arq": "cafe.jpg",
+   "alt": "Xícara de café",
+   "autor": "TorbeyCharbel",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Morning_black_American_coffee.jpg"
+  },
+  {
+   "arq": "hortensia.jpg",
+   "alt": "Hortênsias cor-de-rosa e lilás",
+   "autor": "Ірина Бучнєва",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_(flowers).jpg"
+  },
+  {
+   "arq": "cachorro.jpg",
+   "alt": "Filhote de golden retriever",
+   "autor": "MichaelMcPhee",
+   "licenca": "CC BY 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Callie_the_golden_retriever_puppy.jpg"
+  },
+  {
+   "arq": "bonde.jpg",
+   "alt": "Bonde amarelo em Lisboa",
+   "autor": "Christine Zenino from Chicago, US",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Tram_28;_Lisbon_(5282021178).jpg"
+  },
+  {
+   "arq": "girassois.jpg",
+   "alt": "Campo de girassóis",
+   "autor": "Audrey from Central Pennsylvania, USA",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sunflower_Field_(7848177492).jpg"
+  },
+  {
+   "arq": "cataratas.jpg",
+   "alt": "Cataratas do Iguaçu",
+   "autor": "Acediscovery",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Iguazu-Falls-January-2013.jpg"
+  },
+  {
+   "arq": "gatinho.jpg",
+   "alt": "Gatinho malhado na palma da mão",
+   "autor": "Leo Rodman",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_kitten_in_the_hand_(Flickr).jpg"
+  },
+  {
+   "arq": "lavanda.jpg",
+   "alt": "Campo de lavanda na Provença",
+   "autor": "dronepicr",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lavender_field_in_Provence,_France_(51695613559).jpg"
+  },
+  {
+   "arq": "orquidea.jpg",
+   "alt": "Orquídea lilás",
+   "autor": "Daderot",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cattleya_chocolate_-_Orchid_Nursery_Margaret_Mee_-_DSC09742.JPG"
+  },
+  {
+   "arq": "jangada.jpg",
+   "alt": "Jangada na beira do mar",
+   "autor": "L.vlaar",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jangada_vertrekt_van_het_strand_van_Guajiru.jpg"
+  },
+  {
+   "arq": "ninfeia.jpg",
+   "alt": "Flor cor-de-rosa em um lago com gotas de chuva",
+   "autor": "AdvaitaMakaranda",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Water_lily_in_the_rain.jpg"
+  },
+  {
+   "arq": "primavera.jpg",
+   "alt": "Buganvília florida",
+   "autor": "Forest &amp; Kim Starr",
+   "licenca": "CC BY 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Starr_030418-0058_Bougainvillea_spectabilis.jpg"
+  },
+  {
+   "arq": "filhote.jpg",
+   "alt": "Filhote de cachorro branco",
+   "autor": "https://pixabay.com/users/jaclou-dl-5602",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_puppy_(3813393).jpg"
+  },
+  {
+   "arq": "douro.jpg",
+   "alt": "Vinhedos no vale do Douro",
+   "autor": "Varun Shiv Kapur",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:View_of_the_Douro_valley_vineyards_on_rocky_schist.jpg"
+  },
+  {
+   "arq": "beija-flor.jpg",
+   "alt": "Beija-flor em um hibisco amarelo",
+   "autor": "Marinelson Almeida - Traveling through B",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Meu_amigo_Beija-Fl%C3%B4r_-_My_friend_Hummingbird!_(15508868079).jpg"
+  },
+  {
+   "arq": "queda.jpg",
+   "alt": "Queda-d'água nas Cataratas do Iguaçu",
+   "autor": "Acediscovery",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Iguazu-Falls-January-2013-4.jpg"
+  },
+  {
+   "arq": "margaridas.jpg",
+   "alt": "Margaridas no campo",
+   "autor": "Gerda Arendt",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Meadow_full_of_daisies,_Idstein.jpg"
+  },
+  {
+   "arq": "amanhecer.jpg",
+   "alt": "Sol nascendo sobre a plantação",
+   "autor": "Summer Stock",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sunflower_field_at_sunset.jpg"
+  },
+  {
+   "arq": "gato.jpg",
+   "alt": "Gatinho cinza olhando para baixo",
+   "autor": "Mrmiscellanious",
+   "licenca": "domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Kitten-stare.jpg"
+  }
+ ],
+ "frases_tarde": [
+  "Passei só para saber como foi o seu dia.",
+  "Hora de um café e de uma boa conversa.",
+  "Que o fim do dia chegue de mansinho.",
+  "Lembrei de você e vim deixar um abraço.",
+  "O dia rendeu? Então agora é a sua vez de descansar.",
+  "Tem conversa que é melhor que novela. A nossa, por exemplo.",
+  "Que não falte uma música boa para fechar o dia.",
+  "Amanhã tem mais. Hoje já foi bonito."
+ ]
+}

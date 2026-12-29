@@ -1,0 +1,23 @@
+# Em "De olho vivo" o assunto é golpe: só estas palavras barradas podem passar.
+golpe
+golpes
+fraude*
+alerta
+alertas
+cura
+milagr*
+emagrec*
+promoc*
+oferta*
+emprestimo*
+taxa
+taxas
+publi
+risco*
+remedio*
+doenca*
+diabetes
+dor
+dores
+desconto*
+cupom

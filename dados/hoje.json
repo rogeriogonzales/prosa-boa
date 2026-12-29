@@ -1,0 +1,126 @@
+{
+ "dia": "2026-12-28",
+ "feito": "2026-12-29T00:53+00:00",
+ "bomdia": {
+  "frase": "Café passado, janela aberta e um dia inteirinho pela frente.",
+  "tarde": "Passei só para saber como foi o seu dia.",
+  "foto": "ipe.jpg"
+ },
+ "secoes": [
+  {
+   "id": "musica",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "Roberto Carlos canta \"Detalhes\" ao vivo",
+     "fonte": "Roberto Carlos",
+     "link": "https://youtu.be/54xxnkXqltw",
+     "video": "54xxnkXqltw",
+     "foto": "https://i.ytimg.com/vi/54xxnkXqltw/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "noticias",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "16 cachorros que vivem nas ruas lotam pet shop para tomar água nesse calorão e são acolhidos",
+     "fonte": "Só Notícia Boa",
+     "link": "https://www.sonoticiaboa.com.br/2026/12/27/cachorros-lotam-petshop-agua-fortaleza-calorao",
+     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/cachorros-agua-petshop.jpg"
+    },
+    {
+     "tipo": "link",
+     "titulo": "Mochilas solares ajudam crianças a lerem à noite",
+     "fonte": "CicloVivo",
+     "link": "https://ciclovivo.com.br/inovacao/inspiracao/mochilas-solares-ajudam-criancas-a-lerem-a-noite/",
+     "foto": "https://ciclovivo.com.br/wp-content/uploads/2025/01/1-1-1024x684.jpg"
+    },
+    {
+     "tipo": "link",
+     "titulo": "Programação leva público ao Museu da Imagem e do Som no Rio",
+     "fonte": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
+     "foto": "https://imagens.ebc.com.br/-YZxEtipPsJWHvLJ7oZe3aZGt4g=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/0g0a9306.jpg?itok=6M9qbW1u"
+    }
+   ]
+  },
+  {
+   "id": "estrelas",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "Zeca Pagodinho, Alcione e Jorge Aragão celebram a música brasileira em Salvador",
+     "fonte": "G1",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONmJ6WDVlalNlY2xHYWdmcjFOS1dwckF0MmV1Qm54OU95ZFg0bEdQTWJ3SWRFY1BFLVJ6QzRMTEdqcGpSeW1XaVY3b09vSmNRbmc1SEdNMk5pNS1BaVdCeUx4R3dGRzI2T0hDV3U4SjdEajVKTV9CSUFRd3p6Y2lnMm9SY0pmX045bC1zc3lFZ3c2M1FNN05PbmUxU1h3RC0xdzBEcjNMbzNpZi16TUw5RGE2RmZ0dFlxd1REUGY5ZGtKWUk0bTJkdjZua1ludjZSa0U4OUxkNkxnYmVOZWoxRkZRU1E2UdIB9AFBVV95cUxOSWpVNGpYM1dlM2dNUHlNWWlUV1BYcTZkR1QzbHdmeFJYYkFoVFFWZ0lXUTdUVFBBWUxtOWZmVjR3VHhkMGRsZ1BrUUcwckJCMkZEQTdpSkF4MllrS3JHSG14bHBWN1V1UVlzcHNLZHBFV2xXSEdsbWxfMmdiZ3BMUXBTaFdXRWZWd3l0NUhHNFNfYzliZEE2cHNwdHR4d2dXZnY3eXZyOHBCdjViallEWWlxZ3Y2SkEyNndJX25nSmtYRFNRUVJQNmtlYldEcXdVZ0xVQ1FRa1FFU29UV0VNSlFrd2xrVWVkMWFtWnVsNGRIUUNa?oc=5",
+     "astro": "Alcione"
+    },
+    {
+     "tipo": "video",
+     "titulo": "O dia em que Alain Delon foi homenageado em Cannes",
+     "fonte": "AFP Português",
+     "link": "https://youtu.be/sByJmI8rPiE",
+     "video": "sByJmI8rPiE",
+     "foto": "https://i.ytimg.com/vi/sByJmI8rPiE/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "saude",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "O que fazer para ajudar alguém com pressão alta?",
+     "fonte": "Portal Drauzio Varella",
+     "link": "https://drauziovarella.uol.com.br/doencas-cronicas/hipertensao/o-que-fazer-para-ajudar-alguem-com-pressao-alta/"
+    }
+   ]
+  },
+  {
+   "id": "casa",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "Salada de feijão-fradinho pro Ano Novo: alimentos da sorte",
+     "fonte": "Panelinha",
+     "link": "https://youtu.be/6GUUm4xCFfk",
+     "video": "6GUUm4xCFfk",
+     "foto": "https://i.ytimg.com/vi/6GUUm4xCFfk/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sabia",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "Brasileiro descobre nova espécie de dinossauro de 125 milhões de anos",
+     "fonte": "Aventuras na História",
+     "link": "https://aventurasnahistoria.com.br/noticias/historia-hoje/brasileiro-descobre-nova-especie-de-dinossauro-de-125-milhoes-de-anos.phtml",
+     "foto": "https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/dinossauro-Paludohadros-proudlovii-406x228.jpg"
+    },
+    {
+     "tipo": "video",
+     "titulo": "Os segredos do joão-de-barro",
+     "fonte": "Planeta Aves",
+     "link": "https://youtu.be/8E0hG1iE1t4",
+     "video": "8E0hG1iE1t4",
+     "foto": "https://i.ytimg.com/vi/8E0hG1iE1t4/hqdefault.jpg"
+    }
+   ]
+  }
+ ],
+ "vivo": {
+  "titulo": "Ligaram dizendo que são do banco?",
+  "texto": "Desligue sem dó. Espere uns minutos e ligue você, se puder de outro telefone, para o número que está atrás do seu cartão. Banco de verdade não pede senha nem manda transferir dinheiro para \"proteger\" a conta.",
+  "boato": {
+   "tipo": "link",
+   "titulo": "É falso: promoção da Sadia de 10 mil kits com produtos de Natal; trata-se de golpe",
+   "fonte": "g1 Fato ou Fake",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/17/e-fake-promocao-da-sadia-de-10-mil-kits-com-produtos-de-natal-trata-se-de-golpe.ghtml",
+   "foto": "https://s2-g1.glbimg.com/9tDQWOAdBJicrS48c5LYUhqtt84=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/R/FpbcMdRzGBHTAkfZFrxA/sadia.jpg"
+  }
+ },
+ "pergunta": "Quem era o seu galã preferido?"
+}

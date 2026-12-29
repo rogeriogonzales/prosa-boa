@@ -1,0 +1,194 @@
+{
+ "fontes": [
+  {
+   "nome": "Só Notícia Boa",
+   "secao": "noticias",
+   "url": "https://www.sonoticiaboa.com.br/feed",
+   "peso": 3,
+   "dias": 3
+  },
+  {
+   "nome": "Conexão Planeta",
+   "secao": "noticias",
+   "url": "https://conexaoplaneta.com.br/feed/",
+   "peso": 2,
+   "dias": 5
+  },
+  {
+   "nome": "Agência Brasil",
+   "secao": "noticias",
+   "url": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml",
+   "peso": 1,
+   "dias": 4
+  },
+  {
+   "nome": "CicloVivo",
+   "secao": "noticias",
+   "url": "https://ciclovivo.com.br/feed/",
+   "peso": 1,
+   "dias": 5
+  },
+  {
+   "nome": "g1 Turismo",
+   "secao": "noticias",
+   "url": "https://g1.globo.com/rss/g1/turismo-e-viagem/",
+   "peso": 0,
+   "dias": 10
+  },
+  {
+   "nome": "Terra da Gente",
+   "secao": "noticias",
+   "url": "https://g1.globo.com/rss/g1/sp/campinas-regiao/terra-da-gente/",
+   "peso": 1,
+   "dias": 6
+  },
+  {
+   "nome": "Viagem e Turismo",
+   "secao": "sabia",
+   "url": "https://viagemeturismo.abril.com.br/feed",
+   "peso": 0,
+   "dias": 6
+  },
+  {
+   "nome": "Aventuras na História",
+   "secao": "sabia",
+   "url": "https://aventurasnahistoria.com.br/feed",
+   "peso": 1,
+   "dias": 4
+  },
+  {
+   "nome": "Superinteressante",
+   "secao": "sabia",
+   "url": "https://super.abril.com.br/feed",
+   "peso": 1,
+   "dias": 6
+  },
+  {
+   "nome": "Portal Drauzio Varella",
+   "secao": "saude",
+   "url": "https://drauziovarella.uol.com.br/feed/",
+   "peso": 1,
+   "dias": 45
+  },
+  {
+   "nome": "Panelinha",
+   "secao": "casa",
+   "canal": "UCfSPnAlDUTiIOAvNOI-a4yQ",
+   "peso": 2,
+   "dias": 40
+  },
+  {
+   "nome": "TudoGostoso",
+   "secao": "casa",
+   "canal": "UCBuP6FLScLbgTEUWP0wmI3A",
+   "peso": 0,
+   "dias": 20
+  },
+  {
+   "nome": "Receitas de Pai",
+   "secao": "casa",
+   "canal": "UCF5WzS-iBJRfp_EcFI-GT1w",
+   "peso": 1,
+   "dias": 40
+  },
+  {
+   "nome": "Minhas Plantas",
+   "secao": "quintal",
+   "canal": "UC-8Uff7i2h5qtIvjXJDJqYA",
+   "peso": 1,
+   "dias": 60
+  },
+  {
+   "nome": "Vida no Jardim",
+   "secao": "quintal",
+   "canal": "UCsfqn3NfEJ3xu52_wpIgDRA",
+   "peso": 1,
+   "dias": 40
+  },
+  {
+   "nome": "Manual do Mundo",
+   "secao": "sabia",
+   "canal": "UCKHhA5hN2UohhFDfNXB_cvQ",
+   "peso": 1,
+   "dias": 40,
+   "so": [
+    "como",
+    "por que",
+    "maior",
+    "mundo",
+    "segredo*",
+    "historia",
+    "funciona*"
+   ]
+  },
+  {
+   "nome": "g1 Fato ou Fake",
+   "secao": "vivo",
+   "url": "https://g1.globo.com/rss/g1/fato-ou-fake/",
+   "dias": 20,
+   "so": [
+    "golpe*",
+    "pix",
+    "whatsapp",
+    "inss",
+    "remedio*",
+    "medico*",
+    "cura",
+    "drauzio",
+    "receita federal",
+    "correios",
+    "promocao",
+    "brinde*",
+    "aposentad*"
+   ]
+  }
+ ],
+ "astros": [
+  "Kevin Costner",
+  "Sophia Loren",
+  "Roberto Carlos",
+  "Fernanda Montenegro",
+  "Maria Bethânia",
+  "Tony Ramos",
+  "Ney Matogrosso",
+  "Gilberto Gil",
+  "Caetano Veloso",
+  "Alcione",
+  "Ana Maria Braga",
+  "Julio Iglesias",
+  "André Rieu",
+  "Andrea Bocelli",
+  "Meryl Streep",
+  "Richard Gere",
+  "Antônio Fagundes",
+  "Almir Sater",
+  "Paul McCartney",
+  "Harrison Ford",
+  "Al Pacino",
+  "Pierce Brosnan",
+  "George Clooney",
+  "Julia Roberts",
+  "Glória Pires",
+  "Chitãozinho",
+  "Milton Nascimento"
+ ],
+ "veiculos": [
+  "G1",
+  "g1",
+  "Gshow",
+  "gshow",
+  "Globo",
+  "CNN Brasil",
+  "CARAS Brasil",
+  "Rolling Stone Brasil",
+  "Billboard Brasil",
+  "AdoroCinema",
+  "Agência Brasil"
+ ],
+ "preferidos": [
+  "Kevin Costner",
+  "Sophia Loren",
+  "Roberto Carlos",
+  "Fernanda Montenegro"
+ ]
+}

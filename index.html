@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data: blob:; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Prosa Boa</title>
+<meta name="description" content="Todo dia: música, notícia boa, astros, saúde e casa. Letra grande e sem propaganda.">
+<meta name="theme-color" content="#0f3d5e">
+<meta property="og:title" content="Prosa Boa">
+<meta property="og:description" content="Todo dia: música, notícia boa, astros, saúde e casa.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Prosa Boa">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <h1>Prosa Boa</h1>
+  <button id="letra" type="button" class="letra">Letra maior</button>
+  <p id="data"></p>
+</header>
+<main id="tela"><p class="espera">Buscando a prosa de hoje…</p></main>
+<div id="sala" class="sala" role="dialog" aria-modal="true" aria-labelledby="sala-titulo" hidden>
+  <button id="fechar" type="button" class="botao claro">Fechar o vídeo</button>
+  <div id="quadro" class="quadro"></div>
+  <h2 id="sala-titulo"></h2>
+  <div id="sala-acoes"></div>
+</div>
+<p id="aviso" class="aviso" role="status" hidden></p>
+<script src="app.js"></script>
+</body>
+</html>

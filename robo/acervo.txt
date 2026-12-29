@@ -1,0 +1,98 @@
+# Baú: vídeos escolhidos a dedo, só de canais oficiais ou verificados.
+# Uma linha por vídeo:  seção | código do YouTube | título que aparece | fonte
+# Seções: musica, estrelas, saude, casa, sabia. Para tirar um vídeo, apague a linha.
+# Depois de mexer: python robo/coleta.py --confere-bau
+
+musica | 54xxnkXqltw | Roberto Carlos canta "Detalhes" ao vivo | Roberto Carlos
+musica | SWtjTkixv5M | "Tocando em Frente", com Almir Sater na viola | TV Cultura
+musica | Fxac2CJDo8A | Tonico e Tinoco: "Tristeza do Jeca" | TV Cultura
+musica | FI1b9RK10JI | Elis Regina canta "Águas de Março" | Trama
+musica | YPO1iaetL2I | Maria Bethânia no palco: "Reconvexo" | Biscoito Fino
+musica | ajjdY070VU4 | Charles Aznavour: "She" | Charles Aznavour
+musica | w019MzRosmk | Frank Sinatra canta "My Way" em Nova York, 1974 | Frank Sinatra
+musica | TdWEhMOrRpQ | Andrea Bocelli: "Con te partirò", ao ar livre na Itália | Andrea Bocelli
+musica | UvTnTXKl69Q | Nat King Cole: "Unforgettable" | Nat King Cole
+musica | RUz1pZ_LujU | Dean Martin: "That's Amore" | Dean Martin
+musica | __bO_WXELG0 | Julio Iglesias: "Ni te tengo, ni te olvido" | Julio Iglesias
+musica | 5mfEJa7ydCQ | Julio Iglesias: "Hey!", no show sob as estrelas | Julio Iglesias
+musica | OO7FhthH12A | Nelson Gonçalves: "A Volta do Boêmio" | Nelson Gonçalves
+musica | ePW8z08IfdQ | Nelson Gonçalves: "Naquela Mesa" | Nelson Gonçalves
+musica | DWofJkCp_gs | Ângela Maria e Cauby Peixoto: "Brigas" | Lua Music
+musica | psJPxwOIsRQ | Agnaldo Rayol canta a "Ave Maria" | Agnaldo Rayol
+musica | tOOh0RK0JP4 | Agnaldo Timóteo: "Os Verdes Campos da Minha Terra" | Agnaldo Timóteo
+musica | ePjtnSPFWK8 | Chitãozinho e Xororó: "Evidências" | Chitãozinho & Xororó
+musica | xFrGuyw1V8s | ABBA: "Dancing Queen" | ABBA
+musica | XpqqjU7u5Yc | Bee Gees: "How Deep Is Your Love" | Bee Gees
+musica | evETS8_WFGE | Carpenters: "Only Yesterday" | Carpenters
+musica | IjyhuQmi94s | André Rieu e orquestra: "Mama" | André Rieu
+musica | 5prqzbWsnLE | André Rieu: "Non ti scordar di me" | André Rieu
+musica | DXt-6x2_3Qo | André Rieu: "Love in Venice" | André Rieu
+musica | 1zD0MmA8wPU | André Rieu: "Happy Days Are Here Again" | André Rieu
+musica | mQ2KgtFOdX8 | Roberto Carlos: "Além do Horizonte" | Roberto Carlos
+musica | wFeY4NGM0LM | Roberto Carlos: "Eu Ofereço Flores" | Roberto Carlos
+musica | vYtdPExKraM | Maria Bethânia: show completo "Tempo Tempo Tempo Tempo" | Maria Bethânia
+musica | -mWxGkx4ZLc | Alceu Valença com a Orquestra Ouro Preto | Orquestra Ouro Preto
+musica | 2UZTz1vIDs4 | "Amor, I Love You" com orquestra | Orquestra Ouro Preto
+musica | apStiFPyU-Q | Inezita Barroso e o regional: "Viola, Minha Viola" | Viola, Minha Viola
+musica | RWeUpeOPS3g | "Viola, Minha Viola": grandes encontros | Viola, Minha Viola
+musica | IsAFYGRC4aA | "Viola, Minha Viola": as modas de viola | Viola, Minha Viola
+musica | TuZpGt5PZrI | "Viola, Minha Viola": clima de festa junina | Viola, Minha Viola
+musica | ZRfJmM2H9A0 | Rolando Boldrin conta e encanta: "Máquina de Escrever" | Sr. Brasil
+musica | oqnKQS5spgU | "A Jardineira", marchinha de sempre | Sr. Brasil
+musica | 9bbHvXvu9Ww | Recordar é viver: Elis Regina | TV Brasil
+musica | LB3eWrZAjqU | Recordar é viver: Cartola | TV Brasil
+musica | BayRFvy730c | Recordar é viver: Clara Nunes | TV Brasil
+
+estrelas | sByJmI8rPiE | O dia em que Alain Delon foi homenageado em Cannes | AFP Português
+estrelas | d6OhiapX_Y4 | Alain Delon recebe a Palma de Ouro e se emociona (em francês) | Festival de Cannes
+estrelas | bTw1c35ypD0 | Kevin Costner também canta: com a banda Modern West | Kevin Costner & Modern West
+estrelas | n9HfGCbbvtw | Kevin Costner no palco: "Let Me Be the One" | earMUSIC
+estrelas | _Fl7vDRKUho | A noite do Oscar de Kevin Costner, em 1991 | Oscars
+estrelas | uc8NMbrW7mI | "Dança com Lobos": relembre o filme de Kevin Costner | Rotten Tomatoes
+estrelas | A9pz1lfJysM | Sophia Loren conversa com Johnny Carson (em inglês) | Johnny Carson
+estrelas | mkaYze9pIiE | Sophia Loren em entrevista de 1986 (em inglês) | ThamesTv
+estrelas | uirBWk-qd9A | Audrey Hepburn canta "Moon River" na janela | Movieclips
+estrelas | swloMVFALXw | Gene Kelly: "Cantando na Chuva", a cena inteira | Turner Classic Movies
+estrelas | pyMU8O2B2Vs | "Bom Dia!": a dança mais alegre do cinema | Warner Bros.
+estrelas | J-p6xFMGK7g | "Casablanca": toque outra vez "As Time Goes By" | Turner Classic Movies
+estrelas | 06RlwN0nddQ | Fred Astaire e Ginger Rogers dançam em 1936 | Turner Classic Movies
+estrelas | 8_JPDEHU1ok | Paul Newman passeia de bicicleta em "Butch Cassidy" | Movieclips
+estrelas | c1o8dUVGIdA | Uma conversa com Fernanda Montenegro | Canal Brasil
+estrelas | jOfiX1iqKj8 | Fernanda Montenegro no Globo de Ouro | UOL
+estrelas | HiQb13cME2A | Rita Lee e o primeiro selinho da Hebe | O Globo
+estrelas | g1aVxmYLTEI | Como recriaram o palco do Chacrinha | TV Globo
+estrelas | zyfOCgjsJug | Cenas marcantes do cinema de Hector Babenco | Itaú Cultural
+estrelas | Ee86CLX1HbY | Mazzaropi: "O Vendedor de Linguiça", filme completo | NetMovies Clássicos
+
+saude | _cPSjc8OZ_w | Dr. Drauzio: hábitos que melhoram o sono | Drauzio Varella
+saude | 8PprL6KW51Y | Dr. Drauzio: é esquecimento ou desatenção? | Drauzio Varella
+saude | ojDD4WzzksA | Dr. Drauzio: soneca de dia faz bem? | Drauzio Varella
+saude | Gnh3dwps_jE | Dr. Drauzio: por que se mexer | Drauzio Varella
+saude | 3VbhuAkqSy8 | Dr. Drauzio: como cuidar da memória | Drauzio Varella
+saude | j7pT7mZmsW8 | Dr. Drauzio: quanto tempo precisamos dormir? | Drauzio Varella
+saude | PZl5Zkwi7oY | Dr. Drauzio: envelhecer não é mais como antigamente | Drauzio Varella
+saude | Hvte3XpPceQ | Dr. Drauzio: o corpo foi feito para andar | Drauzio Varella
+
+casa | nG_wLMfEtBI | Pudim de leite lisinho, sem furinhos | Receitas
+casa | aauk7di1iDs | O segredo do pudim, em menos de 3 minutos | Panelinha
+casa | lVHpwjkNd3Y | Bolo de fubá com goiaba | Receitas
+casa | oZXSkGxR8NA | Bolo de fubá com coco, bem cremoso | Receitas
+casa | EOfO_WhdVSw | Alcione e Rodrigo Hilbert fazem bolo de fubá | Receitas
+casa | gphdJnI8yag | Pão de queijo caseiro, crocante e macio | Receitas
+casa | BtV3YgYNHWA | Pão de queijo com jeito de Minas | Receitas de Pai
+casa | z_vPvK6nDu8 | 5 dicas para as orquídeas ficarem bonitas | Minhas Plantas
+casa | DQHN7b--hQM | Uma orquídea fácil de cuidar | Vida no Jardim
+casa | 7ap56ThkvTI | Conheça a orquídea-bambu | Vida no Jardim
+
+sabia | 8E0hG1iE1t4 | Os segredos do joão-de-barro | Planeta Aves
+sabia | irMKQSWoZRI | Ararinhas-azuis: ver de perto a ave que quase sumiu | Planeta Aves
+sabia | oHB7A_9tuQY | Uma árvore só: o maior cajueiro do mundo | Manual do Mundo
+sabia | ooDm5CbsvQU | Como funciona o filtro de barro? Abriram para ver | Manual do Mundo
+sabia | hsWe47qkJ1o | Por trás da pista de boliche | Manual do Mundo
+sabia | iq-yNxLDmIo | Eles compraram uma casa de 1 euro na Itália | DW Brasil
+sabia | jKORhkSLkJ0 | Cânion do Poti: o Piauí esculpido pelo tempo | TV Brasil
+sabia | w0-CU4NC0sI | Luiz Gonzaga e os mestres do couro | Itaú Cultural
+sabia | OhCYEN8H-R0 | Itu, a cidade dos exageros | TV Cultura
+sabia | HPuU2-pXZGQ | Como é feito um pandeiro? | TV Cultura
+sabia | f9emQpfIYcA | Como nasce um berimbau? | TV Cultura
+sabia | JcxgYVU1gvI | O Natal Luz de Gramado | g1

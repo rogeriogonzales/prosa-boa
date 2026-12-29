@@ -1,0 +1,25 @@
+# Barram em toda seção, menos em "De bem com a saúde", onde só fala o Portal Drauzio Varella.
+perde
+perdeu
+perder
+perda
+perdas
+parte aos
+partiu
+cirurgia*
+hospital
+hospitais
+doenca*
+doente*
+coronavirus
+motivo de saude
+problema* de saude
+remedio*
+diabetes
+dor
+dores
+sofre*
+enterra*
+operad*
+infecc*
+endometriose
