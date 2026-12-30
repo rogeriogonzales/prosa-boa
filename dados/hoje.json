@@ -1,10 +1,10 @@
 {
- "dia": "2026-12-29",
- "feito": "2026-12-29T18:50+00:00",
+ "dia": "2026-12-30",
+ "feito": "2026-12-30T18:14+00:00",
  "bomdia": {
-  "frase": "Que hoje apareça um motivo bobo para dar risada.",
-  "tarde": "Hora de um café e de uma boa conversa.",
-  "foto": "cafe.jpg"
+  "frase": "Tem gente que ilumina a casa só de chegar.",
+  "tarde": "Que o fim do dia chegue de mansinho.",
+  "foto": "hortensia.jpg"
  },
  "secoes": [
   {
@@ -12,11 +12,11 @@
    "itens": [
     {
      "tipo": "video",
-     "titulo": "\"Tocando em Frente\", com Almir Sater na viola",
-     "fonte": "TV Cultura",
-     "link": "https://youtu.be/SWtjTkixv5M",
-     "video": "SWtjTkixv5M",
-     "foto": "https://i.ytimg.com/vi/SWtjTkixv5M/hqdefault.jpg"
+     "titulo": "Julio Iglesias: \"Un Canto a Galicia\", na televisão",
+     "fonte": "Julio Iglesias",
+     "link": "https://youtu.be/40VgMqNCXWw",
+     "video": "40VgMqNCXWw",
+     "foto": "https://i.ytimg.com/vi/40VgMqNCXWw/hqdefault.jpg"
     }
    ]
   },
@@ -25,24 +25,24 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "Cachorrinho Heleno, devolvido 3 vezes, é adotado e já passou o Natal com a nova família",
+     "titulo": "Avô brasileiro viaja 9 mil km em segredo para surpreender netinha na Espanha",
      "fonte": "Só Notícia Boa",
-     "link": "https://www.sonoticiaboa.com.br/2026/12/29/cachorrinho-heleno-adotado-devolvido-tres-vezes-ganha-familia",
-     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-29T092253.895.jpg"
+     "link": "https://www.sonoticiaboa.com.br/2026/12/30/avo-viaja-espanha-netinha",
+     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-30T082051.526.jpg"
     },
     {
      "tipo": "link",
-     "titulo": "Lentilha: 7 curiosidades e 1 receita para o réveillon",
+     "titulo": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
+     "fonte": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba",
+     "foto": "https://imagens.ebc.com.br/jNTcqqhiVSC9j10VKaK0MvkJBg8=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/05/1000016863.jpg?itok=xecYhVBL"
+    },
+    {
+     "tipo": "link",
+     "titulo": "Auroville, a cidade que tem o silêncio como patrimônio cultural",
      "fonte": "CicloVivo",
-     "link": "https://ciclovivo.com.br/vida-sustentavel/alimentacao/lentilha-7-curiosidades-e-1-receita-para-o-reveillon/",
-     "foto": "https://ciclovivo.com.br/wp-content/uploads/2019/12/lentilha-1024x768.jpg"
-    },
-    {
-     "tipo": "link",
-     "titulo": "Mar do Rio de Janeiro esconde 'Amazônia Rosa' a 4 km da praia de Ipanema",
-     "fonte": "Terra da Gente",
-     "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/29/mar-do-rio-de-janeiro-esconde-amazonia-rosa-a-4-km-da-praia-de-ipanema.ghtml",
-     "foto": "https://s2-g1.glbimg.com/nvQEww44e5aXtYiIE3pDJF1gDi0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/k/lXAOxpQyaijOzc7wSCVQ/rodolitos-1.jpeg"
+     "link": "https://ciclovivo.com.br/vida-sustentavel/bem-estar/auroville-a-cidade-que-tem-o-silencio-como-patrimonio-cultural/",
+     "foto": "https://ciclovivo.com.br/wp-content/uploads/2025/04/pexels-kichu98-19063168-1024x683.jpg"
     }
    ]
   },
@@ -51,20 +51,20 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "Carta de Fernanda Montenegro a Roberto Marinho revela curiosidade sobre vinheta da Globo",
-     "fonte": "CARAS Brasil",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTkJtdnczYkhwc3Y5YUl5VXdjbk9aRVdFTVp2U2F3Y3I5d1B1M00yT3VlM244YkZDMWViRnVnbGkwTFR5T1RPdE01MjNpRzcwWU92XzRfMktJNHAySFdFc3p0MzVXZ3d5ekxSbk5xY20yREdFZFVlbDE0YWp6c1M5MWtaM0NTY3EwUXhuWmRkcGdQRWJvWUtoVGtxS1drdTNVYXpVOXRVU1JSTy0yUGtZMHExbUw5aFV0b0lmQXNwbFpHb1ZySWc?oc=5",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Fernanda_Montenegro_em_2023.png/330px-Fernanda_Montenegro_em_2023.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "titulo": "Roberto Carlos homenageia Erasmo Carlos e canta 'Amigo'",
+     "fonte": "Gshow",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDNyeXFXSEpSMWMzamdSX2RHX3NtMldUbUdPNENJSWtiUC1JOXZIdC1sdEQ5ckF0UTJMcWZjVERtNG93Tk9ydzBOM2hkaGpOaHIzSGZ6SHdYdm5WbUI0WVRVNE5NbVZPSkQ1R1FId3puNU54bXVBOU9RbW5MOHJtaUhYMlN4MkpzNFBqXzlRT0NtMl8xMVpod2JMcVZ1VXdkRUVlX0gyV2wwNkx6VEtPd0FaZWtJOUJP0gHHAUFVX3lxTFB3XzdERHdfLUkweVRLX3JMN2xuT3Y4eWxWRmNGT0NXV3d0aDNaTW5qMlJTZ2ZMMW0zSENFZEVSVUtmcGVHWVFHdmtlTm52b05SVVNwbXlLb0FmSXJCaE9yc1Q5UWlwMnVSWVdVeDFKTkxjcVJxWHRiakpwNl9pS1JnUmVuTDRXNzlvS1daVUthWGJDd094QUlHdUplMkF3cTVYVzYtZWhrLVZzMklEZUxWSElial9uV2JCdGxybWMyQzBrUGpuOFE?oc=5",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg/330px-Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "credito": "Foto: Wikimedia Commons",
-     "astro": "Fernanda Montenegro"
+     "astro": "Roberto Carlos"
     },
     {
      "tipo": "video",
-     "titulo": "Alain Delon recebe a Palma de Ouro e se emociona (em francês)",
-     "fonte": "Festival de Cannes",
-     "link": "https://youtu.be/d6OhiapX_Y4",
-     "video": "d6OhiapX_Y4",
-     "foto": "https://i.ytimg.com/vi/d6OhiapX_Y4/hqdefault.jpg"
+     "titulo": "Kevin Costner também canta: com a banda Modern West",
+     "fonte": "Kevin Costner & Modern West",
+     "link": "https://youtu.be/bTw1c35ypD0",
+     "video": "bTw1c35ypD0",
+     "foto": "https://i.ytimg.com/vi/bTw1c35ypD0/hqdefault.jpg"
     }
    ]
   },
@@ -72,12 +72,10 @@
    "id": "saude",
    "itens": [
     {
-     "tipo": "video",
-     "titulo": "Dr. Drauzio: é esquecimento ou desatenção?",
-     "fonte": "Drauzio Varella",
-     "link": "https://youtu.be/8PprL6KW51Y",
-     "video": "8PprL6KW51Y",
-     "foto": "https://i.ytimg.com/vi/8PprL6KW51Y/hqdefault.jpg"
+     "tipo": "link",
+     "titulo": "Trocando Ideia com Drauzio Varella e Fátima Bernardes",
+     "fonte": "Portal Drauzio Varella",
+     "link": "https://drauziovarella.uol.com.br/videos/trocando-ideia/trocando-ideia-com-drauzio-varella-e-fatima-bernardes/"
     }
    ]
   },
@@ -86,11 +84,11 @@
    "itens": [
     {
      "tipo": "video",
-     "titulo": "Desperdício zero no Natal: use as sobras da ceia e faça essa receita com creme de milho",
+     "titulo": "Réveillon na praia combina com esse sanduíche natural fácil e refrescante",
      "fonte": "TudoGostoso",
-     "link": "https://youtu.be/o16MQyi27RM",
-     "video": "o16MQyi27RM",
-     "foto": "https://i.ytimg.com/vi/o16MQyi27RM/hqdefault.jpg"
+     "link": "https://youtu.be/LQX4kQU90u4",
+     "video": "LQX4kQU90u4",
+     "foto": "https://i.ytimg.com/vi/LQX4kQU90u4/hqdefault.jpg"
     }
    ]
   },
@@ -99,11 +97,11 @@
    "itens": [
     {
      "tipo": "video",
-     "titulo": "Um brinde ao novo ano! Plantas e flores para decorar e celebrar",
-     "fonte": "Vida no Jardim",
-     "link": "https://youtu.be/rr64ptHxY_k",
-     "video": "rr64ptHxY_k",
-     "foto": "https://i.ytimg.com/vi/rr64ptHxY_k/hqdefault.jpg"
+     "titulo": "O segredo da bananeira nanica com 102 bananas",
+     "fonte": "Minhas Plantas",
+     "link": "https://youtu.be/GxM5oDbZ38o",
+     "video": "GxM5oDbZ38o",
+     "foto": "https://i.ytimg.com/vi/GxM5oDbZ38o/hqdefault.jpg"
     }
    ]
   },
@@ -112,42 +110,34 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "Niterói celebra dez anos de festival com shows gratuitos na Praia de Piratininga",
-     "fonte": "Viagem e Turismo",
-     "link": "https://viagemeturismo.abril.com.br/brasil/niteroi-celebra-dez-anos-de-festival-com-shows-gratuitos-na-praia-de-piratininga/",
-     "foto": "https://viagemeturismo.abril.com.br/wp-content/uploads/2026/12/960px-Praia_em_Piratininga_Niteroi_Rio_de_Janeiro_Brasil.jpg"
+     "titulo": "Intensidade do exercício influencia na recuperação do corpo em dias de calor",
+     "fonte": "Superinteressante",
+     "link": "https://super.abril.com.br/saude/intensidade-do-exercicio-influencia-na-recuperacao-do-corpo-em-dias-de-calor/",
+     "foto": "https://super.abril.com.br/wp-content/uploads/2025/12/2912-calor-layout_site.jpg"
     },
     {
      "tipo": "video",
-     "titulo": "Ararinhas-azuis: ver de perto a ave que quase sumiu",
-     "fonte": "Planeta Aves",
-     "link": "https://youtu.be/irMKQSWoZRI",
-     "video": "irMKQSWoZRI",
-     "foto": "https://i.ytimg.com/vi/irMKQSWoZRI/hqdefault.jpg"
+     "titulo": "Uma árvore só: o maior cajueiro do mundo",
+     "fonte": "Manual do Mundo",
+     "link": "https://youtu.be/oHB7A_9tuQY",
+     "video": "oHB7A_9tuQY",
+     "foto": "https://i.ytimg.com/vi/oHB7A_9tuQY/hqdefault.jpg"
     }
    ]
   }
  ],
  "vivo": {
-  "titulo": "Voz conhecida também se imita",
-  "texto": "Hoje o computador copia o rosto e a voz de gente famosa, até de médico, para vender remédio. Se o vídeo promete cura ou pede pressa, desconfie. Procure o canal oficial da pessoa."
+  "titulo": "\"Oi, troquei de número\"",
+  "texto": "Alguém da família pedindo dinheiro de um número novo? Ligue para o número antigo ou faça uma pergunta que só a pessoa sabe responder. Quem é da casa não se ofende."
  },
- "pergunta": "Qual música você sabe cantar inteira?",
+ "pergunta": "Qual foi a viagem mais bonita da sua vida?",
  "piada": {
-  "comeco": "O neto pergunta:\n— Vó, qual é a senha do computador?\n— É \"incorreta\".\n— Que senha esquisita! Por quê?",
-  "fim": "— Porque, quando eu esqueço, ele mesmo me lembra: \"sua senha está incorreta\"."
+  "comeco": "O que o cavalo foi fazer no orelhão?",
+  "fim": "Foi passar um trote."
  },
  "tunel": {
-  "ano": "Anos 80",
-  "titulo": "De onde vem \"caiu a ficha\"",
-  "texto": "O orelhão funcionava com ficha. Quando a pessoa do outro lado atendia, a ficha caía lá dentro do aparelho. Daí a expressão para quando a gente finalmente entende uma coisa. O cartão telefônico só chegou em 1992.",
-  "video": {
-   "tipo": "video",
-   "titulo": "Como recriaram o palco do Chacrinha",
-   "fonte": "TV Globo",
-   "link": "https://youtu.be/g1aVxmYLTEI",
-   "video": "g1aVxmYLTEI",
-   "foto": "https://i.ytimg.com/vi/g1aVxmYLTEI/hqdefault.jpg"
-  }
+  "ano": "1990",
+  "titulo": "O primeiro celular do Brasil",
+  "texto": "Em 30 de dezembro de 1990, uma ligação feita do Aterro do Flamengo, no Rio, abriu a era do celular no Brasil. Os primeiros aparelhos eram tão grandes e pesados que ganharam o apelido de tijolão."
  }
 }
