@@ -148,6 +148,15 @@ def le_lembrancas():
     return [dict(zip(("ano", "titulo", "texto"), (p.strip() for p in l.split("|")))) for l in le_lista("lembrancas.txt")]
 
 
+ALMANAQUE = {  # seções que a página monta sozinha, uma por dia, na ordem do arquivo
+    "exercicios": ("titulo", "figura", "como", "vezes", "serve"), "netos": ("titulo", "idade", "precisa", "como"),
+    "experiencias": ("titulo", "precisa", "como", "porque"), "historias": ("titulo", "texto"), "engenharia": ("titulo", "texto")}
+
+
+def le_almanaque():
+    return {s: [dict(zip(campos, (p.strip() for p in l.split("|")))) for l in le_lista(s + ".txt")] for s, campos in ALMANAQUE.items()}
+
+
 def toca_aqui(v):
     """a consulta oficial do YouTube diz se o vídeo existe e aceita tocar fora do site"""
     try:
@@ -261,8 +270,8 @@ def monta(dia, agora, conta):
         secoes[3] = ("saude", [do_bau("saude")])
     if len(noticias) < 2:  # dia fraco: completa com o baú
         secoes[1] = ("noticias", noticias + [do_bau("sabia", 5)])
-    with cf.ThreadPoolExecutor(6) as ex:  # o curso de tricô aparece inteiro: aula fora do ar sai da lista
-        aulas = [b["video"] for b in bau if b["secao"] == "trico"]
+    with cf.ThreadPoolExecutor(6) as ex:  # estes vídeos quem escolhe é a página: o que saiu do ar sai da lista
+        aulas = [b["video"] for b in bau if b["secao"] == "trico" or b["secao"] in ALMANAQUE]
         fora_do_ar.update(v for v, toca in zip(aulas, ex.map(toca_aqui, aulas)) if toca is False)
     campos = ("tipo", "titulo", "fonte", "link", "video", "foto", "credito", "astro")
     fecha = lambda x: {k: x[k] for k in campos if x.get(k)}
@@ -351,6 +360,7 @@ def main():
     grava("fotos.json", prosa["fotos"])
     grava("piadas.json", le_piadas())
     grava("lembrancas.json", le_lembrancas())
+    grava("almanaque.json", le_almanaque())
     dias = sorted((p for p in DADOS.glob("20??-??-??.json")), reverse=True)
     for p in dias[GUARDA_DIAS:]:
         p.unlink()

@@ -10,11 +10,11 @@ h1,h2,h3,p{margin:0}
 .topo h1{font-size:1.6rem;line-height:1.1;font-weight:800}
 .topo p{font-size:1rem;width:100%}
 .letra{min-height:56px;padding:8px 16px;font:700 1rem/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--azul);background:var(--sol);border:0;border-radius:14px;cursor:pointer}
-main{max-width:680px;margin:0 auto;padding:18px 14px calc(40px + env(safe-area-inset-bottom))}
+main{max-width:680px;margin:0 auto;padding:18px 14px calc(110px + env(safe-area-inset-bottom))}
 .espera{padding:60px 10px;text-align:center;font-size:1.2rem}
 section{--cor:var(--azul);margin:0 0 34px}
 section.musica{--cor:#7a1f4d}section.noticias{--cor:#0b5a3c}section.estrelas{--cor:#5b2a86}
-section.saude{--cor:#0b5563}section.casa{--cor:#8a3410}section.jogos{--cor:#0f4c5c}section.jardim{--cor:#17501a}section.trico{--cor:#6b1f6b}section.tunel{--cor:#7a2038}section.piada{--cor:#5c4300}section.sabia{--cor:#1f4aa0}section.vivo{--cor:#7a1a1a}
+section.saude{--cor:#0b5563}section.casa{--cor:#8a3410}section.jogos{--cor:#0f4c5c}section.jardim{--cor:#17501a}section.trico{--cor:#6b1f6b}section.tunel{--cor:#7a2038}section.piada{--cor:#5c4300}section.anonovo{--cor:#5a1540}section.exercicios{--cor:#0b5563}section.netos{--cor:#8a3410}section.experiencias{--cor:#1d4d8f}section.historias{--cor:#6b3a10}section.engenharia{--cor:#37474f}section.sabia{--cor:#1f4aa0}section.vivo{--cor:#7a1a1a}
 .nome{display:flex;align-items:center;gap:12px;color:var(--cor);font-size:1.45rem;line-height:1.15;font-weight:800;margin:0 4px 12px}
 .nome svg{width:1.7em;height:1.7em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .cartao{background:var(--papel);border-radius:20px;overflow:hidden;margin:0 0 16px;border-top:8px solid var(--cor)}
@@ -53,4 +53,12 @@ section,.menu{scroll-margin-top:12px}
 .sala h2{font-size:1.25rem;line-height:1.3}
 #sala-acoes{display:grid;gap:12px}
 .acabou{display:grid;place-items:center;height:100%;font-size:1.4rem;font-weight:700}
-.aviso{position:fixed;left:14px;right:14px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:30;background:var(--tinta);color:#fff;border:3px solid var(--sol);border-radius:14px;padding:16px;text-align:center;font-weight:700}
+.aviso{position:fixed;left:14px;right:14px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:30;background:var(--tinta);color:#fff;border:3px solid var(--sol);border-radius:14px;padding:16px;text-align:center;font-weight:700}
+.pe{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--azul)}
+.pe button{flex:1 1 auto;min-width:0;min-height:58px;padding:6px 8px;border:0;border-radius:12px;background:#fff;color:var(--azul);font:700 20px/1.15 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;cursor:pointer}
+.pe button[aria-pressed=true]{background:var(--sol)}.pe button:active{opacity:.75}
+.voto{display:block;width:100%;height:auto;background:#0f2a45}
+.assina{display:grid;gap:8px;font-weight:700}.assina input{width:100%;min-height:60px;padding:10px 14px;border:3px solid var(--cor);border-radius:14px;font:1.1rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:#fff}
+.figuras{display:grid;grid-template-columns:1fr 1fr;gap:10px}.figuras figure{margin:0;background:#eef5f7;border-radius:14px;padding:8px;text-align:center;font-weight:700}.figuras svg{display:block;width:100%;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.apoio{stroke:#8ba3b0;stroke-width:5}.gente{stroke:var(--tinta);stroke-width:6.500}.cabeca{fill:var(--tinta)}.seta{stroke:#c0392b;stroke-width:4.500}
+.cuidado{background:#fff4d1;border-radius:12px;padding:12px 14px}

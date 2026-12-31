@@ -1,0 +1,474 @@
+{
+ "exercicios": [
+  {
+   "titulo": "Marcha na cadeira",
+   "figura": "marcha",
+   "como": "Sente mais para a frente e segure nos lados da cadeira. Levante um joelho até onde for confortável e desça o pé devagar. Troque de perna.",
+   "vezes": "5 vezes com cada perna",
+   "serve": "Deixa as pernas mais fortes para andar e subir degraus."
+  },
+  {
+   "titulo": "Abrir o peito",
+   "figura": "peito",
+   "como": "Sente sem encostar, com os ombros para trás e para baixo. Abra os braços para os lados e leve o peito um pouquinho para a frente. Fique assim enquanto conta até 5.",
+   "vezes": "5 vezes",
+   "serve": "Ajuda a postura, bom para quem costura ou olha muito o celular."
+  },
+  {
+   "titulo": "Ponta e calcanhar",
+   "figura": "tornozelo",
+   "como": "Segure na cadeira e estique uma perna, com o pé fora do chão. Aponte os dedos para longe e depois traga para você.",
+   "vezes": "5 vezes com cada pé",
+   "serve": "Solta o tornozelo e ajuda o sangue a circular."
+  },
+  {
+   "titulo": "Giro do tronco",
+   "figura": "giro",
+   "como": "Pés no chão, braços cruzados no peito. Sem mexer o quadril, vire o corpo para um lado até onde for confortável. Conte até 5 e volte.",
+   "vezes": "5 vezes para cada lado",
+   "serve": "Mantém as costas soltas para olhar para trás."
+  },
+  {
+   "titulo": "Senta e levanta",
+   "figura": "levanta",
+   "como": "Sente na beirada, pés no chão, um pouco para trás dos joelhos. Incline o corpo para a frente e levante devagar. Se precisar, apoie as mãos na cadeira. Sente devagar também.",
+   "vezes": "5 vezes",
+   "serve": "É um dos melhores para as pernas: serve para levantar do sofá sem ajuda."
+  },
+  {
+   "titulo": "Ombros para cima",
+   "figura": "ombros",
+   "como": "Sentada, suba os ombros em direção às orelhas, puxando o ar. Solte devagar, soltando o ar.",
+   "vezes": "5 vezes",
+   "serve": "Tira aquele peso do pescoço."
+  },
+  {
+   "titulo": "Na ponta dos pés",
+   "figura": "ponta",
+   "como": "Em pé, de frente para a pia ou a bancada, segure com as duas mãos. Suba os calcanhares devagar e desça mais devagar ainda.",
+   "vezes": "5 vezes",
+   "serve": "Fortalece a batata da perna e ajuda no equilíbrio."
+  },
+  {
+   "titulo": "Olhar para os lados",
+   "figura": "pescoco",
+   "como": "Sente com as costas retas. Vire a cabeça devagar para um lado, até onde for confortável. Conte até 5, volte ao meio e vire para o outro.",
+   "vezes": "3 vezes para cada lado",
+   "serve": "Solta o pescoço, bom depois do tricô."
+  },
+  {
+   "titulo": "Perna esticada",
+   "figura": "joelho",
+   "como": "Sente bem, com as costas apoiadas. Estique um joelho até a perna ficar quase reta, conte até 3 e desça devagar.",
+   "vezes": "5 vezes com cada perna",
+   "serve": "Fortalece a coxa, que protege o joelho."
+  },
+  {
+   "titulo": "Abrir e fechar as mãos",
+   "figura": "maos",
+   "como": "Estique os braços para a frente, sem forçar. Abra bem os dedos, conte até 3 e feche a mão com calma.",
+   "vezes": "10 vezes",
+   "serve": "Bom para as mãos que tricotam e abrem potes."
+  },
+  {
+   "titulo": "Passo para o lado",
+   "figura": "lado",
+   "como": "De frente para a pia ou a bancada, com as mãos apoiadas. Dê um passo para o lado e junte o outro pé. Vá até o fim da bancada e volte.",
+   "vezes": "5 passos para cada lado",
+   "serve": "Treina o equilíbrio, que evita tombos."
+  },
+  {
+   "titulo": "Braços para o alto",
+   "figura": "bracos",
+   "como": "Sentada, suba os dois braços devagar até onde for confortável. Desça devagar. Se um ombro reclamar, suba menos.",
+   "vezes": "5 vezes",
+   "serve": "Ajuda a alcançar o armário e a estender roupa."
+  },
+  {
+   "titulo": "Empurrar a parede",
+   "figura": "parede",
+   "como": "Em pé, a um passo da parede, apoie as duas mãos na altura do peito. Dobre os braços e chegue perto. Empurre e volte.",
+   "vezes": "5 vezes",
+   "serve": "Fortalece os braços sem precisar de peso."
+  },
+  {
+   "titulo": "Respirar com a barriga",
+   "figura": "respira",
+   "como": "Sente confortável, com as mãos na barriga. Puxe o ar pelo nariz e sinta a barriga crescer. Solte pela boca, bem devagar.",
+   "vezes": "5 vezes",
+   "serve": "Acalma e descansa o corpo."
+  }
+ ],
+ "netos": [
+  {
+   "titulo": "Mostre com o corpo",
+   "idade": "A partir de 4 anos",
+   "precisa": "Nada",
+   "como": "Pense num bicho ou numa profissão e mostre só com gestos, sem falar. Quem adivinhar faz o próximo. Quanto mais gente na sala, melhor."
+  },
+  {
+   "titulo": "Cinco marias",
+   "idade": "A partir de 6 anos",
+   "precisa": "5 saquinhos com arroz, ou 5 pedrinhas",
+   "como": "Espalhe os cinco na mesa. Jogue um para o alto, pegue outro da mesa e agarre o que está caindo, com a mesma mão. Depois tente pegar dois, três e quatro de uma vez."
+  },
+  {
+   "titulo": "Teatro de sombras",
+   "idade": "A partir de 3 anos",
+   "precisa": "Uma lanterna e uma parede",
+   "como": "Apague a luz e deixe a lanterna atrás das mãos. Faça cachorro, pássaro e coelho. Depois inventem juntos uma história para os bichos."
+  },
+  {
+   "titulo": "Quem é essa pessoa?",
+   "idade": "A partir de 5 anos",
+   "precisa": "Fotos antigas",
+   "como": "Tire umas fotos da caixa. A criança tenta adivinhar quem é quem. A cada acerto, você conta uma história daquela pessoa."
+  },
+  {
+   "titulo": "Está quente, está frio",
+   "idade": "A partir de 4 anos",
+   "precisa": "Um objeto pequeno",
+   "como": "Esconda o objeto num cômodo. A criança procura e você só diz: está frio, está morno, está quente. Depois ela esconde e você manda procurar daqui e dali, sem levantar."
+  },
+  {
+   "titulo": "Peteca de papel",
+   "idade": "A partir de 5 anos",
+   "precisa": "Jornal e um elástico",
+   "como": "Amasse uma folha até virar uma bolinha achatada. Embrulhe com outra folha e prenda com o elástico, deixando as pontas para cima. É só bater com a palma da mão."
+  },
+  {
+   "titulo": "Passa anel",
+   "idade": "A partir de 4 anos",
+   "precisa": "Um anel",
+   "como": "Todos juntam as mãos fechadas. Você passa as suas por dentro das deles e deixa o anel com alguém, sem ninguém perceber. Os outros adivinham com quem está."
+  },
+  {
+   "titulo": "Desenho às cegas",
+   "idade": "A partir de 6 anos",
+   "precisa": "Papel e lápis",
+   "como": "Descreva um desenho sem dizer o que é: faça um círculo, agora duas orelhas. A criança desenha só ouvindo. No fim, comparem. Rende muita risada."
+  },
+  {
+   "titulo": "Stop",
+   "idade": "A partir de 7 anos",
+   "precisa": "Papel e lápis",
+   "como": "Façam colunas: nome, bicho, fruta, lugar. Sorteiem uma letra e preencham. Sem pressa e sem relógio: ganha quem lembrar a palavra mais engraçada."
+  },
+  {
+   "titulo": "Batata quente",
+   "idade": "A partir de 3 anos",
+   "precisa": "Uma almofada e música",
+   "como": "Sentados em roda, passem a almofada enquanto a música toca. Parou a música, quem ficou com ela canta, imita um bicho ou conta uma piada."
+  },
+  {
+   "titulo": "Jogo da velha de feijão",
+   "idade": "A partir de 5 anos",
+   "precisa": "Papel, feijões e milhos",
+   "como": "Risque o jogo da velha num papel. Um joga com feijão, o outro com milho. Quem faz três em linha primeiro ganha."
+  },
+  {
+   "titulo": "Boliche de corredor",
+   "idade": "A partir de 3 anos",
+   "precisa": "6 garrafas plásticas e uma bola",
+   "como": "Arrume as garrafas em triângulo, com um pouco de água dentro para não caírem à toa. Jogue a bola sentada na cadeira. As crianças arrumam os pinos e contam os pontos."
+  },
+  {
+   "titulo": "História de corrente",
+   "idade": "A partir de 5 anos",
+   "precisa": "Nada",
+   "como": "Você começa: era uma vez um tatu que queria voar. Cada um continua com uma frase. Vale tudo, menos acabar cedo."
+  },
+  {
+   "titulo": "Cama de gato",
+   "idade": "A partir de 6 anos",
+   "precisa": "Um barbante de um metro e meio",
+   "como": "Amarre as pontas e passe o fio pelas mãos. Uma pessoa faz a figura, a outra tira das mãos dela formando outra. Se a memória falhar, veja um vídeo juntos."
+  },
+  {
+   "titulo": "O que mudou?",
+   "idade": "A partir de 4 anos",
+   "precisa": "Cinco objetos",
+   "como": "Ponha cinco coisas na mesa. A criança olha, fecha os olhos, e você troca uma de lugar ou esconde. O que mudou? Depois é a vez dela, e a sua memória também treina."
+  },
+  {
+   "titulo": "Telefone sem fio",
+   "idade": "A partir de 5 anos",
+   "precisa": "Três pessoas ou mais",
+   "como": "Fale uma frase comprida no ouvido do primeiro, que passa para o próximo. O último fala em voz alta o que entendeu. Quanto mais gente, mais torta fica a frase."
+  },
+  {
+   "titulo": "Bilboquê de garrafa",
+   "idade": "A partir de 6 anos",
+   "precisa": "Garrafa plástica, tesoura, fita, barbante e tampinha",
+   "como": "Corte você a garrafa ao meio e fique com a parte do gargalo, que vira um funil. Cubra a borda com fita. Amarre o barbante no gargalo e a tampinha na outra ponta. O desafio é jogar a tampinha para cima e pegar dentro do funil."
+  },
+  {
+   "titulo": "Memória da família",
+   "idade": "A partir de 5 anos",
+   "precisa": "Papel grosso e lápis de cor",
+   "como": "Desenhem duas vezes cada pessoa ou bicho da família, em quadradinhos iguais. Virem todos para baixo e procurem os pares."
+  },
+  {
+   "titulo": "Cozinheiros",
+   "idade": "A partir de 4 anos",
+   "precisa": "Banana, aveia e cacau",
+   "como": "Amassem uma banana madura com aveia até desgrudar da mão, enrolem bolinhas e passem no cacau. Não vai ao fogo, e quem enrolou come."
+  },
+  {
+   "titulo": "Aviãozinho de papel",
+   "idade": "A partir de 5 anos",
+   "precisa": "Folhas de papel",
+   "como": "Cada um dobra o seu. Marquem uma linha com fita no chão e vejam qual voa mais longe. Depois dobrem uma pontinha da asa e descubram o que muda."
+  }
+ ],
+ "experiencias": [
+  {
+   "titulo": "A pimenta que foge",
+   "precisa": "Um prato com água, pimenta-do-reino em pó e detergente",
+   "como": "Espalhe a pimenta na água. Molhe a ponta do dedo no detergente e toque no meio do prato. A pimenta corre toda para a borda!",
+   "porque": "A água tem uma pelinha invisível na superfície. O detergente quebra essa pelinha, e ela puxa a pimenta para os lados."
+  },
+  {
+   "titulo": "O ovo que aprende a boiar",
+   "precisa": "Um copo alto com água, um ovo cru e sal",
+   "como": "Ponha o ovo na água: ele afunda. Tire, misture umas 4 colheres de sopa de sal, mexa bem e ponha de novo. Agora ele boia.",
+   "porque": "A água salgada é mais pesada e consegue segurar o ovo. É por isso que é mais fácil boiar no mar do que na piscina."
+  },
+  {
+   "titulo": "As passas dançarinas",
+   "precisa": "Um copo com água com gás e umas uvas-passas",
+   "como": "Solte as passas no copo e espere um pouquinho. Elas descem, sobem e descem de novo, como num baile.",
+   "porque": "As bolinhas de gás grudam na passa e a levam para cima. Lá em cima elas estouram, e a passa desce para buscar mais."
+  },
+  {
+   "titulo": "O arco-íris que anda",
+   "precisa": "3 copos, papel-toalha e corante de comida azul e amarelo",
+   "como": "Ponha água colorida em dois copos e deixe o do meio vazio. Ligue os copos com tiras dobradas de papel-toalha. Volte em uma ou duas horas: o copo do meio ficou verde.",
+   "porque": "O papel tem fiozinhos que puxam a água, do mesmo jeito que a planta puxa água pela raiz."
+  },
+  {
+   "titulo": "O balão que se enche sozinho",
+   "precisa": "Garrafa plástica, vinagre, bicarbonato e um balão",
+   "como": "Ponha três dedos de vinagre na garrafa e duas colherinhas de bicarbonato dentro do balão. Vista o balão no gargalo e levante para o pó cair.",
+   "porque": "O vinagre e o bicarbonato juntos soltam gás carbônico, o mesmo das bolhas do refrigerante. O gás enche o balão."
+  },
+  {
+   "titulo": "O leite que pinta",
+   "precisa": "Um prato com leite, corantes de comida, detergente e um cotonete",
+   "como": "Pingue gotas de corante no leite. Encoste um cotonete com detergente no meio de uma cor. As cores saem dançando.",
+   "porque": "O detergente corre para se juntar com a gordura do leite e empurra as cores no caminho. Depois, jogue fora: não é para beber."
+  },
+  {
+   "titulo": "O papel que não se molha",
+   "precisa": "Um copo de plástico, um guardanapo e uma bacia com água",
+   "como": "Amasse o guardanapo bem preso no fundo do copo. Vire o copo de boca para baixo e afunde reto na bacia. Tire reto. O papel está seco!",
+   "porque": "O copo parecia vazio, mas estava cheio de ar. O ar ocupa o lugar e não deixa a água entrar."
+  },
+  {
+   "titulo": "O lápis quebrado",
+   "precisa": "Um copo com água e um lápis",
+   "como": "Ponha o lápis dentro do copo e olhe de lado. Parece que ele quebrou bem na linha da água.",
+   "porque": "A luz muda de direção quando passa da água para o ar, e o olho é enganado. Tire o lápis: está inteiro."
+  },
+  {
+   "titulo": "O feijão no algodão",
+   "precisa": "Um copinho, algodão e 2 feijões",
+   "como": "Molhe o algodão, ponha os feijões em cima e deixe perto da janela. Pingue água todo dia. Em poucos dias aparece a raiz.",
+   "porque": "A semente guarda comida lá dentro para começar a vida. Meçam com a régua e anotem: ela cresce de um dia para o outro."
+  },
+  {
+   "titulo": "O gelo pescado",
+   "precisa": "Um copo com água, um cubo de gelo, barbante e sal",
+   "como": "Deite a ponta do barbante molhado sobre o gelo e jogue uma pitada de sal em cima. Conte até 60 e puxe devagar. Pescou!",
+   "porque": "O sal derrete um pouquinho do gelo. Logo a água congela de novo e prende o barbante."
+  },
+  {
+   "titulo": "O clipe que não afunda",
+   "precisa": "Um copo cheio de água, um clipe seco, um palito e um pedacinho de papel higiênico",
+   "como": "Ponha o papel na água com o clipe em cima. Com um palito, empurre só o papel para baixo. O clipe fica boiando.",
+   "porque": "A superfície da água aguenta coisinhas leves. É assim que alguns insetos andam na lagoa. Uma gota de detergente e ele afunda."
+  },
+  {
+   "titulo": "A flor que bebe tinta",
+   "precisa": "Uma flor branca, um copo com água e corante de comida",
+   "como": "Ponha bastante corante na água e deixe a flor ali. No dia seguinte, as pétalas têm veiozinhos coloridos.",
+   "porque": "A flor puxa a água pelo cabo, por canudinhos bem finos. O corante vai junto e mostra o caminho."
+  },
+  {
+   "titulo": "O ovo pelado",
+   "precisa": "Um copo, um ovo cru e vinagre",
+   "como": "Cubra o ovo com vinagre e espere um dia inteiro. Troque o vinagre e espere mais um. Lave com cuidado: a casca sumiu e o ovo está mole.",
+   "porque": "O vinagre desmancha a casca, que é parecida com giz. Sobra só a pele. Façam em cima da pia, porque ele pode estourar. Não é para comer."
+  },
+  {
+   "titulo": "O telefone de copos",
+   "precisa": "2 copos de papel e um barbante comprido",
+   "como": "O adulto faz um furinho no fundo de cada copo. Depois, passe o barbante e dê um nó por dentro. Estiquem bem. Um fala no copo, o outro escuta.",
+   "porque": "A voz faz o fundo do copo tremer. O tremor viaja pelo barbante esticado até o outro copo. Se ficar mole, não funciona."
+  },
+  {
+   "titulo": "A sombra gigante",
+   "precisa": "Uma lanterna, um brinquedo e uma parede",
+   "como": "No escuro, aponte a lanterna para o brinquedo. Aproxime a lanterna e depois afaste. A sombra cresce e encolhe.",
+   "porque": "Quanto mais perto da luz, mais luz o brinquedo tampa, e maior fica a sombra."
+  },
+  {
+   "titulo": "O vulcão da pia",
+   "precisa": "Um copinho, massinha, bicarbonato, vinagre e corante vermelho",
+   "como": "Faça um morrinho de massinha em volta do copinho. Ponha duas colheres de bicarbonato e o corante. Na hora, despeje o vinagre.",
+   "porque": "É o mesmo gás do balão que se enche sozinho. Ele sai com tanta pressa que carrega a espuma para fora."
+  }
+ ],
+ "historias": [
+  {
+   "titulo": "Como você conheceu o amor da sua vida?",
+   "texto": "Onde foi? Que roupa você usava? Quem falou primeiro?"
+  },
+  {
+   "titulo": "Do que você brincava na rua?",
+   "texto": "Quem era a turma? Qual brincadeira durava até a mãe chamar?"
+  },
+  {
+   "titulo": "Como era a casa em que você cresceu?",
+   "texto": "Comece pela porta da frente e vá andando, cômodo por cômodo. Que cheiro tinha a cozinha?"
+  },
+  {
+   "titulo": "Como era a noite de Ano-Novo quando você era criança?",
+   "texto": "Quem estava na casa? O que tinha na mesa? O que vocês faziam à meia-noite?"
+  },
+  {
+   "titulo": "Qual foi a maior arte que você aprontou?",
+   "texto": "O que aconteceu? Alguém descobriu? Hoje já pode contar."
+  },
+  {
+   "titulo": "Quem era a sua avó?",
+   "texto": "Como ela se chamava? O que ela fazia melhor do que todo mundo? O que você aprendeu com ela?"
+  },
+  {
+   "titulo": "Como foi o seu primeiro dia de trabalho?",
+   "texto": "O que você fazia? Quanto valia o primeiro salário e o que comprou com ele?"
+  },
+  {
+   "titulo": "Que receita da família não pode se perder?",
+   "texto": "Quem ensinou? Qual é o segredo que não está escrito em lugar nenhum?"
+  },
+  {
+   "titulo": "Como foi a chegada da televisão na sua casa?",
+   "texto": "Quem comprou? Os vizinhos vinham assistir? O que passava?"
+  },
+  {
+   "titulo": "Qual foi a viagem que você nunca esqueceu?",
+   "texto": "Como vocês foram? O que deu errado? O que você viu pela primeira vez?"
+  },
+  {
+   "titulo": "Como era a sua escola?",
+   "texto": "Como era o uniforme? Qual professora marcou a sua vida?"
+  },
+  {
+   "titulo": "Qual música marcou a sua juventude?",
+   "texto": "Onde você ouvia? Com quem dançava? Cante um pedacinho."
+  },
+  {
+   "titulo": "Conte do dia em que um filho seu nasceu.",
+   "texto": "Como estava o tempo? Quem estava com você? Por que escolheu aquele nome?"
+  },
+  {
+   "titulo": "De onde veio a sua família?",
+   "texto": "De que cidade ou país? Por que vieram? Que palavra ou comida trouxeram?"
+  },
+  {
+   "titulo": "Que bicho morou com vocês?",
+   "texto": "Como ele se chamava? Qual foi a maior confusão que ele fez?"
+  },
+  {
+   "titulo": "Que conselho você daria para você mesma aos 20 anos?",
+   "texto": "O que parecia tão grave e não era? O que valeu mesmo a pena?"
+  },
+  {
+   "titulo": "Qual foi o presente mais especial que você ganhou?",
+   "texto": "Quem deu? Onde ele está hoje?"
+  },
+  {
+   "titulo": "Como as pessoas mandavam notícias antes do telefone?",
+   "texto": "Você escrevia cartas? Guardou alguma? O que ela dizia?"
+  }
+ ],
+ "engenharia": [
+  {
+   "titulo": "A ponte que ganhou blocos contra o vento",
+   "texto": "A Rio-Niterói balançava quando ventava forte. Em 2004, engenheiros da UFRJ penduraram blocos de 2 toneladas em molas, dentro do vão central. Quando a ponte vai para um lado, os blocos puxam para o outro, e ela se aquieta."
+  },
+  {
+   "titulo": "A usina da altura de um prédio de 65 andares",
+   "texto": "A barragem de Itaipu tem 196 metros. Pelas contas de Itaipu, o ferro e o aço da obra dariam para fazer 380 torres Eiffel."
+  },
+  {
+   "titulo": "O Cristo é um mosaico",
+   "texto": "O Cristo Redentor é de concreto, coberto por milhares de triângulos de pedra-sabão. As pecinhas foram coladas em pedaços de tecido e depois levadas para a estátua, como uma colcha de retalhos."
+  },
+  {
+   "titulo": "O elevador que não caiu",
+   "texto": "Em Nova York, por volta de 1854, Elisha Otis subiu numa plataforma e mandou cortar a corda na frente de todo mundo. O freio que ele inventou segurou tudo depois de poucos centímetros. A partir dali, dava para confiar em prédio alto."
+  },
+  {
+   "titulo": "A torre salva pelo rádio",
+   "texto": "A Torre Eiffel não era para sempre: já tinha até data para ser desmontada. Gustave Eiffel teve uma ideia: usar a torre como antena de rádio. Ficou tão útil que ninguém mais falou em derrubar."
+  },
+  {
+   "titulo": "O elevador que virou rua",
+   "texto": "O Elevador Lacerda, em Salvador, funciona desde 1873. Ele liga a Cidade Baixa à Cidade Alta e é considerado o primeiro elevador do mundo feito para o povo se locomover na cidade."
+  },
+  {
+   "titulo": "O trem que levou o Cristo",
+   "texto": "O trem do Corcovado foi inaugurado por Dom Pedro II em 1884. Mais de quarenta anos depois, subiu o morro carregando as peças do Cristo Redentor."
+  },
+  {
+   "titulo": "O trem com bico de passarinho",
+   "texto": "O trem-bala japonês fazia um estrondo ao sair dos túneis. O engenheiro gostava de observar aves e lembrou do martim-pescador, que mergulha quase sem espirrar água. Copiou o bico dele na frente do trem, e o barulho diminuiu."
+  },
+  {
+   "titulo": "O bondinho corajoso",
+   "texto": "Em 1912, o Rio ganhou o bondinho do Pão de Açúcar, o primeiro teleférico do Brasil e o terceiro do mundo. A ideia foi do engenheiro Augusto Ferreira Ramos. O trecho até o alto do Pão de Açúcar ficou pronto no ano seguinte."
+  },
+  {
+   "titulo": "A escada de água dos navios",
+   "texto": "No Canal do Panamá, os navios sobem 26 metros como quem sobe degraus. Entram numa caixa enorme, a água desce do lago, enche a caixa e levanta o navio. Não tem bomba: é só a força da gravidade."
+  },
+  {
+   "titulo": "A bola dourada no alto do prédio",
+   "texto": "O Taipei 101, em Taiwan, tem uma bola de aço de 660 toneladas pendurada perto do topo. Quando o vento empurra o prédio, a bola balança e segura o movimento. Dá para visitar e tirar foto com ela."
+  },
+  {
+   "titulo": "A cor que era só o fundo",
+   "texto": "A ponte Golden Gate, nos Estados Unidos, podia ter sido cinza. Mas o arquiteto viu a tinta laranja de proteção no aço, achou linda contra o mar e brigou para ficar. Ficou."
+  },
+  {
+   "titulo": "A torre que desentortaram um pouquinho",
+   "texto": "A Torre de Pisa começou a entortar ainda na construção. Por volta do ano 2000, engenheiros tiraram um tanto de terra de baixo do lado mais alto, bem devagar, e ela voltou cerca de 40 centímetros. O plano era deixar a torre firme, não reta."
+  },
+  {
+   "titulo": "O caminho da água virou caminho do bonde",
+   "texto": "Os Arcos da Lapa, no Rio, levavam água do rio Carioca para o centro da cidade. Em 1896, a água já vinha por outro lugar, e os bondinhos de Santa Teresa passaram a andar lá em cima."
+  },
+  {
+   "titulo": "Por que tanto triângulo?",
+   "texto": "Olhe para uma torre de energia, um telhado ou uma ponte de ferro. Tudo tem triângulo. É que o quadrado entorta quando a gente empurra, e o triângulo não. Experimente com palitos e massinha."
+  },
+  {
+   "titulo": "A casca de ovo e a igreja",
+   "texto": "Aperte um ovo pelas pontas, com a mão inteira: ele aguenta bastante. A forma curva espalha a força para todos os lados. É o mesmo segredo das cúpulas das igrejas e dos arcos de pedra."
+  },
+  {
+   "titulo": "A abelha é engenheira",
+   "texto": "Os favos têm seis lados porque assim um encosta no outro sem sobrar buraco, gastando pouca cera. Os engenheiros copiaram o favo para fazer portas leves e peças de avião."
+  },
+  {
+   "titulo": "Por que o trilho e a ponte têm uma frestinha?",
+   "texto": "No calor, o ferro e o concreto crescem um pouquinho. No frio, encolhem. Aquela emenda que faz \"tum-tum\" quando o carro passa na ponte é o espaço para ela se esticar sem rachar."
+  },
+  {
+   "titulo": "O pássaro dos tijolos",
+   "texto": "O joão-de-barro constrói com barro e palha, parede por parede, e ainda faz uma divisória para o vento não entrar no quarto. A casa do interior com parede de barro e madeira usa quase a mesma receita."
+  }
+ ]
+}

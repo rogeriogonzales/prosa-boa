@@ -1,6 +1,6 @@
 # Baú: vídeos escolhidos a dedo, só de canais oficiais ou verificados.
 # Uma linha por vídeo:  seção | código do YouTube | título que aparece | fonte
-# Seções: musica, estrelas, saude, casa, jardim, trico, sabia, tunel. Para tirar um vídeo, apague a linha.
+# Seções: musica, estrelas, saude, casa, jardim, trico, sabia, tunel, exercicios, netos, experiencias, historias, engenharia. Para tirar um vídeo, apague a linha.
 # trico é um curso: a ordem do arquivo é a ordem das aulas, e a página lembra em qual a pessoa parou.
 # Depois de mexer: python robo/coleta.py --confere-bau
 
@@ -153,3 +153,36 @@ tunel | _vp8EoxVVHQ | Um dia de trabalho como em 1995, sem internet | Folha de S
 tunel | 3hfRKqvCjBo | "Metrópolis", o programa que nasceu em 1988 | TV Cultura
 tunel | 3QJLvu1k0BA | Os videogames dos anos 80 | Rebobina 80
 tunel | Dr_fUteQ13M | Como eram feitos os efeitos do "Castelo" | Castelo Rá-Tim-Bum
+
+exercicios | Hxi_y9l9O6s | Aula de 8 minutos, sentada na cadeira | Aurélio Alfieri
+exercicios | Cc5Z1Fun5nc | Pernas mais fortes, na cadeira | Aurélio Alfieri
+exercicios | lUP3-sjF6Yw | Ginástica fácil na cadeira, 24 minutos | Aurélio Alfieri
+exercicios | fq3usJz2uEw | Aula completa sentada, nível 1 | Aurélio Alfieri
+
+netos | -5FXGlbJ2UQ | Pião feito com tampinha de detergente | Território do Brincar
+netos | S5cNZHbdK6M | Figura de barbante: quatro losangos | Território do Brincar
+netos | wXEjjIUOCck | Petecas de vários cantos do Brasil | Território do Brincar
+netos | m5j_y3tn4KY | Figura de barbante: estrela na mão | Território do Brincar
+netos | r6UfkB-K2c4 | Seu Paulo e os brinquedos que ele faz | Território do Brincar
+
+experiencias | CyFodoTyXwQ | Um submarino dentro da garrafa | Manual do Mundo
+experiencias | yz6YbspQVSw | Quatro experiências com água | Manual do Mundo
+experiencias | nH9owPmFhNI | A dança dos milhos | Manual do Mundo
+experiencias | uOF9TXCXvQM | O dedo mágico e o orégano | Manual do Mundo
+experiencias | x6ddQDBrbV8 | A telepatia do palito | Manual do Mundo
+experiencias | szmGB1Z_3ec | O ovo que vira borracha | Manual do Mundo
+
+historias | XDNmGy4B6kM | Vera lembra dos brinquedos feitos pelo avô | Museu da Pessoa
+historias | 76DzCrqEUug | Luciene e o quintal dos avós em Paracatu | Museu da Pessoa
+historias | pI-3AKefVCA | A reza e o samba de coco que vieram da avó | Museu da Pessoa
+historias | WYxzpW_17Ck | Valdete, caçula de dez irmãos, hoje avó e benzedeira | Museu da Pessoa
+historias | TpnXfyYV_v0 | Anella, aos 97 anos: os gregos gostam de festa | Museu da Pessoa
+historias | sB83Q3aRPIY | A música continua em mim | Museu da Pessoa
+
+engenharia | cy__eQY_xtQ | Como se cava o túnel do metrô | Manual do Mundo
+engenharia | uut96yZLvs4 | Ele andou numa ponte feita de palitos | Manual do Mundo
+engenharia | 48IlepuOvLw | Por dentro das turbinas de Itaipu | Manual do Mundo
+engenharia | LA-mkISMDkA | Como os prédios aguentam terremoto | Manual do Mundo
+engenharia | -wB4lDFETx8 | Como é feito um poste de rua | Manual do Mundo
+engenharia | G0Hz0XO8q-U | O chão de vidro a 150 metros de altura | Manual do Mundo
+engenharia | mAqCG-eXy_Y | Lugares de Itaipu que ninguém vê | Manual do Mundo

@@ -1,0 +1,17 @@
+# Exercício do dia, leve. Uma por linha: título | figura | como faz | quantas vezes | para que serve
+# Baseado nos exercícios para pessoas mais velhas do NHS, o sistema público de saúde britânico (nhs.uk, exercícios sentados, de força e de equilíbrio).
+# As figuras ficam em extras.js. Nada de ficar num pé só sem apoio, deitar no chão ou carregar peso.
+Marcha na cadeira | marcha | Sente mais para a frente e segure nos lados da cadeira. Levante um joelho até onde for confortável e desça o pé devagar. Troque de perna. | 5 vezes com cada perna | Deixa as pernas mais fortes para andar e subir degraus.
+Abrir o peito | peito | Sente sem encostar, com os ombros para trás e para baixo. Abra os braços para os lados e leve o peito um pouquinho para a frente. Fique assim enquanto conta até 5. | 5 vezes | Ajuda a postura, bom para quem costura ou olha muito o celular.
+Ponta e calcanhar | tornozelo | Segure na cadeira e estique uma perna, com o pé fora do chão. Aponte os dedos para longe e depois traga para você. | 5 vezes com cada pé | Solta o tornozelo e ajuda o sangue a circular.
+Giro do tronco | giro | Pés no chão, braços cruzados no peito. Sem mexer o quadril, vire o corpo para um lado até onde for confortável. Conte até 5 e volte. | 5 vezes para cada lado | Mantém as costas soltas para olhar para trás.
+Senta e levanta | levanta | Sente na beirada, pés no chão, um pouco para trás dos joelhos. Incline o corpo para a frente e levante devagar. Se precisar, apoie as mãos na cadeira. Sente devagar também. | 5 vezes | É um dos melhores para as pernas: serve para levantar do sofá sem ajuda.
+Ombros para cima | ombros | Sentada, suba os ombros em direção às orelhas, puxando o ar. Solte devagar, soltando o ar. | 5 vezes | Tira aquele peso do pescoço.
+Na ponta dos pés | ponta | Em pé, de frente para a pia ou a bancada, segure com as duas mãos. Suba os calcanhares devagar e desça mais devagar ainda. | 5 vezes | Fortalece a batata da perna e ajuda no equilíbrio.
+Olhar para os lados | pescoco | Sente com as costas retas. Vire a cabeça devagar para um lado, até onde for confortável. Conte até 5, volte ao meio e vire para o outro. | 3 vezes para cada lado | Solta o pescoço, bom depois do tricô.
+Perna esticada | joelho | Sente bem, com as costas apoiadas. Estique um joelho até a perna ficar quase reta, conte até 3 e desça devagar. | 5 vezes com cada perna | Fortalece a coxa, que protege o joelho.
+Abrir e fechar as mãos | maos | Estique os braços para a frente, sem forçar. Abra bem os dedos, conte até 3 e feche a mão com calma. | 10 vezes | Bom para as mãos que tricotam e abrem potes.
+Passo para o lado | lado | De frente para a pia ou a bancada, com as mãos apoiadas. Dê um passo para o lado e junte o outro pé. Vá até o fim da bancada e volte. | 5 passos para cada lado | Treina o equilíbrio, que evita tombos.
+Braços para o alto | bracos | Sentada, suba os dois braços devagar até onde for confortável. Desça devagar. Se um ombro reclamar, suba menos. | 5 vezes | Ajuda a alcançar o armário e a estender roupa.
+Empurrar a parede | parede | Em pé, a um passo da parede, apoie as duas mãos na altura do peito. Dobre os braços e chegue perto. Empurre e volte. | 5 vezes | Fortalece os braços sem precisar de peso.
+Respirar com a barriga | respira | Sente confortável, com as mãos na barriga. Puxe o ar pelo nariz e sinta a barriga crescer. Solte pela boca, bem devagar. | 5 vezes | Acalma e descansa o corpo.

@@ -15,13 +15,20 @@ const TRACO = {
   jardim: "M12 21v-9M12 12c0-4 3-7 8-7 0 5-3 8-8 8M12 15c0-3-3-6-8-6 0 4 3 7 8 7",
   trico: "M18 11a7 7 0 1 1-14 0 7 7 0 0 1 14 0zM5 8c4 0 8 3 10 8M8 5c4 1 8 4 9.500 8M4.500 13c3 0 5 2 6 4.800M16 16c1 3 3 4 5 4",
   tunel: "M3 6h18v12H3zM10 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM18 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM8 18l1-3h6l1 3",
+  anonovo: "M12 9V3M12 21v-6M9 12H3M21 12h-6M9.900 9.900 5.600 5.600M18.400 18.400l-4.300-4.300M14.100 9.900l4.300-4.300M5.600 18.400l4.300-4.300",
+  exercicios: "M14 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM3 10l9 1 9-1M12 11v5M12 16l-4 6M12 16l4 6",
+  netos: "M9.500 6a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0zM19 11a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM7 9v7M4 21l3-5 3 5M7 11l5 3 5-1M17 13v4M15 21l2-4 2 4",
+  experiencias: "M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.500 15h9",
+  historias: "M12 6c-2-2-5-2-9-2v14c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v14",
+  engenharia: "M3 18h18M5 18V8M19 18V8M5 8c2 6 12 6 14 0M9 18v-5.700M12 18v-5.500M15 18v-5.700",
   seguir: "M16 19v-1.500A3.500 3.500 0 0 0 12.500 14h-6A3.500 3.500 0 0 0 3 17.500V19M12.500 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM19 8v6M22 11h-6"
 };
 const NOMES = {
   musica: "Toca aquela", noticias: "Notícia boa", estrelas: "Nossos astros", saude: "De bem com a saúde",
-  casa: "Casa e cozinha", piada: "Hora da piada", jogos: "Jogos", jardim: "Jardim e plantas", trico: "Aula de tricô", tunel: "Anos 80 e 90", sabia: "Você sabia?", vivo: "De olho vivo", seguir: "Para acompanhar"
+  casa: "Casa e cozinha", piada: "Hora da piada", jogos: "Jogos", jardim: "Jardim e plantas", trico: "Aula de tricô", tunel: "Anos 80 e 90", sabia: "Você sabia?", vivo: "De olho vivo", seguir: "Para acompanhar",
+  anonovo: "Cartões de Ano-Novo", exercicios: "Exercício em dia", netos: "Brincar com os netos", experiencias: "Experiências em casa", historias: "Histórias de avós", engenharia: "Coisas da engenharia"
 };
-const ORDEM = ["musica", "noticias", "piada", "jogos", "estrelas", "saude", "casa", "jardim", "trico", "sabia", "tunel", "vivo", "seguir"];
+const ORDEM = ["anonovo", "musica", "noticias", "piada", "exercicios", "jogos", "estrelas", "saude", "casa", "jardim", "trico", "netos", "experiencias", "historias", "sabia", "engenharia", "tunel", "vivo", "seguir"];
 const PACIENCIA = "https://rogeriogonzales.github.io/paciencia/";
 const SEGUIR = [
   ["Dr. Drauzio Varella", { Instagram: "https://www.instagram.com/sitedrauziovarella/", YouTube: "https://www.youtube.com/channel/UC9zqTTVeClpqMQ5CLuJdWtw" }],
@@ -34,7 +41,7 @@ const SEGUIR = [
 ];
 const guarda = { le(k) { try { return localStorage.getItem(k); } catch { return null; } }, poe(k, v) { try { localStorage.setItem(k, v); } catch { /* sem memória: segue sem guardar */ } } };
 const seguro = (u) => typeof u === "string" && u.startsWith("https://");
-let bau = [], fotos = [], piadas = [], lembrancas = [], hoje = "";
+let bau = [], fotos = [], piadas = [], lembrancas = [], almanaque = {}, hoje = "";
 
 /* letra */
 function letra(n) {
@@ -63,6 +70,7 @@ const YT = "https://www.youtube-nocookie.com";
 let quadro = null, voltaPara = null;
 function assiste(x) {
   voltaPara = document.activeElement;
+  Musica.para();
   quadro = cria("iframe");
   quadro.title = x.titulo;
   quadro.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
@@ -144,20 +152,7 @@ function piada(p) {
 }
 
 /* anos 80 e 90 */
-function tunel(t) {
-  const lugar = cria("div"), lista = lembrancas.filter((x) => x.titulo !== t.titulo).sort(() => Math.random() - .5);
-  let n = 0;
-  const conta = (x) => {
-    const c = cria("article", "cartao"), corpo = cria("div", "corpo");
-    corpo.append(cria("p", "marca", x.ano), cria("h3", "", x.titulo), cria("p", "", x.texto), elo("Mandar no WhatsApp", zap(`${x.titulo}\n${x.texto}\n\nVi no Prosa Boa: ${ENDERECO}`), true));
-    c.append(corpo); lugar.replaceChildren(c);
-  };
-  conta(t);
-  const partes = [lugar];
-  if (lista.length) partes.push(botao("Quero outra lembrança", () => { conta(lista[n++ % lista.length]); lugar.scrollIntoView({ block: "center" }); }, true));
-  if (t.video) { const v = cartao(t.video, "tunel"); v.classList.add("depois"); partes.push(v); }
-  return secao("tunel", partes);
-}
+const tunel = (t) => rodizio("tunel", t, lembrancas, (x) => [cria("p", "marca", x.ano), cria("h3", "", x.titulo), cria("p", "", x.texto), elo("Mandar no WhatsApp", zap(`${x.titulo}\n${x.texto}\n\nVi no Prosa Boa: ${ENDERECO}`), true)], "Quero outra lembrança", t.video);
 /* curso na ordem: a página lembra em que aula a pessoa parou */
 function trico() {
   const aulas = bau.filter((b) => b.secao === "trico"), lugar = cria("div");
@@ -180,8 +175,9 @@ function jogos() {
 }
 function menu(ids) {
   const d = cria("nav", "menu"), g = cria("div", "assuntos"); g.hidden = true; d.setAttribute("aria-label", "Assuntos");
-  const b = botao("Escolher um assunto", () => { g.hidden = !g.hidden; b.setAttribute("aria-expanded", String(!g.hidden)); }, true);
-  b.setAttribute("aria-expanded", "false");
+  const mostra = (v) => { g.hidden = !v; b.setAttribute("aria-expanded", String(v)); };
+  const b = botao("Escolher um assunto", () => mostra(g.hidden), true);
+  mostra(false); $("#vai-assuntos").onclick = () => { mostra(true); d.scrollIntoView({ block: "start" }); };
   g.append(...ids.map((id) => botao(NOMES[id], () => document.querySelector("section." + id).scrollIntoView({ block: "start" }), true)));
   d.append(b, g); return d;
 }
@@ -216,15 +212,7 @@ async function pintaCartao(f, frase) {
   g.font = `400 28px ${letras}`; g.fillStyle = "#dbe8f0"; g.fillText("Prosa Boa" + (f && f.autor ? ` | Foto: ${f.autor}, ${f.licenca}` : ""), 70, A - 44, L - 140);
   return new Promise((r) => c.toBlob(r, "image/jpeg", .9));
 }
-async function mandaCartao(f, frase) {
-  let arq;
-  try { arq = new File([await pintaCartao(f, frase)], "bom-dia.jpg", { type: "image/jpeg" }); } catch { arq = null; }
-  if (arq && navigator.canShare && navigator.canShare({ files: [arq] })) {
-    try { await navigator.share({ files: [arq] }); return; } catch (x) { if (x.name === "AbortError") return; }
-  }
-  if (arq) { const a = cria("a"); a.href = URL.createObjectURL(arq); a.download = arq.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9e3); avisa("Cartão guardado nas suas fotos ou downloads."); }
-  else open(zap(`${saudacao()} ${frase}`), "_blank", "noopener");
-}
+const mandaCartao = (f, frase) => mandaImagem(() => pintaCartao(f, frase), "bom-dia.jpg", `${saudacao()} ${frase}`);
 
 function vivo(v) {
   const c = cria("article", "cartao"), corpo = cria("div", "corpo");
@@ -263,9 +251,9 @@ async function abre(dia) {
   const tela = $("#tela");
   try {
     const [e, dias] = await Promise.all([pega(dia ? dia + ".json" : "hoje.json"), pega("dias.json").catch(() => [])]);
-    if (!bau.length) [bau, fotos, piadas, lembrancas] = await Promise.all(["bau.json", "fotos.json", "piadas.json", "lembrancas.json"].map((n) => pega(n).catch(() => [])));
+    if (!bau.length) [bau, fotos, piadas, lembrancas, almanaque] = await Promise.all(["bau.json", "fotos.json", "piadas.json", "lembrancas.json", "almanaque.json"].map((n) => pega(n).catch(() => [])));
     if (!dia) hoje = e.dia;
-    const tem = { jogos: jogos(), vivo: vivo(e.vivo), seguir: seguir() };
+    const tem = { jogos: jogos(), vivo: vivo(e.vivo), seguir: seguir(), ...doAlmanaque(e.dia), ...anoNovo(e.dia) };
     for (const s of e.secoes) if (NOMES[s.id]) { const itens = s.itens.filter((x) => seguro(x.link)); if (itens.length) tem[s.id] = s.id === "musica" ? musica(itens) : secao(s.id, itens.map((x) => cartao(x, s.id))); }
     if (e.piada) tem.piada = piada(e.piada);
     if (e.tunel) tem.tunel = tunel(e.tunel);

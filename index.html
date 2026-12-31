@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data: blob:; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Prosa Boa</title>
-<meta name="description" content="Todo dia: música, notícia boa, piada, jogos, jardim e tricô. Letra grande e sem propaganda.">
+<meta name="description" content="Todo dia: música, notícia boa, piada, exercício leve, jogos, jardim, tricô e brincadeiras com os netos. Letra grande e sem propaganda.">
 <meta name="theme-color" content="#0f3d5e">
 <meta property="og:title" content="Prosa Boa">
 <meta property="og:description" content="Todo dia: música, notícia boa, piada, jogos, jardim e tricô.">
@@ -29,7 +29,13 @@
   <h2 id="sala-titulo"></h2>
   <div id="sala-acoes"></div>
 </div>
+<nav class="pe" aria-label="Atalhos">
+  <button id="vai-assuntos" type="button">Assuntos</button>
+  <button id="musica" type="button" aria-pressed="false">Ligar música</button>
+  <button id="outra-musica" type="button" hidden>Trocar</button>
+</nav>
 <p id="aviso" class="aviso" role="status" hidden></p>
+<script src="extras.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
