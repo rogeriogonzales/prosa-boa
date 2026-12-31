@@ -1,0 +1,153 @@
+{
+ "dia": "2026-12-31",
+ "feito": "2026-12-31T16:30+00:00",
+ "bomdia": {
+  "frase": "Um dia de cada vez, e este começou bonito.",
+  "tarde": "Lembrei de você e vim deixar um abraço.",
+  "foto": "cachorro.jpg"
+ },
+ "secoes": [
+  {
+   "id": "musica",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "Tonico e Tinoco: \"Tristeza do Jeca\"",
+     "fonte": "TV Cultura",
+     "link": "https://youtu.be/Fxac2CJDo8A",
+     "video": "Fxac2CJDo8A",
+     "foto": "https://i.ytimg.com/vi/Fxac2CJDo8A/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "noticias",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "Feliz Ano Novo 2027: 20 mensagens de esperança e amor para compartilhar",
+     "fonte": "Só Notícia Boa",
+     "link": "https://www.sonoticiaboa.com.br/2026/12/31/feliz-ano-novo-2027-mensagens",
+     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-31T074752.407.jpg"
+    },
+    {
+     "tipo": "link",
+     "titulo": "Réveillon 2027: veja a programação de shows e festas gratuitas pelo Brasil",
+     "fonte": "g1 Turismo",
+     "link": "https://g1.globo.com/turismo-e-viagem/noticia/2026/12/30/reveillon-2027-veja-a-programacao-de-shows-e-festas-gratuitas-pelo-brasil.ghtml",
+     "foto": "https://s2-g1.glbimg.com/HOkOTuH-EvMsM07D1Se040TcCG0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/z/h/mQcOlxRHKi94v2XFufCA/ap19001106402267.jpg"
+    },
+    {
+     "tipo": "link",
+     "titulo": "Como áreas verdes funcionam como “ar-condicionado”",
+     "fonte": "CicloVivo",
+     "link": "https://ciclovivo.com.br/arq-urb/urbanismo/areas-verdes-funcionam-ar-condicionado/",
+     "foto": "https://ciclovivo.com.br/wp-content/uploads/2026/05/arvores-calor-ciclovivo-1024x683.jpg"
+    }
+   ]
+  },
+  {
+   "id": "estrelas",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "Ney Matogrosso aos 85 anos: artista viveu história de amor discreta com famoso cantor brasileiro nos anos 1980",
+     "fonte": "CARAS Brasil",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTER6NjF2NHdwQmpjVlpnZkFvQk1TSzdjMG0xOUU2OFBYWUVCcGliOS1xOVdqX3NzOGVnc0x2X2JHSldzRUtOdlJTbXVrdE9pNHgtejVZQVhieUtUN3FfZXB0ZGRLdmo1cmM1ZllWcXZvdWlaYnYxUDhCWllmTHdBcmdMMklCRVppWUJFRjRTTldMelUzWFRwRzRfRDFTWEhFTlllTmhaTEZRZ3FaeDltc0ZzZElwMFNNTldaY1FsWkR5MHZIVU1SS1cwR3JqbnU3U3JwOEdvb1lWamJ0NW1iNlh3?oc=5",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/25o_Premio_da_Musica_Brasileira_%2814003644597%29_%28cropped%29.jpg/330px-25o_Premio_da_Musica_Brasileira_%2814003644597%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Foto: Wikimedia Commons",
+     "astro": "Ney Matogrosso"
+    },
+    {
+     "tipo": "video",
+     "titulo": "Kevin Costner no palco: \"Let Me Be the One\"",
+     "fonte": "earMUSIC",
+     "link": "https://youtu.be/n9HfGCbbvtw",
+     "video": "n9HfGCbbvtw",
+     "foto": "https://i.ytimg.com/vi/n9HfGCbbvtw/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "saude",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "Dr. Drauzio: por que se mexer",
+     "fonte": "Drauzio Varella",
+     "link": "https://youtu.be/Gnh3dwps_jE",
+     "video": "Gnh3dwps_jE",
+     "foto": "https://i.ytimg.com/vi/Gnh3dwps_jE/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "casa",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "SALADA DA SORTE: a receita para atrair prosperidade no Ano-Novo!",
+     "fonte": "TudoGostoso",
+     "link": "https://youtu.be/BGyIF7aUDlk",
+     "video": "BGyIF7aUDlk",
+     "foto": "https://i.ytimg.com/vi/BGyIF7aUDlk/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "jardim",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "PLANTAS PARA PRESENTEAR: escolha uma planta e transmita uma mensagem especial!",
+     "fonte": "Vida no Jardim",
+     "link": "https://youtu.be/1pZz4z4_aAQ",
+     "video": "1pZz4z4_aAQ",
+     "foto": "https://i.ytimg.com/vi/1pZz4z4_aAQ/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sabia",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "Brasileiro descobre planeta perdendo atmosfera para estrela",
+     "fonte": "Aventuras na História",
+     "link": "https://aventurasnahistoria.com.br/noticias/historia-hoje/brasileiro-descobre-planeta-perdendo-atmosfera-para-estrela.phtml",
+     "foto": "https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Exoplaneta-estrela-406x228.jpg"
+    },
+    {
+     "tipo": "video",
+     "titulo": "Como funciona o filtro de barro? Abriram para ver",
+     "fonte": "Manual do Mundo",
+     "link": "https://youtu.be/ooDm5CbsvQU",
+     "video": "ooDm5CbsvQU",
+     "foto": "https://i.ytimg.com/vi/ooDm5CbsvQU/hqdefault.jpg"
+    }
+   ]
+  }
+ ],
+ "vivo": {
+  "titulo": "Pressa é o truque preferido",
+  "texto": "\"Só hoje\", \"últimas horas\", \"faça agora\". Golpista não quer que você pense. Se é bom de verdade, continua bom amanhã."
+ },
+ "pergunta": "Que novela parava a sua casa?",
+ "piada": {
+  "comeco": "— Garçom, tem uma mosca na minha sopa!",
+  "fim": "— Fale baixo, senhor, senão todo mundo vai querer uma."
+ },
+ "tunel": {
+  "ano": "1985",
+  "titulo": "O Rio inteiro cantou com o Queen",
+  "texto": "No primeiro Rock in Rio, em janeiro de 1985, Freddie Mercury começou \"Love of My Life\" e a multidão cantou por ele. Ele parou para ouvir e virou maestro da plateia.",
+  "video": {
+   "tipo": "video",
+   "titulo": "Um dia de trabalho como em 1995, sem internet",
+   "fonte": "Folha de S.Paulo",
+   "link": "https://youtu.be/_vp8EoxVVHQ",
+   "video": "_vp8EoxVVHQ",
+   "foto": "https://i.ytimg.com/vi/_vp8EoxVVHQ/hqdefault.jpg"
+  }
+ }
+}

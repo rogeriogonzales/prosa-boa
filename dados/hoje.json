@@ -1,10 +1,10 @@
 {
- "dia": "2026-12-30",
- "feito": "2026-12-30T18:14+00:00",
+ "dia": "2026-12-31",
+ "feito": "2026-12-31T16:30+00:00",
  "bomdia": {
-  "frase": "Tem gente que ilumina a casa só de chegar.",
-  "tarde": "Que o fim do dia chegue de mansinho.",
-  "foto": "hortensia.jpg"
+  "frase": "Um dia de cada vez, e este começou bonito.",
+  "tarde": "Lembrei de você e vim deixar um abraço.",
+  "foto": "cachorro.jpg"
  },
  "secoes": [
   {
@@ -12,11 +12,11 @@
    "itens": [
     {
      "tipo": "video",
-     "titulo": "Julio Iglesias: \"Un Canto a Galicia\", na televisão",
-     "fonte": "Julio Iglesias",
-     "link": "https://youtu.be/40VgMqNCXWw",
-     "video": "40VgMqNCXWw",
-     "foto": "https://i.ytimg.com/vi/40VgMqNCXWw/hqdefault.jpg"
+     "titulo": "Tonico e Tinoco: \"Tristeza do Jeca\"",
+     "fonte": "TV Cultura",
+     "link": "https://youtu.be/Fxac2CJDo8A",
+     "video": "Fxac2CJDo8A",
+     "foto": "https://i.ytimg.com/vi/Fxac2CJDo8A/hqdefault.jpg"
     }
    ]
   },
@@ -25,24 +25,24 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "Avô brasileiro viaja 9 mil km em segredo para surpreender netinha na Espanha",
+     "titulo": "Feliz Ano Novo 2027: 20 mensagens de esperança e amor para compartilhar",
      "fonte": "Só Notícia Boa",
-     "link": "https://www.sonoticiaboa.com.br/2026/12/30/avo-viaja-espanha-netinha",
-     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-30T082051.526.jpg"
+     "link": "https://www.sonoticiaboa.com.br/2026/12/31/feliz-ano-novo-2027-mensagens",
+     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-31T074752.407.jpg"
     },
     {
      "tipo": "link",
-     "titulo": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
-     "fonte": "Agência Brasil",
-     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba",
-     "foto": "https://imagens.ebc.com.br/jNTcqqhiVSC9j10VKaK0MvkJBg8=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/05/1000016863.jpg?itok=xecYhVBL"
+     "titulo": "Réveillon 2027: veja a programação de shows e festas gratuitas pelo Brasil",
+     "fonte": "g1 Turismo",
+     "link": "https://g1.globo.com/turismo-e-viagem/noticia/2026/12/30/reveillon-2027-veja-a-programacao-de-shows-e-festas-gratuitas-pelo-brasil.ghtml",
+     "foto": "https://s2-g1.glbimg.com/HOkOTuH-EvMsM07D1Se040TcCG0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/z/h/mQcOlxRHKi94v2XFufCA/ap19001106402267.jpg"
     },
     {
      "tipo": "link",
-     "titulo": "Auroville, a cidade que tem o silêncio como patrimônio cultural",
+     "titulo": "Como áreas verdes funcionam como “ar-condicionado”",
      "fonte": "CicloVivo",
-     "link": "https://ciclovivo.com.br/vida-sustentavel/bem-estar/auroville-a-cidade-que-tem-o-silencio-como-patrimonio-cultural/",
-     "foto": "https://ciclovivo.com.br/wp-content/uploads/2025/04/pexels-kichu98-19063168-1024x683.jpg"
+     "link": "https://ciclovivo.com.br/arq-urb/urbanismo/areas-verdes-funcionam-ar-condicionado/",
+     "foto": "https://ciclovivo.com.br/wp-content/uploads/2026/05/arvores-calor-ciclovivo-1024x683.jpg"
     }
    ]
   },
@@ -51,20 +51,20 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "Roberto Carlos homenageia Erasmo Carlos e canta 'Amigo'",
-     "fonte": "Gshow",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDNyeXFXSEpSMWMzamdSX2RHX3NtMldUbUdPNENJSWtiUC1JOXZIdC1sdEQ5ckF0UTJMcWZjVERtNG93Tk9ydzBOM2hkaGpOaHIzSGZ6SHdYdm5WbUI0WVRVNE5NbVZPSkQ1R1FId3puNU54bXVBOU9RbW5MOHJtaUhYMlN4MkpzNFBqXzlRT0NtMl8xMVpod2JMcVZ1VXdkRUVlX0gyV2wwNkx6VEtPd0FaZWtJOUJP0gHHAUFVX3lxTFB3XzdERHdfLUkweVRLX3JMN2xuT3Y4eWxWRmNGT0NXV3d0aDNaTW5qMlJTZ2ZMMW0zSENFZEVSVUtmcGVHWVFHdmtlTm52b05SVVNwbXlLb0FmSXJCaE9yc1Q5UWlwMnVSWVdVeDFKTkxjcVJxWHRiakpwNl9pS1JnUmVuTDRXNzlvS1daVUthWGJDd094QUlHdUplMkF3cTVYVzYtZWhrLVZzMklEZUxWSElial9uV2JCdGxybWMyQzBrUGpuOFE?oc=5",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg/330px-Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "titulo": "Ney Matogrosso aos 85 anos: artista viveu história de amor discreta com famoso cantor brasileiro nos anos 1980",
+     "fonte": "CARAS Brasil",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTER6NjF2NHdwQmpjVlpnZkFvQk1TSzdjMG0xOUU2OFBYWUVCcGliOS1xOVdqX3NzOGVnc0x2X2JHSldzRUtOdlJTbXVrdE9pNHgtejVZQVhieUtUN3FfZXB0ZGRLdmo1cmM1ZllWcXZvdWlaYnYxUDhCWllmTHdBcmdMMklCRVppWUJFRjRTTldMelUzWFRwRzRfRDFTWEhFTlllTmhaTEZRZ3FaeDltc0ZzZElwMFNNTldaY1FsWkR5MHZIVU1SS1cwR3JqbnU3U3JwOEdvb1lWamJ0NW1iNlh3?oc=5",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/25o_Premio_da_Musica_Brasileira_%2814003644597%29_%28cropped%29.jpg/330px-25o_Premio_da_Musica_Brasileira_%2814003644597%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "credito": "Foto: Wikimedia Commons",
-     "astro": "Roberto Carlos"
+     "astro": "Ney Matogrosso"
     },
     {
      "tipo": "video",
-     "titulo": "Kevin Costner também canta: com a banda Modern West",
-     "fonte": "Kevin Costner & Modern West",
-     "link": "https://youtu.be/bTw1c35ypD0",
-     "video": "bTw1c35ypD0",
-     "foto": "https://i.ytimg.com/vi/bTw1c35ypD0/hqdefault.jpg"
+     "titulo": "Kevin Costner no palco: \"Let Me Be the One\"",
+     "fonte": "earMUSIC",
+     "link": "https://youtu.be/n9HfGCbbvtw",
+     "video": "n9HfGCbbvtw",
+     "foto": "https://i.ytimg.com/vi/n9HfGCbbvtw/hqdefault.jpg"
     }
    ]
   },
@@ -72,10 +72,12 @@
    "id": "saude",
    "itens": [
     {
-     "tipo": "link",
-     "titulo": "Trocando Ideia com Drauzio Varella e Fátima Bernardes",
-     "fonte": "Portal Drauzio Varella",
-     "link": "https://drauziovarella.uol.com.br/videos/trocando-ideia/trocando-ideia-com-drauzio-varella-e-fatima-bernardes/"
+     "tipo": "video",
+     "titulo": "Dr. Drauzio: por que se mexer",
+     "fonte": "Drauzio Varella",
+     "link": "https://youtu.be/Gnh3dwps_jE",
+     "video": "Gnh3dwps_jE",
+     "foto": "https://i.ytimg.com/vi/Gnh3dwps_jE/hqdefault.jpg"
     }
    ]
   },
@@ -84,11 +86,11 @@
    "itens": [
     {
      "tipo": "video",
-     "titulo": "Réveillon na praia combina com esse sanduíche natural fácil e refrescante",
+     "titulo": "SALADA DA SORTE: a receita para atrair prosperidade no Ano-Novo!",
      "fonte": "TudoGostoso",
-     "link": "https://youtu.be/LQX4kQU90u4",
-     "video": "LQX4kQU90u4",
-     "foto": "https://i.ytimg.com/vi/LQX4kQU90u4/hqdefault.jpg"
+     "link": "https://youtu.be/BGyIF7aUDlk",
+     "video": "BGyIF7aUDlk",
+     "foto": "https://i.ytimg.com/vi/BGyIF7aUDlk/hqdefault.jpg"
     }
    ]
   },
@@ -97,11 +99,11 @@
    "itens": [
     {
      "tipo": "video",
-     "titulo": "O segredo da bananeira nanica com 102 bananas",
-     "fonte": "Minhas Plantas",
-     "link": "https://youtu.be/GxM5oDbZ38o",
-     "video": "GxM5oDbZ38o",
-     "foto": "https://i.ytimg.com/vi/GxM5oDbZ38o/hqdefault.jpg"
+     "titulo": "PLANTAS PARA PRESENTEAR: escolha uma planta e transmita uma mensagem especial!",
+     "fonte": "Vida no Jardim",
+     "link": "https://youtu.be/1pZz4z4_aAQ",
+     "video": "1pZz4z4_aAQ",
+     "foto": "https://i.ytimg.com/vi/1pZz4z4_aAQ/hqdefault.jpg"
     }
    ]
   },
@@ -110,34 +112,42 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "Intensidade do exercício influencia na recuperação do corpo em dias de calor",
-     "fonte": "Superinteressante",
-     "link": "https://super.abril.com.br/saude/intensidade-do-exercicio-influencia-na-recuperacao-do-corpo-em-dias-de-calor/",
-     "foto": "https://super.abril.com.br/wp-content/uploads/2025/12/2912-calor-layout_site.jpg"
+     "titulo": "Brasileiro descobre planeta perdendo atmosfera para estrela",
+     "fonte": "Aventuras na História",
+     "link": "https://aventurasnahistoria.com.br/noticias/historia-hoje/brasileiro-descobre-planeta-perdendo-atmosfera-para-estrela.phtml",
+     "foto": "https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Exoplaneta-estrela-406x228.jpg"
     },
     {
      "tipo": "video",
-     "titulo": "Uma árvore só: o maior cajueiro do mundo",
+     "titulo": "Como funciona o filtro de barro? Abriram para ver",
      "fonte": "Manual do Mundo",
-     "link": "https://youtu.be/oHB7A_9tuQY",
-     "video": "oHB7A_9tuQY",
-     "foto": "https://i.ytimg.com/vi/oHB7A_9tuQY/hqdefault.jpg"
+     "link": "https://youtu.be/ooDm5CbsvQU",
+     "video": "ooDm5CbsvQU",
+     "foto": "https://i.ytimg.com/vi/ooDm5CbsvQU/hqdefault.jpg"
     }
    ]
   }
  ],
  "vivo": {
-  "titulo": "\"Oi, troquei de número\"",
-  "texto": "Alguém da família pedindo dinheiro de um número novo? Ligue para o número antigo ou faça uma pergunta que só a pessoa sabe responder. Quem é da casa não se ofende."
+  "titulo": "Pressa é o truque preferido",
+  "texto": "\"Só hoje\", \"últimas horas\", \"faça agora\". Golpista não quer que você pense. Se é bom de verdade, continua bom amanhã."
  },
- "pergunta": "Qual foi a viagem mais bonita da sua vida?",
+ "pergunta": "Que novela parava a sua casa?",
  "piada": {
-  "comeco": "O que o cavalo foi fazer no orelhão?",
-  "fim": "Foi passar um trote."
+  "comeco": "— Garçom, tem uma mosca na minha sopa!",
+  "fim": "— Fale baixo, senhor, senão todo mundo vai querer uma."
  },
  "tunel": {
-  "ano": "1990",
-  "titulo": "O primeiro celular do Brasil",
-  "texto": "Em 30 de dezembro de 1990, uma ligação feita do Aterro do Flamengo, no Rio, abriu a era do celular no Brasil. Os primeiros aparelhos eram tão grandes e pesados que ganharam o apelido de tijolão."
+  "ano": "1985",
+  "titulo": "O Rio inteiro cantou com o Queen",
+  "texto": "No primeiro Rock in Rio, em janeiro de 1985, Freddie Mercury começou \"Love of My Life\" e a multidão cantou por ele. Ele parou para ouvir e virou maestro da plateia.",
+  "video": {
+   "tipo": "video",
+   "titulo": "Um dia de trabalho como em 1995, sem internet",
+   "fonte": "Folha de S.Paulo",
+   "link": "https://youtu.be/_vp8EoxVVHQ",
+   "video": "_vp8EoxVVHQ",
+   "foto": "https://i.ytimg.com/vi/_vp8EoxVVHQ/hqdefault.jpg"
+  }
  }
 }
