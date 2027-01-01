@@ -1,0 +1,143 @@
+{
+ "dia": "2027-01-01",
+ "feito": "2027-01-01T10:59+00:00",
+ "bomdia": {
+  "frase": "Que o seu dia tenha cheiro de bolo no forno.",
+  "tarde": "O dia rendeu? Então agora é a sua vez de descansar.",
+  "foto": "bonde.jpg"
+ },
+ "secoes": [
+  {
+   "id": "musica",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "Elis Regina canta \"Águas de Março\"",
+     "fonte": "Trama",
+     "link": "https://youtu.be/FI1b9RK10JI",
+     "video": "FI1b9RK10JI",
+     "foto": "https://i.ytimg.com/vi/FI1b9RK10JI/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "noticias",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "Nova incubadora 96% mais barata ajuda a salvar milhares de bebês prematuros em 37 países",
+     "fonte": "Só Notícia Boa",
+     "link": "https://www.sonoticiaboa.com.br/2026/12/30/incubadora-baixo-custo-bebes-prematuros",
+     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-30T105832.671.jpg"
+    },
+    {
+     "tipo": "link",
+     "titulo": "Detergente ecológico é criado com fibra de madeira e milho",
+     "fonte": "CicloVivo",
+     "link": "https://ciclovivo.com.br/inovacao/tecnologia/detergente-ecologico-e-criado-com-fibra-de-madeira-e-milho/",
+     "foto": "https://ciclovivo.com.br/wp-content/uploads/2024/05/milho-stephane-silva-unsplash-1024x755.jpg"
+    },
+    {
+     "tipo": "link",
+     "titulo": "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon",
+     "fonte": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
+     "foto": "https://imagens.ebc.com.br/8smE6FQ5K4sz7DtGteA7sJd0tVQ=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/_rbr7700.jpg?itok=Dx_yFcPC"
+    }
+   ]
+  },
+  {
+   "id": "estrelas",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "Marcus Majella fala do desafio ao viver dois personagens diferentes no cinema: 'Me senti a própria Glória Pires'",
+     "fonte": "Gshow",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLWJKNEVsQUVlcTkwT3hxUkJuS09WSDk3WHFuOS14R2lhT3lRUVM3NjVUR05LNUVBYjhpY3dyV2k5TjhXREY5Sms2R3Z4TWtDeGpmUmhOenRmZHQzZDRVRzh3REJaV0xTT2dwWl9maFRrc0VQVEJyWDl1NURHdnRzOHpQWWZRZ3B0cnF1WWdPSjI0em12T1pTNTdlazYtS052X2x0VmVKS2c5LVYyT3RuUGJ6QzJVdi1vLUhweTk4QkwxNVJTRE1NMDlxRjdTTTBmUnZuSEVHM0x6SDhhT3ZEZDduNmkzRG5zbEZQcUg1SmlnandsQklwVU9n0gGIAkFVX3lxTE1jT05EZjdaS3RPSkFnUHB2eC1DbXdPVGJaUThXaVROblI1U2tPUTFjQVVFN2d2MWRsVnZ6TkZuR0Y2dFFEZEZPLWlsLTdIYUdmbmRON2d5cDJZakRmZkZ2MzhodlI4dC1UQ3FjQ3AzZTZZS3gwbC1pMy1aRkQydTBPX200UnlKT2FUdWttX3gtZTFUTFpmcGNnT0ZpVWduMFZQbUFpTXY5TXNIdy1JUVN2cnBmMHlQVGZwRWJDX1NBUW16NE51bXdZblo3LXo5VnhSWUQ4WlZfS1ZNdEdLRHBGTmlaVXd5eTQxTlY0ams3VHZnUV9JUnFMTDZybXRiOW5OMXBxUWFZLQ?oc=5",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gl%C3%B3ria_Pires2019.jpg/330px-Gl%C3%B3ria_Pires2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Foto: Wikimedia Commons",
+     "astro": "Glória Pires"
+    },
+    {
+     "tipo": "video",
+     "titulo": "A noite do Oscar de Kevin Costner, em 1991",
+     "fonte": "Oscars",
+     "link": "https://youtu.be/_Fl7vDRKUho",
+     "video": "_Fl7vDRKUho",
+     "foto": "https://i.ytimg.com/vi/_Fl7vDRKUho/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "saude",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "Quimioterapia aplicada diretamente no braço ou na perna pode reduzir a extensão de amputações",
+     "fonte": "Portal Drauzio Varella",
+     "link": "https://drauziovarella.uol.com.br/oncologia/quimioterapia-aplicada-diretamente-no-braco-ou-na-perna-pode-reduzir-a-extensao-de-amputacoes/"
+    }
+   ]
+  },
+  {
+   "id": "casa",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "Quer começar o ano com sorte? essa lentilha não pode faltar na sua ceia!",
+     "fonte": "TudoGostoso",
+     "link": "https://youtu.be/vthxtS4NNvw",
+     "video": "vthxtS4NNvw",
+     "foto": "https://i.ytimg.com/vi/vthxtS4NNvw/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "jardim",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "10 forrações que crescem rápido! plantas para cobrir o solo do jardim",
+     "fonte": "Vida no Jardim",
+     "link": "https://youtu.be/8JLcAXeKaSA",
+     "video": "8JLcAXeKaSA",
+     "foto": "https://i.ytimg.com/vi/8JLcAXeKaSA/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sabia",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "Ipanema recebe festival em homenagem aos 100 anos de Tom Jobim",
+     "fonte": "Viagem e Turismo",
+     "link": "https://viagemeturismo.abril.com.br/brasil/ipanema-recebe-festival-em-homenagem-aos-100-anos-de-tom-jobim/",
+     "foto": "https://viagemeturismo.abril.com.br/wp-content/uploads/2024/10/Rooftop_HFRJ_credDaniel-Pinheiro©-3.jpeg"
+    },
+    {
+     "tipo": "video",
+     "titulo": "Por trás da pista de boliche",
+     "fonte": "Manual do Mundo",
+     "link": "https://youtu.be/hsWe47qkJ1o",
+     "video": "hsWe47qkJ1o",
+     "foto": "https://i.ytimg.com/vi/hsWe47qkJ1o/hqdefault.jpg"
+    }
+   ]
+  }
+ ],
+ "vivo": {
+  "titulo": "O código que chega por mensagem é seu",
+  "texto": "Aquele número de seis dígitos é a chave do seu WhatsApp. Ninguém precisa dele: nem banco, nem loja, nem suporte. Pediu o código, é golpe."
+ },
+ "pergunta": "Que comida tem gosto de infância?",
+ "piada": {
+  "comeco": "A mulher reclama:\n— Você nunca mais disse que me ama!",
+  "fim": "— Eu disse no dia do casamento. Se mudar alguma coisa, eu aviso."
+ },
+ "tunel": {
+  "ano": "1988",
+  "titulo": "O Brasil parou por uma vilã",
+  "texto": "Em \"Vale Tudo\", o país inteiro queria saber quem tinha acabado com Odete Roitman, a personagem de Beatriz Segall. A resposta só veio no último capítulo, em 6 de janeiro de 1989: foi Leila, papel de Cássia Kis."
+ }
+}
