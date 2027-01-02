@@ -1,0 +1,153 @@
+{
+ "dia": "2027-01-02",
+ "feito": "2027-01-02T10:18+00:00",
+ "bomdia": {
+  "frase": "Amizade boa é aquela que continua a conversa de onde parou.",
+  "tarde": "Tem conversa que é melhor que novela. A nossa, por exemplo.",
+  "foto": "girassois.jpg"
+ },
+ "secoes": [
+  {
+   "id": "musica",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "Maria Bethânia no palco: \"Reconvexo\"",
+     "fonte": "Biscoito Fino",
+     "link": "https://youtu.be/YPO1iaetL2I",
+     "video": "YPO1iaetL2I",
+     "foto": "https://i.ytimg.com/vi/YPO1iaetL2I/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "noticias",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "Réveillon 2027: veja o ranking das 6 cidades que receberam mais público na virada",
+     "fonte": "Só Notícia Boa",
+     "link": "https://www.sonoticiaboa.com.br/2027/01/01/reveillon-2027-ranking-cidades-maior-publico",
+     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2027/01/Design-sem-nome-2027-01-01T112859.619.jpg"
+    },
+    {
+     "tipo": "link",
+     "titulo": "TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury",
+     "fonte": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-exibe-nesta-sexta-especial-por-do-som-com-daniela-mercury",
+     "foto": "https://imagens.ebc.com.br/NmlsMBuMRAP4hR3jDXvb0Y3GWcA=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/daniela-mercury-no-festival-da-cultura-exibido-em-2024-pela-tv-brasil-01-credito-gilberto-soares-minc-2.jpg?itok=fi0iksNT"
+    },
+    {
+     "tipo": "link",
+     "titulo": "Pescaria reúne cantores sertanejos e transforma o rio Paraná em palco",
+     "fonte": "Terra da Gente",
+     "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2027/01/01/pescaria-reune-cantores-sertanejos-e-transforma-o-rio-parana-em-palco.ghtml",
+     "foto": "https://s2-g1.glbimg.com/BA5Em2c3sFj_K_TMTvlZW2nh14k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/B/A9AgzPSnmVuqPaMuqJrw/loubet-pescando.png"
+    }
+   ]
+  },
+  {
+   "id": "estrelas",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "Milton Nascimento aparece em registro raro e filho atualiza sobre saúde do cantor",
+     "fonte": "Globo",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjhVOVRwQkdhUVcxbjdpR0lmNzlJcDBOUEVoaFpka3B2ZUVWMzVPS2JYZ2xJb00tX2lKUmtiYzdLVW5WR2lHdmFFYU92aGZiZkdNcnk0X19iRDhnTVZYUF9tQkNPcXVFR19zNjdabFNQYkNjaFNQUU9fTk1FcEZpTG0zYWQyMzBLYkJ5V3loTjdQUGJwV2RFR2RCbWE1bW12T2ZyNDl30gG0AUFVX3lxTFAxSTRpd2xJd3BQMjVYVDZhS2FXYmw5aGU3V3dQcl82X3NwR0xwWGg0T0FfSS1rY2NTVG5lZldJaVRaTXVxTGxrNUx4RDVKbk9DLWpkMjlGeUdTSWFsb3ZtMVFNVTFHYzlSWUVRbXhNTVdtRHlTbU43cFVTcVZCeHdpb0NaZVlMUWlGV3RFNVB4aE4tanVXQk52Q3FtSEZHYkV6ZW5yUFlmazVJbzlrRFFlQzZfZg?oc=5",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Milton_Nascimento%2C_October_2022.jpg/330px-Milton_Nascimento%2C_October_2022.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Foto: Wikimedia Commons",
+     "astro": "Milton Nascimento"
+    },
+    {
+     "tipo": "video",
+     "titulo": "\"Dança com Lobos\": relembre o filme de Kevin Costner",
+     "fonte": "Rotten Tomatoes",
+     "link": "https://youtu.be/uc8NMbrW7mI",
+     "video": "uc8NMbrW7mI",
+     "foto": "https://i.ytimg.com/vi/uc8NMbrW7mI/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "saude",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "Dr. Drauzio: quanto tempo precisamos dormir?",
+     "fonte": "Drauzio Varella",
+     "link": "https://youtu.be/j7pT7mZmsW8",
+     "video": "j7pT7mZmsW8",
+     "foto": "https://i.ytimg.com/vi/j7pT7mZmsW8/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "casa",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "A sobremesa que combina morango e chocolate: sensação na taça",
+     "fonte": "TudoGostoso",
+     "link": "https://youtu.be/oQUIhzXzbhY",
+     "video": "oQUIhzXzbhY",
+     "foto": "https://i.ytimg.com/vi/oQUIhzXzbhY/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "jardim",
+   "itens": [
+    {
+     "tipo": "video",
+     "titulo": "10 plantas que parecem obras de arte! você já reparou nas folhas?",
+     "fonte": "Vida no Jardim",
+     "link": "https://youtu.be/6Csf6QGKVc0",
+     "video": "6Csf6QGKVc0",
+     "foto": "https://i.ytimg.com/vi/6Csf6QGKVc0/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sabia",
+   "itens": [
+    {
+     "tipo": "link",
+     "titulo": "Museu da Coca, em La Paz, conta a história da folha sagrada dos Andes",
+     "fonte": "Viagem e Turismo",
+     "link": "https://viagemeturismo.abril.com.br/mundo/museu-da-coca-em-la-paz-conta-a-historia-da-folha-sagrada-dos-andes/",
+     "foto": "https://viagemeturismo.abril.com.br/wp-content/uploads/2026/12/museo-coca.jpg"
+    },
+    {
+     "tipo": "video",
+     "titulo": "Eles compraram uma casa de 1 euro na Itália",
+     "fonte": "DW Brasil",
+     "link": "https://youtu.be/iq-yNxLDmIo",
+     "video": "iq-yNxLDmIo",
+     "foto": "https://i.ytimg.com/vi/iq-yNxLDmIo/hqdefault.jpg"
+    }
+   ]
+  }
+ ],
+ "vivo": {
+  "titulo": "Antes de passar adiante, três perguntas",
+  "texto": "Quem publicou? Quando foi? Saiu em mais algum lugar conhecido? Se faltar uma resposta, guarde. Mensagem parada não engana ninguém."
+ },
+ "pergunta": "Qual era o baile mais animado da cidade?",
+ "piada": {
+  "comeco": "O que é, o que é: dá um pulo e se veste de noiva?",
+  "fim": "A pipoca."
+ },
+ "tunel": {
+  "ano": "1991",
+  "titulo": "O pai que comprava fichas",
+  "texto": "Seu Francisco, pai de Zezé Di Camargo e Luciano, comprava centenas de fichas telefônicas e espalhava pela vizinhança. O combinado era ligar para a rádio de Goiânia e pedir \"É o Amor\". Deu certo.",
+  "video": {
+   "tipo": "video",
+   "titulo": "Os videogames dos anos 80",
+   "fonte": "Rebobina 80",
+   "link": "https://youtu.be/3QJLvu1k0BA",
+   "video": "3QJLvu1k0BA",
+   "foto": "https://i.ytimg.com/vi/3QJLvu1k0BA/hqdefault.jpg"
+  }
+ }
+}

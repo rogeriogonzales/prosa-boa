@@ -1,10 +1,10 @@
 {
- "dia": "2027-01-01",
- "feito": "2027-01-01T10:59+00:00",
+ "dia": "2027-01-02",
+ "feito": "2027-01-02T10:18+00:00",
  "bomdia": {
-  "frase": "Que o seu dia tenha cheiro de bolo no forno.",
-  "tarde": "O dia rendeu? Então agora é a sua vez de descansar.",
-  "foto": "bonde.jpg"
+  "frase": "Amizade boa é aquela que continua a conversa de onde parou.",
+  "tarde": "Tem conversa que é melhor que novela. A nossa, por exemplo.",
+  "foto": "girassois.jpg"
  },
  "secoes": [
   {
@@ -12,11 +12,11 @@
    "itens": [
     {
      "tipo": "video",
-     "titulo": "Elis Regina canta \"Águas de Março\"",
-     "fonte": "Trama",
-     "link": "https://youtu.be/FI1b9RK10JI",
-     "video": "FI1b9RK10JI",
-     "foto": "https://i.ytimg.com/vi/FI1b9RK10JI/hqdefault.jpg"
+     "titulo": "Maria Bethânia no palco: \"Reconvexo\"",
+     "fonte": "Biscoito Fino",
+     "link": "https://youtu.be/YPO1iaetL2I",
+     "video": "YPO1iaetL2I",
+     "foto": "https://i.ytimg.com/vi/YPO1iaetL2I/hqdefault.jpg"
     }
    ]
   },
@@ -25,24 +25,24 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "Nova incubadora 96% mais barata ajuda a salvar milhares de bebês prematuros em 37 países",
+     "titulo": "Réveillon 2027: veja o ranking das 6 cidades que receberam mais público na virada",
      "fonte": "Só Notícia Boa",
-     "link": "https://www.sonoticiaboa.com.br/2026/12/30/incubadora-baixo-custo-bebes-prematuros",
-     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-30T105832.671.jpg"
+     "link": "https://www.sonoticiaboa.com.br/2027/01/01/reveillon-2027-ranking-cidades-maior-publico",
+     "foto": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2027/01/Design-sem-nome-2027-01-01T112859.619.jpg"
     },
     {
      "tipo": "link",
-     "titulo": "Detergente ecológico é criado com fibra de madeira e milho",
-     "fonte": "CicloVivo",
-     "link": "https://ciclovivo.com.br/inovacao/tecnologia/detergente-ecologico-e-criado-com-fibra-de-madeira-e-milho/",
-     "foto": "https://ciclovivo.com.br/wp-content/uploads/2024/05/milho-stephane-silva-unsplash-1024x755.jpg"
-    },
-    {
-     "tipo": "link",
-     "titulo": "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon",
+     "titulo": "TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury",
      "fonte": "Agência Brasil",
-     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
-     "foto": "https://imagens.ebc.com.br/8smE6FQ5K4sz7DtGteA7sJd0tVQ=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/_rbr7700.jpg?itok=Dx_yFcPC"
+     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-exibe-nesta-sexta-especial-por-do-som-com-daniela-mercury",
+     "foto": "https://imagens.ebc.com.br/NmlsMBuMRAP4hR3jDXvb0Y3GWcA=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/daniela-mercury-no-festival-da-cultura-exibido-em-2024-pela-tv-brasil-01-credito-gilberto-soares-minc-2.jpg?itok=fi0iksNT"
+    },
+    {
+     "tipo": "link",
+     "titulo": "Pescaria reúne cantores sertanejos e transforma o rio Paraná em palco",
+     "fonte": "Terra da Gente",
+     "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2027/01/01/pescaria-reune-cantores-sertanejos-e-transforma-o-rio-parana-em-palco.ghtml",
+     "foto": "https://s2-g1.glbimg.com/BA5Em2c3sFj_K_TMTvlZW2nh14k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/B/A9AgzPSnmVuqPaMuqJrw/loubet-pescando.png"
     }
    ]
   },
@@ -51,20 +51,20 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "Marcus Majella fala do desafio ao viver dois personagens diferentes no cinema: 'Me senti a própria Glória Pires'",
-     "fonte": "Gshow",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLWJKNEVsQUVlcTkwT3hxUkJuS09WSDk3WHFuOS14R2lhT3lRUVM3NjVUR05LNUVBYjhpY3dyV2k5TjhXREY5Sms2R3Z4TWtDeGpmUmhOenRmZHQzZDRVRzh3REJaV0xTT2dwWl9maFRrc0VQVEJyWDl1NURHdnRzOHpQWWZRZ3B0cnF1WWdPSjI0em12T1pTNTdlazYtS052X2x0VmVKS2c5LVYyT3RuUGJ6QzJVdi1vLUhweTk4QkwxNVJTRE1NMDlxRjdTTTBmUnZuSEVHM0x6SDhhT3ZEZDduNmkzRG5zbEZQcUg1SmlnandsQklwVU9n0gGIAkFVX3lxTE1jT05EZjdaS3RPSkFnUHB2eC1DbXdPVGJaUThXaVROblI1U2tPUTFjQVVFN2d2MWRsVnZ6TkZuR0Y2dFFEZEZPLWlsLTdIYUdmbmRON2d5cDJZakRmZkZ2MzhodlI4dC1UQ3FjQ3AzZTZZS3gwbC1pMy1aRkQydTBPX200UnlKT2FUdWttX3gtZTFUTFpmcGNnT0ZpVWduMFZQbUFpTXY5TXNIdy1JUVN2cnBmMHlQVGZwRWJDX1NBUW16NE51bXdZblo3LXo5VnhSWUQ4WlZfS1ZNdEdLRHBGTmlaVXd5eTQxTlY0ams3VHZnUV9JUnFMTDZybXRiOW5OMXBxUWFZLQ?oc=5",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gl%C3%B3ria_Pires2019.jpg/330px-Gl%C3%B3ria_Pires2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "titulo": "Milton Nascimento aparece em registro raro e filho atualiza sobre saúde do cantor",
+     "fonte": "Globo",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjhVOVRwQkdhUVcxbjdpR0lmNzlJcDBOUEVoaFpka3B2ZUVWMzVPS2JYZ2xJb00tX2lKUmtiYzdLVW5WR2lHdmFFYU92aGZiZkdNcnk0X19iRDhnTVZYUF9tQkNPcXVFR19zNjdabFNQYkNjaFNQUU9fTk1FcEZpTG0zYWQyMzBLYkJ5V3loTjdQUGJwV2RFR2RCbWE1bW12T2ZyNDl30gG0AUFVX3lxTFAxSTRpd2xJd3BQMjVYVDZhS2FXYmw5aGU3V3dQcl82X3NwR0xwWGg0T0FfSS1rY2NTVG5lZldJaVRaTXVxTGxrNUx4RDVKbk9DLWpkMjlGeUdTSWFsb3ZtMVFNVTFHYzlSWUVRbXhNTVdtRHlTbU43cFVTcVZCeHdpb0NaZVlMUWlGV3RFNVB4aE4tanVXQk52Q3FtSEZHYkV6ZW5yUFlmazVJbzlrRFFlQzZfZg?oc=5",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Milton_Nascimento%2C_October_2022.jpg/330px-Milton_Nascimento%2C_October_2022.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "credito": "Foto: Wikimedia Commons",
-     "astro": "Glória Pires"
+     "astro": "Milton Nascimento"
     },
     {
      "tipo": "video",
-     "titulo": "A noite do Oscar de Kevin Costner, em 1991",
-     "fonte": "Oscars",
-     "link": "https://youtu.be/_Fl7vDRKUho",
-     "video": "_Fl7vDRKUho",
-     "foto": "https://i.ytimg.com/vi/_Fl7vDRKUho/hqdefault.jpg"
+     "titulo": "\"Dança com Lobos\": relembre o filme de Kevin Costner",
+     "fonte": "Rotten Tomatoes",
+     "link": "https://youtu.be/uc8NMbrW7mI",
+     "video": "uc8NMbrW7mI",
+     "foto": "https://i.ytimg.com/vi/uc8NMbrW7mI/hqdefault.jpg"
     }
    ]
   },
@@ -72,10 +72,12 @@
    "id": "saude",
    "itens": [
     {
-     "tipo": "link",
-     "titulo": "Quimioterapia aplicada diretamente no braço ou na perna pode reduzir a extensão de amputações",
-     "fonte": "Portal Drauzio Varella",
-     "link": "https://drauziovarella.uol.com.br/oncologia/quimioterapia-aplicada-diretamente-no-braco-ou-na-perna-pode-reduzir-a-extensao-de-amputacoes/"
+     "tipo": "video",
+     "titulo": "Dr. Drauzio: quanto tempo precisamos dormir?",
+     "fonte": "Drauzio Varella",
+     "link": "https://youtu.be/j7pT7mZmsW8",
+     "video": "j7pT7mZmsW8",
+     "foto": "https://i.ytimg.com/vi/j7pT7mZmsW8/hqdefault.jpg"
     }
    ]
   },
@@ -84,11 +86,11 @@
    "itens": [
     {
      "tipo": "video",
-     "titulo": "Quer começar o ano com sorte? essa lentilha não pode faltar na sua ceia!",
+     "titulo": "A sobremesa que combina morango e chocolate: sensação na taça",
      "fonte": "TudoGostoso",
-     "link": "https://youtu.be/vthxtS4NNvw",
-     "video": "vthxtS4NNvw",
-     "foto": "https://i.ytimg.com/vi/vthxtS4NNvw/hqdefault.jpg"
+     "link": "https://youtu.be/oQUIhzXzbhY",
+     "video": "oQUIhzXzbhY",
+     "foto": "https://i.ytimg.com/vi/oQUIhzXzbhY/hqdefault.jpg"
     }
    ]
   },
@@ -97,11 +99,11 @@
    "itens": [
     {
      "tipo": "video",
-     "titulo": "10 forrações que crescem rápido! plantas para cobrir o solo do jardim",
+     "titulo": "10 plantas que parecem obras de arte! você já reparou nas folhas?",
      "fonte": "Vida no Jardim",
-     "link": "https://youtu.be/8JLcAXeKaSA",
-     "video": "8JLcAXeKaSA",
-     "foto": "https://i.ytimg.com/vi/8JLcAXeKaSA/hqdefault.jpg"
+     "link": "https://youtu.be/6Csf6QGKVc0",
+     "video": "6Csf6QGKVc0",
+     "foto": "https://i.ytimg.com/vi/6Csf6QGKVc0/hqdefault.jpg"
     }
    ]
   },
@@ -110,34 +112,42 @@
    "itens": [
     {
      "tipo": "link",
-     "titulo": "Ipanema recebe festival em homenagem aos 100 anos de Tom Jobim",
+     "titulo": "Museu da Coca, em La Paz, conta a história da folha sagrada dos Andes",
      "fonte": "Viagem e Turismo",
-     "link": "https://viagemeturismo.abril.com.br/brasil/ipanema-recebe-festival-em-homenagem-aos-100-anos-de-tom-jobim/",
-     "foto": "https://viagemeturismo.abril.com.br/wp-content/uploads/2024/10/Rooftop_HFRJ_credDaniel-Pinheiro©-3.jpeg"
+     "link": "https://viagemeturismo.abril.com.br/mundo/museu-da-coca-em-la-paz-conta-a-historia-da-folha-sagrada-dos-andes/",
+     "foto": "https://viagemeturismo.abril.com.br/wp-content/uploads/2026/12/museo-coca.jpg"
     },
     {
      "tipo": "video",
-     "titulo": "Por trás da pista de boliche",
-     "fonte": "Manual do Mundo",
-     "link": "https://youtu.be/hsWe47qkJ1o",
-     "video": "hsWe47qkJ1o",
-     "foto": "https://i.ytimg.com/vi/hsWe47qkJ1o/hqdefault.jpg"
+     "titulo": "Eles compraram uma casa de 1 euro na Itália",
+     "fonte": "DW Brasil",
+     "link": "https://youtu.be/iq-yNxLDmIo",
+     "video": "iq-yNxLDmIo",
+     "foto": "https://i.ytimg.com/vi/iq-yNxLDmIo/hqdefault.jpg"
     }
    ]
   }
  ],
  "vivo": {
-  "titulo": "O código que chega por mensagem é seu",
-  "texto": "Aquele número de seis dígitos é a chave do seu WhatsApp. Ninguém precisa dele: nem banco, nem loja, nem suporte. Pediu o código, é golpe."
+  "titulo": "Antes de passar adiante, três perguntas",
+  "texto": "Quem publicou? Quando foi? Saiu em mais algum lugar conhecido? Se faltar uma resposta, guarde. Mensagem parada não engana ninguém."
  },
- "pergunta": "Que comida tem gosto de infância?",
+ "pergunta": "Qual era o baile mais animado da cidade?",
  "piada": {
-  "comeco": "A mulher reclama:\n— Você nunca mais disse que me ama!",
-  "fim": "— Eu disse no dia do casamento. Se mudar alguma coisa, eu aviso."
+  "comeco": "O que é, o que é: dá um pulo e se veste de noiva?",
+  "fim": "A pipoca."
  },
  "tunel": {
-  "ano": "1988",
-  "titulo": "O Brasil parou por uma vilã",
-  "texto": "Em \"Vale Tudo\", o país inteiro queria saber quem tinha acabado com Odete Roitman, a personagem de Beatriz Segall. A resposta só veio no último capítulo, em 6 de janeiro de 1989: foi Leila, papel de Cássia Kis."
+  "ano": "1991",
+  "titulo": "O pai que comprava fichas",
+  "texto": "Seu Francisco, pai de Zezé Di Camargo e Luciano, comprava centenas de fichas telefônicas e espalhava pela vizinhança. O combinado era ligar para a rádio de Goiânia e pedir \"É o Amor\". Deu certo.",
+  "video": {
+   "tipo": "video",
+   "titulo": "Os videogames dos anos 80",
+   "fonte": "Rebobina 80",
+   "link": "https://youtu.be/3QJLvu1k0BA",
+   "video": "3QJLvu1k0BA",
+   "foto": "https://i.ytimg.com/vi/3QJLvu1k0BA/hqdefault.jpg"
+  }
  }
 }
